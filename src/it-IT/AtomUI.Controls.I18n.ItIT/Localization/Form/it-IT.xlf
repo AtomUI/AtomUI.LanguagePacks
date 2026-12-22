@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xliff version="2.1" srcLang="en-US" trgLang="it-IT" xmlns="urn:oasis:names:tc:xliff:document:2.0">
+  <file id="AtomUI.Controls.Localization.FormLangResourceKind">
+    <unit id="FieldRequired">
+      <segment>
+        <source>{0} is required.</source>
+        <target state="translated">{0} è obbligatorio.</target>
+      </segment>
+    </unit>
+    <unit id="InvalidEmail">
+      <segment>
+        <source>Enter a valid email address for {0}.</source>
+        <target state="translated">Inserisci un indirizzo email valido per {0}.</target>
+      </segment>
+    </unit>
+    <unit id="InvalidLength">
+      <segment>
+        <source>{0} must be between {1} and {2} characters.</source>
+        <target state="translated">{0} deve contenere tra {1} e {2} caratteri.</target>
+      </segment>
+    </unit>
+    <unit id="InvalidRange">
+      <segment>
+        <source>{0} must be between {1} and {2}.</source>
+        <target state="translated">{0} deve essere compreso tra {1} e {2}.</target>
+      </segment>
+    </unit>
+    <unit id="InvalidUrl">
+      <segment>
+        <source>Enter a valid URL for {0}.</source>
+        <target state="translated">Inserisci un URL valido per {0}.</target>
+      </segment>
+    </unit>
+    <unit id="InvalidValue">
+      <segment>
+        <source>Enter a valid value for {0}.</source>
+        <target state="translated">Inserisci un valore valido per {0}.</target>
+      </segment>
+    </unit>
+  </file>
+</xliff>

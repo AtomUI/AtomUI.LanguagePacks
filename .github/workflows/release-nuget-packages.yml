@@ -1,0 +1,343 @@
+name: AtomUI Language Packs NuGet Release
+# Aligned with AtomUI/AtomUI .github/workflows/release-nuget-packages.yml: one immutable artifact per run, operator
+# gate receipts, and NuGet Trusted Publishing (GitHub OIDC) from the production environment only.
+on:
+   workflow_dispatch:
+      inputs:
+         TargetRef:
+            description: 'Branch, tag, or commit SHA to build'
+            type: string
+            required: true
+            default: 'main'
+         PublishToNuget:
+            description: 'Publish to nuget.org'
+            type: boolean
+            required: false
+            default: false
+permissions:
+   contents: read
+env:
+   BASE_OUTPUT_DIR: ${{ github.workspace }}/nuget-artifacts
+   NUGET_SOURCE: https://api.nuget.org/v3/index.json
+   NUGET_PACKAGE_CONTENT: https://api.nuget.org/v3-flatcontainer
+   DOTNET_CLI_TELEMETRY_OPTOUT: '1'
+   DOTNET_NOLOGO: '1'
+jobs:
+   CheckAtomUIVersion:
+      name: Require the latest published AtomUI
+      runs-on: ubuntu-latest
+      steps:
+         -  name: Validate source for publication
+            if: ${{ inputs.PublishToNuget }}
+            shell: pwsh
+            env:
+               TARGET_REF: ${{ inputs.TargetRef }}
+            run: |
+               if ($env:GITHUB_REPOSITORY -ine "AtomUI/AtomUI.LanguagePacks" -or $env:GITHUB_REF -cne "refs/heads/main") {
+                  throw "NuGet publication must be dispatched on AtomUI/AtomUI.LanguagePacks from main."
+               }
+               if ($env:TARGET_REF -cne "main" -and $env:TARGET_REF -ine $env:GITHUB_SHA) {
+                  throw "TargetRef must be main or the workflow commit SHA for NuGet publication."
+               }
+         -  uses: actions/checkout@v6
+            with:
+               ref: ${{ inputs.PublishToNuget && github.sha || inputs.TargetRef }}
+               persist-credentials: false
+         -  uses: actions/setup-python@v6
+            with:
+               python-version: '3.x'
+         -  name: Check AtomUIVersion against nuget.org
+            # Fails when build/Versions.props AtomUIVersion is not the latest AtomUI on nuget.org, when the AtomUI
+            # packages disagree, when a version is not pinned exactly, or when the target version already exists.
+            # A rerun may find packages pushed by its earlier attempt; the publish job verifies their content.
+            shell: bash
+            run: |
+               args=(--require-unpublished)
+               if [ "$GITHUB_RUN_ATTEMPT" -gt 1 ]; then args+=(--allow-existing); fi
+               python -I scripts/check_atomui_version.py "${args[@]}"
+
+   BuildLanguagePacks:
+      name: Build language-pack NuGet packages
+      needs: CheckAtomUIVersion
+      runs-on: windows-latest
+      env:
+         LOCAL_NUGET_DIR: ${{ github.workspace }}/nuget
+         NUGET_PACKAGES: ${{ github.workspace }}/.nuget-packages
+      outputs:
+         artifact_id: ${{ steps.upload.outputs.artifact-id }}
+         manifest_sha256: ${{ steps.manifest.outputs.sha256 }}
+         source_commit: ${{ steps.manifest.outputs.commit }}
+      steps:
+         -  uses: actions/checkout@v6
+            with:
+               ref: ${{ inputs.PublishToNuget && github.sha || inputs.TargetRef }}
+               fetch-depth: 0
+               persist-credentials: false
+         -  uses: actions/setup-dotnet@v5
+            with:
+               global-json-file: global.json
+         -  uses: actions/setup-python@v6
+            with:
+               python-version: '3.x'
+         -  name: Test release tooling
+            run: python -m unittest discover -s scripts/tests -v
+         -  name: Require reviewed translations
+            run: python -I scripts/lint_xliff.py --require-final --summary
+         -  name: Pack with an isolated package cache
+            shell: pwsh
+            run: |
+               dotnet restore AtomUI.LanguagePacks.slnx
+               if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+               dotnet pack AtomUI.LanguagePacks.slnx -c Release --no-restore `
+                  -p:PackageOutputPath=$env:BASE_OUTPUT_DIR -p:ContinuousIntegrationBuild=true
+               if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+         -  name: Validate packages and write the release manifest
+            id: manifest
+            shell: pwsh
+            run: |
+               $manifestPath = Join-Path $env:BASE_OUTPUT_DIR "release-manifest.json"
+               python -I scripts/validate_nupkg.py --packages $env:BASE_OUTPUT_DIR --manifest $manifestPath
+               if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+               $manifest = Get-Content -LiteralPath $manifestPath -Raw | ConvertFrom-Json
+               $hash = (Get-FileHash -LiteralPath $manifestPath -Algorithm SHA256).Hash.ToLowerInvariant()
+               "sha256=$hash" >> $env:GITHUB_OUTPUT
+               "commit=$($manifest.commit)" >> $env:GITHUB_OUTPUT
+               Write-Host "Recorded $($manifest.packages.Count) packages for $($manifest.version) from $($manifest.commit)."
+         -  name: Validate packages with a local NuGet feed
+            shell: pwsh
+            run: |
+               New-Item -Path $env:LOCAL_NUGET_DIR -ItemType Directory -Force | Out-Null
+               foreach ($pkg in Get-ChildItem -LiteralPath $env:BASE_OUTPUT_DIR -Filter "*.nupkg" -File | Sort-Object Name) {
+                  dotnet nuget push $pkg.FullName --source $env:LOCAL_NUGET_DIR
+                  if ($LASTEXITCODE -ne 0) { throw "Failed to push $($pkg.Name) to the local NuGet feed" }
+               }
+         -  name: Upload NuGet artifacts
+            id: upload
+            uses: actions/upload-artifact@v7
+            with:
+               name: NuGetPackages-${{ github.run_attempt }}
+               path: |
+                  ${{ env.BASE_OUTPUT_DIR }}/*.nupkg
+                  ${{ env.BASE_OUTPUT_DIR }}/release-manifest.json
+               if-no-files-found: error
+
+   VerifyConsumers:
+      name: Consume the candidates (${{ matrix.os }})
+      needs: BuildLanguagePacks
+      strategy:
+         fail-fast: false
+         matrix:
+            os: [ ubuntu-latest, windows-latest, macos-latest ]
+      runs-on: ${{ matrix.os }}
+      steps:
+         -  uses: actions/checkout@v6
+            with:
+               ref: ${{ needs.BuildLanguagePacks.outputs.source_commit }}
+               persist-credentials: false
+         -  uses: actions/setup-dotnet@v5
+            with:
+               global-json-file: global.json
+         -  uses: actions/setup-python@v6
+            with:
+               python-version: '3.x'
+         -  name: Download the candidate packages
+            uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8
+            with:
+               artifact-ids: ${{ needs.BuildLanguagePacks.outputs.artifact_id }}
+               path: ${{ env.BASE_OUTPUT_DIR }}
+         -  name: Check the manifest digest
+            shell: pwsh
+            env:
+               EXPECTED_MANIFEST_SHA256: ${{ needs.BuildLanguagePacks.outputs.manifest_sha256 }}
+            run: |
+               $hash = (Get-FileHash -LiteralPath (Join-Path $env:BASE_OUTPUT_DIR "release-manifest.json") -Algorithm SHA256).Hash
+               if ($hash -ine $env:EXPECTED_MANIFEST_SHA256) { throw "The downloaded manifest differs from the build." }
+         -  name: Run the consumer acceptance
+            run: python -I scripts/run_consumer_acceptance.py --packages "${{ env.BASE_OUTPUT_DIR }}" --work "${{ runner.temp }}/consumer"
+
+   VerifyReleaseGates:
+      name: Check G1, G4, G5 and G6 for the release artifact
+      needs: [ BuildLanguagePacks, VerifyConsumers ]
+      if: ${{ always() && needs.BuildLanguagePacks.result != 'skipped' }}
+      runs-on: ubuntu-latest
+      timeout-minutes: 50
+      permissions:
+         contents: read
+         statuses: read
+      steps:
+         -  uses: actions/checkout@v6
+            with:
+               persist-credentials: false
+         -  name: Verify the release operator's commit statuses
+            env:
+               GH_TOKEN: ${{ github.token }}
+               BUILD_RESULT: ${{ needs.BuildLanguagePacks.result }}
+               CONSUMERS_RESULT: ${{ needs.VerifyConsumers.result }}
+               SOURCE_COMMIT: ${{ needs.BuildLanguagePacks.outputs.source_commit }}
+               ARTIFACT_ID: ${{ needs.BuildLanguagePacks.outputs.artifact_id }}
+               MANIFEST_SHA256: ${{ needs.BuildLanguagePacks.outputs.manifest_sha256 }}
+            run: python3 scripts/release_status.py
+
+   PublishLanguagePacks:
+      name: Publish language-pack NuGet packages
+      needs: [ BuildLanguagePacks, VerifyConsumers, VerifyReleaseGates ]
+      if: ${{ inputs.PublishToNuget && needs.VerifyReleaseGates.result == 'success' }}
+      runs-on: windows-latest
+      environment: production
+      permissions:
+         id-token: write
+      concurrency:
+         group: atomui-language-packs-nuget-production
+         cancel-in-progress: false
+      steps:
+         -  name: Require the verified build artifact
+            if: ${{ needs.BuildLanguagePacks.outputs.artifact_id == '' }}
+            shell: pwsh
+            run: throw "The build did not provide a release artifact ID."
+         -  uses: actions/checkout@v6
+            with:
+               ref: ${{ needs.BuildLanguagePacks.outputs.source_commit }}
+               persist-credentials: false
+         -  uses: actions/setup-python@v6
+            with:
+               python-version: '3.x'
+         -  name: Require the latest published AtomUI again
+            # AtomUI may have been released while this run waited for its gate receipts.
+            shell: bash
+            run: python -I scripts/check_atomui_version.py --require-unpublished --allow-existing
+         -  name: Download verified NuGet artifacts
+            uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8
+            with:
+               artifact-ids: ${{ needs.BuildLanguagePacks.outputs.artifact_id }}
+               path: ${{ env.BASE_OUTPUT_DIR }}
+         -  name: Verify package completeness and check existing versions
+            id: verify
+            shell: pwsh
+            env:
+               EXPECTED_MANIFEST_SHA256: ${{ needs.BuildLanguagePacks.outputs.manifest_sha256 }}
+            run: |
+               function Get-PackageEntryHashes($path) {
+                  $archive = [System.IO.Compression.ZipFile]::OpenRead($path)
+                  try {
+                     $hashes = [System.Collections.Generic.Dictionary[string, string]]::new([StringComparer]::Ordinal)
+                     foreach ($entry in $archive.Entries) {
+                        # NuGet.org adds a repository signature to the published ZIP.
+                        if ($entry.FullName -ceq ".signature.p7s") { continue }
+                        $stream = $entry.Open()
+                        try { $hashes.Add($entry.FullName, (Get-FileHash -InputStream $stream -Algorithm SHA256).Hash) }
+                        finally { $stream.Dispose() }
+                     }
+                     return ,$hashes
+                  }
+                  finally { $archive.Dispose() }
+               }
+
+               $manifestPath = Join-Path $env:BASE_OUTPUT_DIR "release-manifest.json"
+               if ((Get-FileHash -LiteralPath $manifestPath -Algorithm SHA256).Hash -ine $env:EXPECTED_MANIFEST_SHA256) {
+                  throw "The release artifact manifest does not match the build output."
+               }
+               $manifest = Get-Content -LiteralPath $manifestPath -Raw | ConvertFrom-Json
+               if ($manifest.commit -cne $env:GITHUB_SHA -or -not $manifest.version -or -not $manifest.packages) {
+                  throw "The release artifact must contain the complete package manifest for the workflow commit."
+               }
+               [xml]$versions = Get-Content -LiteralPath "./build/Versions.props"
+               $atomuiVersion = [string]$versions.Project.PropertyGroup.AtomUIVersion
+               if ($manifest.atomui.version -cne $atomuiVersion -or $manifest.version -cne $atomuiVersion) {
+                  throw "The artifact was built for AtomUI $($manifest.atomui.version), the source pins $atomuiVersion."
+               }
+               $expectedNames = @($manifest.packages.fileName)
+               $actualNames = @(Get-ChildItem -LiteralPath $env:BASE_OUTPUT_DIR -File -Filter "*.nupkg" | Select-Object -ExpandProperty Name)
+               $missing = @($expectedNames | Where-Object { $_ -cnotin $actualNames })
+               $unexpected = @($actualNames | Where-Object { $_ -cnotin $expectedNames })
+               if ($missing.Count -or $unexpected.Count -or $expectedNames.Count -ne $actualNames.Count) {
+                  throw "Release package set differs from the build. Missing: [$($missing -join ', ')]. Unexpected: [$($unexpected -join ', ')]."
+               }
+               foreach ($package in $manifest.packages) {
+                  $path = Join-Path $env:BASE_OUTPUT_DIR $package.fileName
+                  if ((Get-FileHash -LiteralPath $path -Algorithm SHA256).Hash -cne $package.sha256) {
+                     throw "Package hash mismatch: $($package.fileName)"
+                  }
+               }
+
+               $retry = [int]$env:GITHUB_RUN_ATTEMPT -gt $manifest.buildAttempt
+               $version = $manifest.version.ToLowerInvariant()
+               $pending = @(
+                  foreach ($package in $manifest.packages) {
+                     $id = $package.id.ToLowerInvariant()
+                     $url = "$env:NUGET_PACKAGE_CONTENT/$id/$version/$id.$version.nupkg"
+                     $status = (Invoke-WebRequest -Uri $url -Method Head -SkipHttpErrorCheck -TimeoutSec 20).StatusCode
+                     if ($status -eq 404) { $package.fileName; continue }
+                     if ($status -ne 200) { throw "NuGet version check for $($package.fileName) returned HTTP $status." }
+                     if (-not $retry) {
+                        throw "$($package.fileName) already exists on NuGet.org. Use a new version for a new build, or retry the original publish job."
+                     }
+                     $published = New-TemporaryFile
+                     try {
+                        Invoke-WebRequest -Uri $url -OutFile $published.FullName -TimeoutSec 120
+                        $localHashes = Get-PackageEntryHashes (Join-Path $env:BASE_OUTPUT_DIR $package.fileName)
+                        $publishedHashes = Get-PackageEntryHashes $published.FullName
+                        if ($localHashes.Count -ne $publishedHashes.Count -or
+                            @($localHashes.Keys | Where-Object { $localHashes[$_] -cne $publishedHashes[$_] }).Count -gt 0) {
+                           throw "Published contents of $($package.fileName) differ from the original artifact."
+                        }
+                     }
+                     finally { Remove-Item -LiteralPath $published.FullName }
+                     Write-Host "Already published and verified: $($package.fileName)"
+                  }
+               )
+               if ($pending.Count -gt 0) {
+                  $pending | Set-Content -LiteralPath (Join-Path $env:RUNNER_TEMP "pending-nuget-packages.txt") -Encoding utf8
+                  "has_packages_to_push=true" >> $env:GITHUB_OUTPUT
+               }
+               Write-Host "Verified $($expectedNames.Count) release packages, $($pending.Count) pending push."
+         -  name: Setup .NET for NuGet push
+            if: ${{ steps.verify.outputs.has_packages_to_push == 'true' }}
+            uses: actions/setup-dotnet@26b0ec14cb23fa6904739307f278c14f94c95bf1 # v5
+            with:
+               dotnet-version: 10.0.x
+         -  name: Get a short-lived NuGet API key
+            if: ${{ steps.verify.outputs.has_packages_to_push == 'true' }}
+            id: login
+            uses: NuGet/login@8d196754b4036150537f80ac539e15c2f1028841 # v1.2.0
+            with:
+               user: chinware
+         -  name: Publish to nuget.org
+            if: ${{ steps.verify.outputs.has_packages_to_push == 'true' }}
+            shell: pwsh
+            env:
+               NUGET_API_KEY: ${{ steps.login.outputs.NUGET_API_KEY }}
+            run: |
+               if ([string]::IsNullOrWhiteSpace($env:NUGET_API_KEY)) {
+                  throw "NuGet trusted publishing did not provide a temporary API key."
+               }
+               # Module packages first: an aggregate is pushed only after its exact dependencies.
+               $pending = Get-Content -LiteralPath (Join-Path $env:RUNNER_TEMP "pending-nuget-packages.txt") |
+                  Sort-Object { if ($_ -like "AtomUI.I18n.*") { 1 } else { 0 } }, { $_ }
+               foreach ($name in $pending) {
+                  $path = Join-Path $env:BASE_OUTPUT_DIR $name
+                  dotnet nuget push $path --api-key $env:NUGET_API_KEY --source $env:NUGET_SOURCE
+                  if ($LASTEXITCODE -ne 0) { throw "Failed to publish $name to nuget.org." }
+               }
+         -  name: Confirm availability of every release package
+            shell: pwsh
+            timeout-minutes: 20
+            run: |
+               $manifest = Get-Content -LiteralPath (Join-Path $env:BASE_OUTPUT_DIR "release-manifest.json") -Raw | ConvertFrom-Json
+               $version = $manifest.version.ToLowerInvariant()
+               $pending = @($manifest.packages)
+               $deadline = [DateTime]::UtcNow.AddMinutes(15)
+               do {
+                  $pending = @(
+                     foreach ($package in $pending) {
+                        $id = $package.id.ToLowerInvariant()
+                        $url = "$env:NUGET_PACKAGE_CONTENT/$id/$version/$id.$version.nupkg"
+                        $status = (Invoke-WebRequest -Uri $url -Method Head -SkipHttpErrorCheck -TimeoutSec 15).StatusCode
+                        if ($status -eq 200) { Write-Host "Available on NuGet.org: $($package.fileName)" }
+                        elseif ($status -eq 404 -or $status -eq 429 -or $status -ge 500) { $package }
+                        else { throw "NuGet availability check for $($package.fileName) returned HTTP $status." }
+                     }
+                  )
+                  if ($pending.Count -gt 0 -and [DateTime]::UtcNow -lt $deadline) { Start-Sleep -Seconds 15 }
+               } while ($pending.Count -gt 0 -and [DateTime]::UtcNow -lt $deadline)
+               if ($pending.Count -gt 0) { throw "NuGet packages not yet available: $($pending.fileName -join ', ')." }
+               Write-Host "All $($manifest.packages.Count) release packages are available on NuGet.org."

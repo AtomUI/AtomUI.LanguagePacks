@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xliff version="2.1" srcLang="en-US" trgLang="es-ES" xmlns="urn:oasis:names:tc:xliff:document:2.0">
+  <file id="AtomUI.Desktop.Controls.Localization.DataGridLangResourceKind">
+    <unit id="AscendTooltip">
+      <segment>
+        <source>Click to sort ascending</source>
+        <target state="translated">Haz clic para ordenar de forma ascendente</target>
+      </segment>
+    </unit>
+    <unit id="CancelConfirmText">
+      <segment>
+        <source>Sure to cancel?</source>
+        <target state="translated">¿Seguro que quieres cancelar?</target>
+      </segment>
+    </unit>
+    <unit id="CancelTooltip">
+      <segment>
+        <source>Click to cancel sorting</source>
+        <target state="translated">Haz clic para cancelar la ordenación</target>
+      </segment>
+    </unit>
+    <unit id="DeleteConfirmText">
+      <segment>
+        <source>Sure to delete?</source>
+        <target state="translated">¿Seguro que quieres eliminar?</target>
+      </segment>
+    </unit>
+    <unit id="DescendTooltip">
+      <segment>
+        <source>Click to sort descending</source>
+        <target state="translated">Haz clic para ordenar de forma descendente</target>
+      </segment>
+    </unit>
+    <unit id="Operating">
+      <segment>
+        <source>Operation in progress, please wait.</source>
+        <target state="translated">Operación en curso, espera.</target>
+      </segment>
+    </unit>
+    <unit id="SelectAllFilterItems">
+      <segment>
+        <source>Select all items</source>
+        <target state="translated">Seleccionar todos los elementos</target>
+      </segment>
+    </unit>
+  </file>
+</xliff>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xliff version="2.1" srcLang="en-US" trgLang="es-ES" xmlns="urn:oasis:names:tc:xliff:document:2.0">
+  <file id="AtomUI.Desktop.Controls.Localization.DatePickerLangResourceKind">
+    <unit id="InvalidDate">
+      <segment>
+        <source>Enter a date that matches the format and limits.</source>
+        <target state="translated">Introduce una fecha que cumpla el formato y los límites.</target>
+      </segment>
+    </unit>
+    <unit id="Now">
+      <segment>
+        <source>Now</source>
+        <target state="translated">Ahora</target>
+      </segment>
+    </unit>
+    <unit id="Today">
+      <segment>
+        <source>Today</source>
+        <target state="translated">Hoy</target>
+      </segment>
+    </unit>
+  </file>
+</xliff>

@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xliff version="2.1" srcLang="en-US" trgLang="it-IT" xmlns="urn:oasis:names:tc:xliff:document:2.0">
+  <file id="AtomUI.Desktop.Controls.Localization.PaginationLangResourceKind">
+    <unit id="JumpToText">
+      <segment>
+        <source>Go to</source>
+        <target state="translated">Vai a</target>
+      </segment>
+    </unit>
+    <unit id="NextPageText">
+      <segment>
+        <source>Next Page</source>
+        <target state="translated">Pagina successiva</target>
+      </segment>
+    </unit>
+    <unit id="NextPagesTextFormat">
+      <segment>
+        <source>Next {0} Pages</source>
+        <target state="translated">{0} pagine successive</target>
+      </segment>
+    </unit>
+    <unit id="PageText">
+      <segment>
+        <source>Page</source>
+        <target state="translated">pagina</target>
+      </segment>
+    </unit>
+    <unit id="PreviousPageText">
+      <segment>
+        <source>Previous Page</source>
+        <target state="translated">Pagina precedente</target>
+      </segment>
+    </unit>
+    <unit id="PreviousPagesTextFormat">
+      <segment>
+        <source>Previous {0} Pages</source>
+        <target state="translated">{0} pagine precedenti</target>
+      </segment>
+    </unit>
+    <unit id="TotalInfoFormat">
+      <segment>
+        <source>Total ${Total} items</source>
+        <target state="translated">Totale: ${Total} elementi</target>
+      </segment>
+    </unit>
+  </file>
+</xliff>

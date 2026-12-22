@@ -1,0 +1,22 @@
+<Project>
+    <!--
+        Dependency-only aggregate package. It never sets AtomUIBuildLanguagePackage and never carries XLIFF,
+        manifests, props, analyzers or assemblies.
+    -->
+    <PropertyGroup>
+        <NuspecFile>$(MSBuildThisFileDirectory)LanguagePack.Aggregate.nuspec</NuspecFile>
+        <NuspecBasePath>$(IntermediateOutputPath)nuspec-base</NuspecBasePath>
+        <NuspecProperties>id=$(PackageId);version=$(Version);suffix=$(AtomUILanguagePackAggregateSuffix);authors=$(Authors);description=$(Description);copyright=$(Copyright);projectUrl=$(PackageProjectUrl);repositoryUrl=$(RepositoryUrl);tags=$(PackageTags.Replace(';', ' '))</NuspecProperties>
+    </PropertyGroup>
+
+    <Target Name="LanguagePacksPrepareAggregateNuspecBase" BeforeTargets="GenerateNuspec">
+        <Error Condition="'$(AtomUIBuildLanguagePackage)' == 'true'"
+               Text="$(MSBuildProjectName) is an aggregate package and must not set AtomUIBuildLanguagePackage." />
+        <RemoveDir Directories="$(NuspecBasePath)" />
+        <MakeDir Directories="$(NuspecBasePath)" />
+        <Copy SourceFiles="$(MSBuildThisFileDirectory)../README.nuget.md;
+                           $(MSBuildThisFileDirectory)../resources/logo.png;
+                           $(MSBuildThisFileDirectory)../LICENSE"
+              DestinationFolder="$(NuspecBasePath)" />
+    </Target>
+</Project>

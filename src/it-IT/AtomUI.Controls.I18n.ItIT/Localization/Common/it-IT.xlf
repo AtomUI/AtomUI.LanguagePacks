@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xliff version="2.1" srcLang="en-US" trgLang="it-IT" xmlns="urn:oasis:names:tc:xliff:document:2.0">
+  <file id="AtomUI.Controls.Localization.CommonLangResourceKind">
+    <unit id="Cancel">
+      <segment>
+        <source>Cancel</source>
+        <target state="translated">Annulla</target>
+      </segment>
+    </unit>
+    <unit id="Clear">
+      <segment>
+        <source>Clear</source>
+        <target state="translated">Cancella</target>
+      </segment>
+    </unit>
+    <unit id="Close">
+      <segment>
+        <source>Close</source>
+        <target state="translated">Chiudi</target>
+      </segment>
+    </unit>
+    <unit id="Delete">
+      <segment>
+        <source>Delete</source>
+        <target state="translated">Elimina</target>
+      </segment>
+    </unit>
+    <unit id="Edit">
+      <segment>
+        <source>Edit</source>
+        <target state="translated">Modifica</target>
+      </segment>
+    </unit>
+    <unit id="HidePassword">
+      <segment>
+        <source>Hide password</source>
+        <target state="translated">Nascondi password</target>
+      </segment>
+    </unit>
+    <unit id="Loading">
+      <segment>
+        <source>Loading</source>
+        <target state="translated">Caricamento</target>
+      </segment>
+    </unit>
+    <unit id="NoData">
+      <segment>
+        <source>No data</source>
+        <target state="translated">Nessun dato</target>
+      </segment>
+    </unit>
+    <unit id="Ok">
+      <segment>
+        <source>Ok</source>
+        <target state="translated">OK</target>
+      </segment>
+    </unit>
+    <unit id="Optional">
+      <segment>
+        <source>(optional)</source>
+        <target state="translated">(facoltativo)</target>
+      </segment>
+    </unit>
+    <unit id="Required">
+      <segment>
+        <source>(required)</source>
+        <target state="translated">(obbligatorio)</target>
+      </segment>
+    </unit>
+    <unit id="Reset">
+      <segment>
+        <source>Reset</source>
+        <target state="translated">Reimposta</target>
+      </segment>
+    </unit>
+    <unit id="Save">
+      <segment>
+        <source>Save</source>
+        <target state="translated">Salva</target>
+      </segment>
+    </unit>
+    <unit id="ShowPassword">
+      <segment>
+        <source>Show password</source>
+        <target state="translated">Mostra password</target>
+      </segment>
+    </unit>
+    <unit id="Submit">
+      <segment>
+        <source>Submit</source>
+        <target state="translated">Invia</target>
+      </segment>
+    </unit>
+  </file>
+</xliff>

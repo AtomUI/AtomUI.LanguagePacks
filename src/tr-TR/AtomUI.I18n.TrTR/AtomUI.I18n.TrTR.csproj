@@ -1,0 +1,14 @@
+<Project Sdk="Microsoft.NET.Sdk">
+    <PropertyGroup>
+        <Description>Aggregate Turkish (tr-TR) translations for official AtomUI components.</Description>
+        <AtomUILanguagePackAggregateSuffix>TrTR</AtomUILanguagePackAggregateSuffix>
+    </PropertyGroup>
+
+    <!-- Build order only. The exact [version] dependencies are declared by build/LanguagePack.Aggregate.nuspec. -->
+    <ItemGroup>
+        <ProjectReference Include="../AtomUI.Controls.I18n.TrTR/AtomUI.Controls.I18n.TrTR.csproj" ReferenceOutputAssembly="false" />
+        <ProjectReference Include="../AtomUI.Desktop.Controls.I18n.TrTR/AtomUI.Desktop.Controls.I18n.TrTR.csproj" ReferenceOutputAssembly="false" />
+        <ProjectReference Include="../AtomUI.Desktop.Controls.DataGrid.I18n.TrTR/AtomUI.Desktop.Controls.DataGrid.I18n.TrTR.csproj" ReferenceOutputAssembly="false" />
+        <ProjectReference Include="../AtomUI.Desktop.Controls.ColorPicker.I18n.TrTR/AtomUI.Desktop.Controls.ColorPicker.I18n.TrTR.csproj" ReferenceOutputAssembly="false" />
+    </ItemGroup>
+</Project>

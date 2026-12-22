@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk">
+    <PropertyGroup>
+        <Description>Static Japanese (ja-JP) translations for AtomUI.Controls.</Description>
+        <AtomUIBuildLanguagePackage>true</AtomUIBuildLanguagePackage>
+        <AtomUILanguageTag>ja-JP</AtomUILanguageTag>
+        <AtomUILanguageModuleId>AtomUI.Controls</AtomUILanguageModuleId>
+    </PropertyGroup>
+
+    <ItemGroup>
+        <!-- Author-time contract only: provides the published en-US Catalogs and makes the pack Verified. -->
+        <PackageReference Include="AtomUI.Controls" PrivateAssets="all" />
+    </ItemGroup>
+</Project>

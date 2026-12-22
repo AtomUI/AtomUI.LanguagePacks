@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xliff version="2.1" srcLang="en-US" trgLang="vi-VN" xmlns="urn:oasis:names:tc:xliff:document:2.0">
+  <file id="AtomUI.Desktop.Controls.Localization.PaginationLangResourceKind">
+    <unit id="JumpToText">
+      <segment>
+        <source>Go to</source>
+        <target state="translated">Đến</target>
+      </segment>
+    </unit>
+    <unit id="NextPageText">
+      <segment>
+        <source>Next Page</source>
+        <target state="translated">Trang sau</target>
+      </segment>
+    </unit>
+    <unit id="NextPagesTextFormat">
+      <segment>
+        <source>Next {0} Pages</source>
+        <target state="translated">{0} trang sau</target>
+      </segment>
+    </unit>
+    <unit id="PageText">
+      <segment>
+        <source>Page</source>
+        <target state="translated">Trang</target>
+      </segment>
+    </unit>
+    <unit id="PreviousPageText">
+      <segment>
+        <source>Previous Page</source>
+        <target state="translated">Trang trước</target>
+      </segment>
+    </unit>
+    <unit id="PreviousPagesTextFormat">
+      <segment>
+        <source>Previous {0} Pages</source>
+        <target state="translated">{0} trang trước</target>
+      </segment>
+    </unit>
+    <unit id="TotalInfoFormat">
+      <segment>
+        <source>Total ${Total} items</source>
+        <target state="translated">Tổng cộng ${Total} mục</target>
+      </segment>
+    </unit>
+  </file>
+</xliff>

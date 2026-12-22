@@ -1,0 +1,18 @@
+# Build output
+.artifacts/
+[Bb]in/
+[Oo]bj/
+*.nupkg
+*.snupkg
+
+# IDE
+.vs/
+.idea/
+*.user
+*.suo
+*.DotSettings.user
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc

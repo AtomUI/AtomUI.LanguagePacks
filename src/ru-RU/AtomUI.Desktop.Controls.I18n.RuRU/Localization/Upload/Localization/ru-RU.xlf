@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xliff version="2.1" srcLang="en-US" trgLang="ru-RU" xmlns="urn:oasis:names:tc:xliff:document:2.0">
+  <file id="AtomUI.Desktop.Controls.Localization.UploadLangResourceKind">
+    <unit id="Download">
+      <segment>
+        <source>Download file</source>
+        <target state="translated">Скачать файл</target>
+      </segment>
+    </unit>
+    <unit id="DragUploadHead">
+      <segment>
+        <source>Click or drag file to this area to upload</source>
+        <target state="translated">Нажмите или перетащите файл в эту область для загрузки</target>
+      </segment>
+    </unit>
+    <unit id="Preview">
+      <segment>
+        <source>Preview file</source>
+        <target state="translated">Просмотреть файл</target>
+      </segment>
+    </unit>
+    <unit id="Queued">
+      <segment>
+        <source>Queued...</source>
+        <target state="translated">В очереди...</target>
+      </segment>
+    </unit>
+    <unit id="Ready">
+      <segment>
+        <source>Waiting to upload</source>
+        <target state="translated">Ожидает загрузки</target>
+      </segment>
+    </unit>
+    <unit id="Rejected">
+      <segment>
+        <source>Not accepted</source>
+        <target state="translated">Не принято</target>
+      </segment>
+    </unit>
+    <unit id="Remove">
+      <segment>
+        <source>Remove file</source>
+        <target state="translated">Удалить файл</target>
+      </segment>
+    </unit>
+    <unit id="Retry">
+      <segment>
+        <source>Retry upload</source>
+        <target state="translated">Повторить загрузку</target>
+      </segment>
+    </unit>
+    <unit id="SourceReleased">
+      <segment>
+        <source>Select the file again to upload it.</source>
+        <target state="translated">Выберите файл повторно, чтобы загрузить его.</target>
+      </segment>
+    </unit>
+    <unit id="UploadFailed">
+      <segment>
+        <source>Upload failed</source>
+        <target state="translated">Ошибка загрузки</target>
+      </segment>
+    </unit>
+    <unit id="Uploading">
+      <segment>
+        <source>Uploading...</source>
+        <target state="translated">Загрузка...</target>
+      </segment>
+    </unit>
+  </file>
+</xliff>

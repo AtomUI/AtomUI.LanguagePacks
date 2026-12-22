@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xliff version="2.1" srcLang="en-US" trgLang="ja-JP" xmlns="urn:oasis:names:tc:xliff:document:2.0">
+  <file id="AtomUI.Desktop.Controls.Localization.ImagePreviewerLangResourceKind">
+    <unit id="ImageLoadFailed">
+      <segment>
+        <source>Image load failed</source>
+        <target state="translated">画像を読み込めませんでした</target>
+      </segment>
+    </unit>
+    <unit id="Preview">
+      <segment>
+        <source>Preview</source>
+        <target state="translated">プレビュー</target>
+      </segment>
+    </unit>
+  </file>
+</xliff>

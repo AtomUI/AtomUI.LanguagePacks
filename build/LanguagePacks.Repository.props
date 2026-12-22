@@ -1,0 +1,17 @@
+<Project>
+    <PropertyGroup>
+        <Configuration Condition="'$(Configuration)' == ''">Debug</Configuration>
+        <LangVersion>latest</LangVersion>
+        <Nullable>enable</Nullable>
+        <ImplicitUsings>enable</ImplicitUsings>
+        <IsPackable>false</IsPackable>
+        <_LanguagePacksSourceRoot>$([MSBuild]::NormalizeDirectory('$(MSBuildThisFileDirectory)', '..', 'src'))</_LanguagePacksSourceRoot>
+        <AtomUILanguagePackSourceProject Condition="$(MSBuildProjectFullPath.StartsWith('$(_LanguagePacksSourceRoot)'))">true</AtomUILanguagePackSourceProject>
+    </PropertyGroup>
+
+    <Import Project="$(MSBuildThisFileDirectory)Versions.props" />
+    <Import Project="$(MSBuildThisFileDirectory)OutputPaths.props" />
+    <Import Project="$(MSBuildThisFileDirectory)LanguagePack.props"
+            Condition="'$(AtomUILanguagePackSourceProject)' == 'true'" />
+    <Import Project="$(MSBuildThisFileDirectory)PackageMetadata.props" />
+</Project>

@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xliff version="2.1" srcLang="en-US" trgLang="ru-RU" xmlns="urn:oasis:names:tc:xliff:document:2.0">
+  <file id="AtomUI.Controls.Localization.CommonLangResourceKind">
+    <unit id="Cancel">
+      <segment>
+        <source>Cancel</source>
+        <target state="translated">Отмена</target>
+      </segment>
+    </unit>
+    <unit id="Clear">
+      <segment>
+        <source>Clear</source>
+        <target state="translated">Очистить</target>
+      </segment>
+    </unit>
+    <unit id="Close">
+      <segment>
+        <source>Close</source>
+        <target state="translated">Закрыть</target>
+      </segment>
+    </unit>
+    <unit id="Delete">
+      <segment>
+        <source>Delete</source>
+        <target state="translated">Удалить</target>
+      </segment>
+    </unit>
+    <unit id="Edit">
+      <segment>
+        <source>Edit</source>
+        <target state="translated">Изменить</target>
+      </segment>
+    </unit>
+    <unit id="HidePassword">
+      <segment>
+        <source>Hide password</source>
+        <target state="translated">Скрыть пароль</target>
+      </segment>
+    </unit>
+    <unit id="Loading">
+      <segment>
+        <source>Loading</source>
+        <target state="translated">Загрузка</target>
+      </segment>
+    </unit>
+    <unit id="NoData">
+      <segment>
+        <source>No data</source>
+        <target state="translated">Нет данных</target>
+      </segment>
+    </unit>
+    <unit id="Ok">
+      <segment>
+        <source>Ok</source>
+        <target state="translated">ОК</target>
+      </segment>
+    </unit>
+    <unit id="Optional">
+      <segment>
+        <source>(optional)</source>
+        <target state="translated">(необязательно)</target>
+      </segment>
+    </unit>
+    <unit id="Required">
+      <segment>
+        <source>(required)</source>
+        <target state="translated">(обязательно)</target>
+      </segment>
+    </unit>
+    <unit id="Reset">
+      <segment>
+        <source>Reset</source>
+        <target state="translated">Сбросить</target>
+      </segment>
+    </unit>
+    <unit id="Save">
+      <segment>
+        <source>Save</source>
+        <target state="translated">Сохранить</target>
+      </segment>
+    </unit>
+    <unit id="ShowPassword">
+      <segment>
+        <source>Show password</source>
+        <target state="translated">Показать пароль</target>
+      </segment>
+    </unit>
+    <unit id="Submit">
+      <segment>
+        <source>Submit</source>
+        <target state="translated">Отправить</target>
+      </segment>
+    </unit>
+  </file>
+</xliff>

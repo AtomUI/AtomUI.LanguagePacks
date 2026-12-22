@@ -1,0 +1,14 @@
+<Project>
+    <PropertyGroup>
+        <ManagePackageVersionsCentrally>true</ManagePackageVersionsCentrally>
+        <CentralPackageVersionOverrideEnabled>false</CentralPackageVersionOverrideEnabled>
+    </PropertyGroup>
+    <ItemGroup>
+        <!-- AtomUI: pinned exactly to the latest published version. -->
+        <PackageVersion Include="AtomUI.Generator" Version="[$(AtomUIVersion)]" />
+        <PackageVersion Include="AtomUI.Controls" Version="[$(AtomUIVersion)]" />
+        <PackageVersion Include="AtomUI.Desktop.Controls" Version="[$(AtomUIVersion)]" />
+        <PackageVersion Include="AtomUI.Desktop.Controls.DataGrid" Version="[$(AtomUIVersion)]" />
+        <PackageVersion Include="AtomUI.Desktop.Controls.ColorPicker" Version="[$(AtomUIVersion)]" />
+    </ItemGroup>
+</Project>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xliff version="2.1" srcLang="en-US" trgLang="vi-VN" xmlns="urn:oasis:names:tc:xliff:document:2.0">
+  <file id="AtomUI.Desktop.Controls.Localization.ColorPickerLangResourceKind">
+    <unit id="Cancel">
+      <segment>
+        <source>Cancel</source>
+        <target state="translated">Hủy</target>
+      </segment>
+    </unit>
+    <unit id="Confirm">
+      <segment>
+        <source>Confirm</source>
+        <target state="translated">Xác nhận</target>
+      </segment>
+    </unit>
+    <unit id="EmptyColorText">
+      <segment>
+        <source>Transparent</source>
+        <target state="translated">Trong suốt</target>
+      </segment>
+    </unit>
+  </file>
+</xliff>

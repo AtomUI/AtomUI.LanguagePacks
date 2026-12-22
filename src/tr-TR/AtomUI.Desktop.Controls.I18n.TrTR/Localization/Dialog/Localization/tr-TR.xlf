@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xliff version="2.1" srcLang="en-US" trgLang="tr-TR" xmlns="urn:oasis:names:tc:xliff:document:2.0">
+  <file id="AtomUI.Desktop.Controls.Localization.DialogLangResourceKind">
+    <unit id="Abort">
+      <segment>
+        <source>Abort</source>
+        <target state="translated">Durdur</target>
+      </segment>
+    </unit>
+    <unit id="Apply">
+      <segment>
+        <source>Apply</source>
+        <target state="translated">Uygula</target>
+      </segment>
+    </unit>
+    <unit id="Cancel">
+      <segment>
+        <source>Cancel</source>
+        <target state="translated">İptal</target>
+      </segment>
+    </unit>
+    <unit id="Close">
+      <segment>
+        <source>Close</source>
+        <target state="translated">Kapat</target>
+      </segment>
+    </unit>
+    <unit id="Discard">
+      <segment>
+        <source>Discard</source>
+        <target state="translated">Vazgeç</target>
+      </segment>
+    </unit>
+    <unit id="Help">
+      <segment>
+        <source>Help</source>
+        <target state="translated">Yardım</target>
+      </segment>
+    </unit>
+    <unit id="Ignore">
+      <segment>
+        <source>Ignore</source>
+        <target state="translated">Yoksay</target>
+      </segment>
+    </unit>
+    <unit id="No">
+      <segment>
+        <source>No</source>
+        <target state="translated">Hayır</target>
+      </segment>
+    </unit>
+    <unit id="NoToAll">
+      <segment>
+        <source>No to All</source>
+        <target state="translated">Tümüne hayır</target>
+      </segment>
+    </unit>
+    <unit id="Ok">
+      <segment>
+        <source>OK</source>
+        <target state="translated">Tamam</target>
+      </segment>
+    </unit>
+    <unit id="Open">
+      <segment>
+        <source>Open</source>
+        <target state="translated">Aç</target>
+      </segment>
+    </unit>
+    <unit id="Reload">
+      <segment>
+        <source>Reload</source>
+        <target state="translated">Yeniden yükle</target>
+      </segment>
+    </unit>
+    <unit id="Reset">
+      <segment>
+        <source>Reset</source>
+        <target state="translated">Sıfırla</target>
+      </segment>
+    </unit>
+    <unit id="RestoreDefaults">
+      <segment>
+        <source>Restore Defaults</source>
+        <target state="translated">Varsayılanları geri yükle</target>
+      </segment>
+    </unit>
+    <unit id="Retry">
+      <segment>
+        <source>Retry</source>
+        <target state="translated">Yeniden dene</target>
+      </segment>
+    </unit>
+    <unit id="Save">
+      <segment>
+        <source>Save</source>
+        <target state="translated">Kaydet</target>
+      </segment>
+    </unit>
+    <unit id="SaveAll">
+      <segment>
+        <source>Save All</source>
+        <target state="translated">Tümünü kaydet</target>
+      </segment>
+    </unit>
+    <unit id="Yes">
+      <segment>
+        <source>Yes</source>
+        <target state="translated">Evet</target>
+      </segment>
+    </unit>
+    <unit id="YesToAll">
+      <segment>
+        <source>Yes to All</source>
+        <target state="translated">Tümüne evet</target>
+      </segment>
+    </unit>
+  </file>
+</xliff>

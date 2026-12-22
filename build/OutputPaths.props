@@ -1,0 +1,8 @@
+<Project>
+    <PropertyGroup>
+        <ArtifactsRoot>$(MSBuildThisFileDirectory)../.artifacts</ArtifactsRoot>
+        <PackageOutputPath>$(ArtifactsRoot)/Nuget/$(Configuration)</PackageOutputPath>
+        <BaseOutputPath>$(ArtifactsRoot)/bin/$(MSBuildProjectName)/</BaseOutputPath>
+        <BaseIntermediateOutputPath>$(ArtifactsRoot)/$(MSBuildProjectName)/obj/</BaseIntermediateOutputPath>
+    </PropertyGroup>
+</Project>

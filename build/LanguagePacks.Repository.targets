@@ -1,0 +1,18 @@
+<Project>
+    <!-- Module language packs need the AtomUI build tasks. The reference never flows to package consumers. -->
+    <ItemGroup Condition="'$(AtomUIBuildLanguagePackage)' == 'true'">
+        <PackageReference Include="AtomUI.Generator" PrivateAssets="all" />
+    </ItemGroup>
+
+    <Target Name="LanguagePacksRequireExplicitIdentity"
+            BeforeTargets="Restore;Build;Pack"
+            Condition="'$(AtomUIBuildLanguagePackage)' == 'true'">
+        <Error Condition="'$(AtomUILanguageTag)' == ''" Text="$(MSBuildProjectName) must declare AtomUILanguageTag." />
+        <Error Condition="'$(AtomUILanguageModuleId)' == ''" Text="$(MSBuildProjectName) must declare AtomUILanguageModuleId." />
+        <Error Condition="'@(PackageReference->WithMetadataValue('Identity', '$(AtomUILanguageModuleId)'))' == ''"
+               Text="$(MSBuildProjectName) must reference the component package $(AtomUILanguageModuleId) so the pack is Verified against its published en-US contract." />
+    </Target>
+
+    <Import Project="$(MSBuildThisFileDirectory)LanguagePack.Aggregate.targets"
+            Condition="'$(AtomUILanguagePackAggregateSuffix)' != ''" />
+</Project>

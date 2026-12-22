@@ -1,0 +1,22 @@
+<Project>
+    <PropertyGroup>
+        <PackageId>$(MSBuildProjectName)</PackageId>
+        <Title>$(MSBuildProjectName)</Title>
+        <Author>Qinware Technologies Ltd.</Author>
+        <Authors>$(Author)</Authors>
+        <Company>Qinware Technologies Ltd.</Company>
+        <Copyright>Copyright ©2018-2026, Qinware Technologies Co.,Ltd., All Rights Reserved.</Copyright>
+        <PackageTags>avalonia;AtomUI;i18n;localization;xliff</PackageTags>
+        <PackageProjectUrl>https://qinware.com</PackageProjectUrl>
+        <RepositoryUrl>https://github.com/AtomUI/AtomUI.LanguagePacks</RepositoryUrl>
+        <PackageIcon>logo.png</PackageIcon>
+        <PackageReadmeFile>README.nuget.md</PackageReadmeFile>
+        <PackageLicenseFile>LICENSE</PackageLicenseFile>
+    </PropertyGroup>
+
+    <ItemGroup Condition="'$(IsPackable)' == 'true'">
+        <None Include="$(MSBuildThisFileDirectory)../resources/logo.png" Visible="False" Pack="True" PackagePath="/" />
+        <None Include="$(MSBuildThisFileDirectory)../LICENSE" Visible="False" Pack="True" PackagePath="/" />
+        <None Include="$(MSBuildThisFileDirectory)../README.nuget.md" Visible="False" Pack="True" PackagePath="/" />
+    </ItemGroup>
+</Project>

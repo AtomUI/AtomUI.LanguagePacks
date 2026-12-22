@@ -1,0 +1,14 @@
+<Project Sdk="Microsoft.NET.Sdk">
+    <PropertyGroup>
+        <Description>Aggregate Japanese (ja-JP) translations for official AtomUI components.</Description>
+        <AtomUILanguagePackAggregateSuffix>JaJP</AtomUILanguagePackAggregateSuffix>
+    </PropertyGroup>
+
+    <!-- Build order only. The exact [version] dependencies are declared by build/LanguagePack.Aggregate.nuspec. -->
+    <ItemGroup>
+        <ProjectReference Include="../AtomUI.Controls.I18n.JaJP/AtomUI.Controls.I18n.JaJP.csproj" ReferenceOutputAssembly="false" />
+        <ProjectReference Include="../AtomUI.Desktop.Controls.I18n.JaJP/AtomUI.Desktop.Controls.I18n.JaJP.csproj" ReferenceOutputAssembly="false" />
+        <ProjectReference Include="../AtomUI.Desktop.Controls.DataGrid.I18n.JaJP/AtomUI.Desktop.Controls.DataGrid.I18n.JaJP.csproj" ReferenceOutputAssembly="false" />
+        <ProjectReference Include="../AtomUI.Desktop.Controls.ColorPicker.I18n.JaJP/AtomUI.Desktop.Controls.ColorPicker.I18n.JaJP.csproj" ReferenceOutputAssembly="false" />
+    </ItemGroup>
+</Project>

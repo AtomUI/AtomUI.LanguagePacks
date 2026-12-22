@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk">
+    <PropertyGroup>
+        <Description>Static French (fr-FR) translations for AtomUI.Desktop.Controls.</Description>
+        <AtomUIBuildLanguagePackage>true</AtomUIBuildLanguagePackage>
+        <AtomUILanguageTag>fr-FR</AtomUILanguageTag>
+        <AtomUILanguageModuleId>AtomUI.Desktop.Controls</AtomUILanguageModuleId>
+    </PropertyGroup>
+
+    <ItemGroup>
+        <!-- Author-time contract only: provides the published en-US Catalogs and makes the pack Verified. -->
+        <PackageReference Include="AtomUI.Desktop.Controls" PrivateAssets="all" />
+    </ItemGroup>
+</Project>

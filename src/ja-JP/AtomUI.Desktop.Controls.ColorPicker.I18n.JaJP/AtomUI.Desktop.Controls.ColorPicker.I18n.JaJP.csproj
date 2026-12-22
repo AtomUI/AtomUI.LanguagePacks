@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk">
+    <PropertyGroup>
+        <Description>Static Japanese (ja-JP) translations for AtomUI.Desktop.Controls.ColorPicker.</Description>
+        <AtomUIBuildLanguagePackage>true</AtomUIBuildLanguagePackage>
+        <AtomUILanguageTag>ja-JP</AtomUILanguageTag>
+        <AtomUILanguageModuleId>AtomUI.Desktop.Controls.ColorPicker</AtomUILanguageModuleId>
+    </PropertyGroup>
+
+    <ItemGroup>
+        <!-- Author-time contract only: provides the published en-US Catalogs and makes the pack Verified. -->
+        <PackageReference Include="AtomUI.Desktop.Controls.ColorPicker" PrivateAssets="all" />
+    </ItemGroup>
+</Project>

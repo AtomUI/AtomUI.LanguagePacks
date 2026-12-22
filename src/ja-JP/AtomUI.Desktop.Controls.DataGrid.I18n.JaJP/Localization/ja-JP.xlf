@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xliff version="2.1" srcLang="en-US" trgLang="ja-JP" xmlns="urn:oasis:names:tc:xliff:document:2.0">
+  <file id="AtomUI.Desktop.Controls.Localization.DataGridLangResourceKind">
+    <unit id="AscendTooltip">
+      <segment>
+        <source>Click to sort ascending</source>
+        <target state="translated">クリックで昇順に並べ替え</target>
+      </segment>
+    </unit>
+    <unit id="CancelConfirmText">
+      <segment>
+        <source>Sure to cancel?</source>
+        <target state="translated">キャンセルしてもよろしいですか？</target>
+      </segment>
+    </unit>
+    <unit id="CancelTooltip">
+      <segment>
+        <source>Click to cancel sorting</source>
+        <target state="translated">クリックで並べ替えを解除</target>
+      </segment>
+    </unit>
+    <unit id="DeleteConfirmText">
+      <segment>
+        <source>Sure to delete?</source>
+        <target state="translated">削除してもよろしいですか？</target>
+      </segment>
+    </unit>
+    <unit id="DescendTooltip">
+      <segment>
+        <source>Click to sort descending</source>
+        <target state="translated">クリックで降順に並べ替え</target>
+      </segment>
+    </unit>
+    <unit id="Operating">
+      <segment>
+        <source>Operation in progress, please wait.</source>
+        <target state="translated">処理中です。しばらくお待ちください。</target>
+      </segment>
+    </unit>
+    <unit id="SelectAllFilterItems">
+      <segment>
+        <source>Select all items</source>
+        <target state="translated">すべての項目を選択</target>
+      </segment>
+    </unit>
+  </file>
+</xliff>

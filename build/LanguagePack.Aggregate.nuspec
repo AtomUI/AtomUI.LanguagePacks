@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    The single authoritative dependency graph of every AtomUI.I18n.<Suffix> aggregate package. It carries no
+    translation payload: only exact [version] dependencies on the same-language module packages, the README,
+    the icon and the license. Keep the dependency list in step with MODULES in scripts/language_packs.py.
+-->
+<package>
+  <metadata>
+    <id>$id$</id>
+    <version>$version$</version>
+    <authors>$authors$</authors>
+    <description>$description$</description>
+    <copyright>$copyright$</copyright>
+    <projectUrl>$projectUrl$</projectUrl>
+    <repository type="git" url="$repositoryUrl$" />
+    <tags>$tags$</tags>
+    <license type="file">LICENSE</license>
+    <icon>logo.png</icon>
+    <readme>README.nuget.md</readme>
+    <dependencies>
+      <dependency id="AtomUI.Controls.I18n.$suffix$" version="[$version$]" />
+      <dependency id="AtomUI.Desktop.Controls.I18n.$suffix$" version="[$version$]" />
+      <dependency id="AtomUI.Desktop.Controls.DataGrid.I18n.$suffix$" version="[$version$]" />
+      <dependency id="AtomUI.Desktop.Controls.ColorPicker.I18n.$suffix$" version="[$version$]" />
+    </dependencies>
+  </metadata>
+  <files>
+    <file src="README.nuget.md" target="" />
+    <file src="logo.png" target="" />
+    <file src="LICENSE" target="LICENSE" />
+  </files>
+</package>

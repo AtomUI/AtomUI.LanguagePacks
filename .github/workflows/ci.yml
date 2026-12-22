@@ -1,0 +1,41 @@
+name: Build and validate
+on:
+   push:
+   pull_request:
+permissions:
+   contents: read
+jobs:
+   validate:
+      strategy:
+         fail-fast: false
+         matrix:
+            os: [ ubuntu-latest, windows-latest, macos-latest ]
+      runs-on: ${{ matrix.os }}
+      steps:
+         -  uses: actions/checkout@v6
+            with:
+               persist-credentials: false
+         -  uses: actions/setup-dotnet@v5
+            with:
+               global-json-file: global.json
+         -  uses: actions/setup-python@v6
+            with:
+               python-version: '3.x'
+         -  name: Check the AtomUI version
+            if: ${{ matrix.os == 'ubuntu-latest' }}
+            # Pull requests only warn: the release workflow fails when AtomUIVersion is not the latest AtomUI.
+            run: python -I scripts/check_atomui_version.py --warn-only
+         -  name: Test release tooling
+            run: python -m unittest discover -s scripts/tests -v
+         -  name: Lint XLIFF
+            # Drafts may be translated or reviewed; the release requires final.
+            run: python -I scripts/lint_xliff.py --summary
+         -  name: Check review checklists
+            run: python -I scripts/review_report.py --check
+         -  name: Restore and build
+            shell: pwsh
+            run: |
+               dotnet restore AtomUI.LanguagePacks.slnx
+               if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+               dotnet build AtomUI.LanguagePacks.slnx -c Release --no-restore
+               if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }

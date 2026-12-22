@@ -1,0 +1,14 @@
+<Project Sdk="Microsoft.NET.Sdk">
+    <PropertyGroup>
+        <Description>Aggregate Italian (it-IT) translations for official AtomUI components.</Description>
+        <AtomUILanguagePackAggregateSuffix>ItIT</AtomUILanguagePackAggregateSuffix>
+    </PropertyGroup>
+
+    <!-- Build order only. The exact [version] dependencies are declared by build/LanguagePack.Aggregate.nuspec. -->
+    <ItemGroup>
+        <ProjectReference Include="../AtomUI.Controls.I18n.ItIT/AtomUI.Controls.I18n.ItIT.csproj" ReferenceOutputAssembly="false" />
+        <ProjectReference Include="../AtomUI.Desktop.Controls.I18n.ItIT/AtomUI.Desktop.Controls.I18n.ItIT.csproj" ReferenceOutputAssembly="false" />
+        <ProjectReference Include="../AtomUI.Desktop.Controls.DataGrid.I18n.ItIT/AtomUI.Desktop.Controls.DataGrid.I18n.ItIT.csproj" ReferenceOutputAssembly="false" />
+        <ProjectReference Include="../AtomUI.Desktop.Controls.ColorPicker.I18n.ItIT/AtomUI.Desktop.Controls.ColorPicker.I18n.ItIT.csproj" ReferenceOutputAssembly="false" />
+    </ItemGroup>
+</Project>

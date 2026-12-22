@@ -1,0 +1,15 @@
+<Project>
+    <!--
+        Shared by every project under src/. A module project declares its language identity explicitly:
+        AtomUIBuildLanguagePackage, AtomUILanguageTag, AtomUILanguageModuleId and an author-time component
+        PackageReference. An aggregate project imports LanguagePack.Aggregate.targets instead.
+    -->
+    <PropertyGroup>
+        <TargetFramework>netstandard2.0</TargetFramework>
+        <IsPackable>true</IsPackable>
+        <IncludeBuildOutput>false</IncludeBuildOutput>
+        <SuppressDependenciesWhenPacking>true</SuppressDependenciesWhenPacking>
+        <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+        <NoWarn>$(NoWarn);NU5128</NoWarn>
+    </PropertyGroup>
+</Project>

@@ -1,0 +1,14 @@
+<Project Sdk="Microsoft.NET.Sdk">
+    <PropertyGroup>
+        <Description>Aggregate Vietnamese (vi-VN) translations for official AtomUI components.</Description>
+        <AtomUILanguagePackAggregateSuffix>ViVN</AtomUILanguagePackAggregateSuffix>
+    </PropertyGroup>
+
+    <!-- Build order only. The exact [version] dependencies are declared by build/LanguagePack.Aggregate.nuspec. -->
+    <ItemGroup>
+        <ProjectReference Include="../AtomUI.Controls.I18n.ViVN/AtomUI.Controls.I18n.ViVN.csproj" ReferenceOutputAssembly="false" />
+        <ProjectReference Include="../AtomUI.Desktop.Controls.I18n.ViVN/AtomUI.Desktop.Controls.I18n.ViVN.csproj" ReferenceOutputAssembly="false" />
+        <ProjectReference Include="../AtomUI.Desktop.Controls.DataGrid.I18n.ViVN/AtomUI.Desktop.Controls.DataGrid.I18n.ViVN.csproj" ReferenceOutputAssembly="false" />
+        <ProjectReference Include="../AtomUI.Desktop.Controls.ColorPicker.I18n.ViVN/AtomUI.Desktop.Controls.ColorPicker.I18n.ViVN.csproj" ReferenceOutputAssembly="false" />
+    </ItemGroup>
+</Project>

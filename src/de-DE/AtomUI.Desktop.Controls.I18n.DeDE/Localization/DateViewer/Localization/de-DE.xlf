@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xliff version="2.1" srcLang="en-US" trgLang="de-DE" xmlns="urn:oasis:names:tc:xliff:document:2.0">
+  <file id="AtomUI.Desktop.Controls.Localization.DateViewerLangResourceKind">
+    <unit id="ChoosePeriod">
+      <segment>
+        <source>Choose month or year</source>
+        <target state="translated">Monat oder Jahr auswählen</target>
+      </segment>
+    </unit>
+    <unit id="NextPage">
+      <segment>
+        <source>Next page</source>
+        <target state="translated">Nächste Seite</target>
+      </segment>
+    </unit>
+    <unit id="NextPeriod">
+      <segment>
+        <source>Next period</source>
+        <target state="translated">Nächster Zeitraum</target>
+      </segment>
+    </unit>
+    <unit id="PreviousPage">
+      <segment>
+        <source>Previous page</source>
+        <target state="translated">Vorherige Seite</target>
+      </segment>
+    </unit>
+    <unit id="PreviousPeriod">
+      <segment>
+        <source>Previous period</source>
+        <target state="translated">Vorheriger Zeitraum</target>
+      </segment>
+    </unit>
+    <unit id="Today">
+      <segment>
+        <source>Today</source>
+        <target state="translated">Heute</target>
+      </segment>
+    </unit>
+    <unit id="Week">
+      <segment>
+        <source>Week</source>
+        <target state="translated">Woche</target>
+      </segment>
+    </unit>
+  </file>
+</xliff>

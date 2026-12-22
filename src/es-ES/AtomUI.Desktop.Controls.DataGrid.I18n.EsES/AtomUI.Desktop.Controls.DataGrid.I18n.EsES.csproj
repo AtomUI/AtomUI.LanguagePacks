@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk">
+    <PropertyGroup>
+        <Description>Static Spanish (Spain) (es-ES) translations for AtomUI.Desktop.Controls.DataGrid.</Description>
+        <AtomUIBuildLanguagePackage>true</AtomUIBuildLanguagePackage>
+        <AtomUILanguageTag>es-ES</AtomUILanguageTag>
+        <AtomUILanguageModuleId>AtomUI.Desktop.Controls.DataGrid</AtomUILanguageModuleId>
+    </PropertyGroup>
+
+    <ItemGroup>
+        <!-- Author-time contract only: provides the published en-US Catalogs and makes the pack Verified. -->
+        <PackageReference Include="AtomUI.Desktop.Controls.DataGrid" PrivateAssets="all" />
+    </ItemGroup>
+</Project>

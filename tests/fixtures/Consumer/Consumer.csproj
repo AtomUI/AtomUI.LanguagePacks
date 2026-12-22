@@ -1,0 +1,39 @@
+<Project Sdk="Microsoft.NET.Sdk">
+    <!--
+        A standard AtomUI desktop application that consumes the candidate language packs only through ordinary
+        PackageReference entries. scripts/run_consumer_acceptance.py copies it out of the repository, generates
+        Expectations.g.cs from the packed XLIFF and restores from an isolated feed and package cache.
+
+        ConsumerVariant=Full     every module and every aggregate, plus one explicit module package
+        ConsumerVariant=Minimal  AtomUI.Desktop.Controls only: DataGrid and ColorPicker translations stay dormant
+    -->
+    <PropertyGroup>
+        <TargetFramework>net10.0</TargetFramework>
+        <OutputType>Exe</OutputType>
+        <RootNamespace>AtomUI.LanguagePacks.Consumer</RootNamespace>
+        <ImplicitUsings>enable</ImplicitUsings>
+        <Nullable>enable</Nullable>
+        <ManagePackageVersionsCentrally>false</ManagePackageVersionsCentrally>
+        <ConsumerVariant Condition="'$(ConsumerVariant)' == ''">Full</ConsumerVariant>
+        <DefineConstants Condition="'$(ConsumerVariant)' == 'Full'">$(DefineConstants);CONSUMER_FULL</DefineConstants>
+    </PropertyGroup>
+
+    <ItemGroup>
+        <PackageReference Include="Avalonia.Headless" Version="[$(AvaloniaVersion)]" />
+        <PackageReference Include="AtomUI.Desktop.Controls" Version="[$(AtomUIVersion)]" />
+        <PackageReference Include="AtomUI.Desktop.Controls.Themes.AntDesign" Version="[$(AtomUIVersion)]" />
+        <PackageReference Include="AtomUI.Generator" Version="[$(AtomUIVersion)]" PrivateAssets="all" />
+    </ItemGroup>
+
+    <ItemGroup Condition="'$(ConsumerVariant)' == 'Full'">
+        <PackageReference Include="AtomUI.Desktop.Controls.DataGrid" Version="[$(AtomUIVersion)]" />
+        <PackageReference Include="AtomUI.Desktop.Controls.ColorPicker" Version="[$(AtomUIVersion)]" />
+        <PackageReference Include="AtomUI.Desktop.Controls.DataGrid.Themes.AntDesign" Version="[$(AtomUIVersion)]" />
+        <PackageReference Include="AtomUI.Desktop.Controls.ColorPicker.Themes.AntDesign" Version="[$(AtomUIVersion)]" />
+        <!-- The same package identity the aggregate already brings: it must not create a second source. -->
+        <PackageReference Include="AtomUI.Controls.I18n.JaJP" Version="[$(AtomUIVersion)]" />
+    </ItemGroup>
+
+    <!-- Generated: one PackageReference per aggregate language pack. -->
+    <Import Project="LanguagePacks.g.props" />
+</Project>

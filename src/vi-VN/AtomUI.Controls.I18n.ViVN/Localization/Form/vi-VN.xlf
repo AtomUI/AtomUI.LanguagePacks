@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xliff version="2.1" srcLang="en-US" trgLang="vi-VN" xmlns="urn:oasis:names:tc:xliff:document:2.0">
+  <file id="AtomUI.Controls.Localization.FormLangResourceKind">
+    <unit id="FieldRequired">
+      <segment>
+        <source>{0} is required.</source>
+        <target state="translated">{0} là bắt buộc.</target>
+      </segment>
+    </unit>
+    <unit id="InvalidEmail">
+      <segment>
+        <source>Enter a valid email address for {0}.</source>
+        <target state="translated">Nhập địa chỉ email hợp lệ cho {0}.</target>
+      </segment>
+    </unit>
+    <unit id="InvalidLength">
+      <segment>
+        <source>{0} must be between {1} and {2} characters.</source>
+        <target state="translated">{0} phải có từ {1} đến {2} ký tự.</target>
+      </segment>
+    </unit>
+    <unit id="InvalidRange">
+      <segment>
+        <source>{0} must be between {1} and {2}.</source>
+        <target state="translated">{0} phải nằm trong khoảng từ {1} đến {2}.</target>
+      </segment>
+    </unit>
+    <unit id="InvalidUrl">
+      <segment>
+        <source>Enter a valid URL for {0}.</source>
+        <target state="translated">Nhập URL hợp lệ cho {0}.</target>
+      </segment>
+    </unit>
+    <unit id="InvalidValue">
+      <segment>
+        <source>Enter a valid value for {0}.</source>
+        <target state="translated">Nhập giá trị hợp lệ cho {0}.</target>
+      </segment>
+    </unit>
+  </file>
+</xliff>

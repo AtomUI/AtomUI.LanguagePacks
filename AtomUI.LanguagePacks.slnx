@@ -1,0 +1,72 @@
+<Solution>
+  <Folder Name="/src/ja-JP/">
+    <Project Path="src/ja-JP/AtomUI.Controls.I18n.JaJP/AtomUI.Controls.I18n.JaJP.csproj" />
+    <Project Path="src/ja-JP/AtomUI.Desktop.Controls.I18n.JaJP/AtomUI.Desktop.Controls.I18n.JaJP.csproj" />
+    <Project Path="src/ja-JP/AtomUI.Desktop.Controls.DataGrid.I18n.JaJP/AtomUI.Desktop.Controls.DataGrid.I18n.JaJP.csproj" />
+    <Project Path="src/ja-JP/AtomUI.Desktop.Controls.ColorPicker.I18n.JaJP/AtomUI.Desktop.Controls.ColorPicker.I18n.JaJP.csproj" />
+    <Project Path="src/ja-JP/AtomUI.I18n.JaJP/AtomUI.I18n.JaJP.csproj" />
+  </Folder>
+  <Folder Name="/src/ko-KR/">
+    <Project Path="src/ko-KR/AtomUI.Controls.I18n.KoKR/AtomUI.Controls.I18n.KoKR.csproj" />
+    <Project Path="src/ko-KR/AtomUI.Desktop.Controls.I18n.KoKR/AtomUI.Desktop.Controls.I18n.KoKR.csproj" />
+    <Project Path="src/ko-KR/AtomUI.Desktop.Controls.DataGrid.I18n.KoKR/AtomUI.Desktop.Controls.DataGrid.I18n.KoKR.csproj" />
+    <Project Path="src/ko-KR/AtomUI.Desktop.Controls.ColorPicker.I18n.KoKR/AtomUI.Desktop.Controls.ColorPicker.I18n.KoKR.csproj" />
+    <Project Path="src/ko-KR/AtomUI.I18n.KoKR/AtomUI.I18n.KoKR.csproj" />
+  </Folder>
+  <Folder Name="/src/de-DE/">
+    <Project Path="src/de-DE/AtomUI.Controls.I18n.DeDE/AtomUI.Controls.I18n.DeDE.csproj" />
+    <Project Path="src/de-DE/AtomUI.Desktop.Controls.I18n.DeDE/AtomUI.Desktop.Controls.I18n.DeDE.csproj" />
+    <Project Path="src/de-DE/AtomUI.Desktop.Controls.DataGrid.I18n.DeDE/AtomUI.Desktop.Controls.DataGrid.I18n.DeDE.csproj" />
+    <Project Path="src/de-DE/AtomUI.Desktop.Controls.ColorPicker.I18n.DeDE/AtomUI.Desktop.Controls.ColorPicker.I18n.DeDE.csproj" />
+    <Project Path="src/de-DE/AtomUI.I18n.DeDE/AtomUI.I18n.DeDE.csproj" />
+  </Folder>
+  <Folder Name="/src/fr-FR/">
+    <Project Path="src/fr-FR/AtomUI.Controls.I18n.FrFR/AtomUI.Controls.I18n.FrFR.csproj" />
+    <Project Path="src/fr-FR/AtomUI.Desktop.Controls.I18n.FrFR/AtomUI.Desktop.Controls.I18n.FrFR.csproj" />
+    <Project Path="src/fr-FR/AtomUI.Desktop.Controls.DataGrid.I18n.FrFR/AtomUI.Desktop.Controls.DataGrid.I18n.FrFR.csproj" />
+    <Project Path="src/fr-FR/AtomUI.Desktop.Controls.ColorPicker.I18n.FrFR/AtomUI.Desktop.Controls.ColorPicker.I18n.FrFR.csproj" />
+    <Project Path="src/fr-FR/AtomUI.I18n.FrFR/AtomUI.I18n.FrFR.csproj" />
+  </Folder>
+  <Folder Name="/src/es-ES/">
+    <Project Path="src/es-ES/AtomUI.Controls.I18n.EsES/AtomUI.Controls.I18n.EsES.csproj" />
+    <Project Path="src/es-ES/AtomUI.Desktop.Controls.I18n.EsES/AtomUI.Desktop.Controls.I18n.EsES.csproj" />
+    <Project Path="src/es-ES/AtomUI.Desktop.Controls.DataGrid.I18n.EsES/AtomUI.Desktop.Controls.DataGrid.I18n.EsES.csproj" />
+    <Project Path="src/es-ES/AtomUI.Desktop.Controls.ColorPicker.I18n.EsES/AtomUI.Desktop.Controls.ColorPicker.I18n.EsES.csproj" />
+    <Project Path="src/es-ES/AtomUI.I18n.EsES/AtomUI.I18n.EsES.csproj" />
+  </Folder>
+  <Folder Name="/src/ru-RU/">
+    <Project Path="src/ru-RU/AtomUI.Controls.I18n.RuRU/AtomUI.Controls.I18n.RuRU.csproj" />
+    <Project Path="src/ru-RU/AtomUI.Desktop.Controls.I18n.RuRU/AtomUI.Desktop.Controls.I18n.RuRU.csproj" />
+    <Project Path="src/ru-RU/AtomUI.Desktop.Controls.DataGrid.I18n.RuRU/AtomUI.Desktop.Controls.DataGrid.I18n.RuRU.csproj" />
+    <Project Path="src/ru-RU/AtomUI.Desktop.Controls.ColorPicker.I18n.RuRU/AtomUI.Desktop.Controls.ColorPicker.I18n.RuRU.csproj" />
+    <Project Path="src/ru-RU/AtomUI.I18n.RuRU/AtomUI.I18n.RuRU.csproj" />
+  </Folder>
+  <Folder Name="/src/it-IT/">
+    <Project Path="src/it-IT/AtomUI.Controls.I18n.ItIT/AtomUI.Controls.I18n.ItIT.csproj" />
+    <Project Path="src/it-IT/AtomUI.Desktop.Controls.I18n.ItIT/AtomUI.Desktop.Controls.I18n.ItIT.csproj" />
+    <Project Path="src/it-IT/AtomUI.Desktop.Controls.DataGrid.I18n.ItIT/AtomUI.Desktop.Controls.DataGrid.I18n.ItIT.csproj" />
+    <Project Path="src/it-IT/AtomUI.Desktop.Controls.ColorPicker.I18n.ItIT/AtomUI.Desktop.Controls.ColorPicker.I18n.ItIT.csproj" />
+    <Project Path="src/it-IT/AtomUI.I18n.ItIT/AtomUI.I18n.ItIT.csproj" />
+  </Folder>
+  <Folder Name="/src/ar-SA/">
+    <Project Path="src/ar-SA/AtomUI.Controls.I18n.ArSA/AtomUI.Controls.I18n.ArSA.csproj" />
+    <Project Path="src/ar-SA/AtomUI.Desktop.Controls.I18n.ArSA/AtomUI.Desktop.Controls.I18n.ArSA.csproj" />
+    <Project Path="src/ar-SA/AtomUI.Desktop.Controls.DataGrid.I18n.ArSA/AtomUI.Desktop.Controls.DataGrid.I18n.ArSA.csproj" />
+    <Project Path="src/ar-SA/AtomUI.Desktop.Controls.ColorPicker.I18n.ArSA/AtomUI.Desktop.Controls.ColorPicker.I18n.ArSA.csproj" />
+    <Project Path="src/ar-SA/AtomUI.I18n.ArSA/AtomUI.I18n.ArSA.csproj" />
+  </Folder>
+  <Folder Name="/src/tr-TR/">
+    <Project Path="src/tr-TR/AtomUI.Controls.I18n.TrTR/AtomUI.Controls.I18n.TrTR.csproj" />
+    <Project Path="src/tr-TR/AtomUI.Desktop.Controls.I18n.TrTR/AtomUI.Desktop.Controls.I18n.TrTR.csproj" />
+    <Project Path="src/tr-TR/AtomUI.Desktop.Controls.DataGrid.I18n.TrTR/AtomUI.Desktop.Controls.DataGrid.I18n.TrTR.csproj" />
+    <Project Path="src/tr-TR/AtomUI.Desktop.Controls.ColorPicker.I18n.TrTR/AtomUI.Desktop.Controls.ColorPicker.I18n.TrTR.csproj" />
+    <Project Path="src/tr-TR/AtomUI.I18n.TrTR/AtomUI.I18n.TrTR.csproj" />
+  </Folder>
+  <Folder Name="/src/vi-VN/">
+    <Project Path="src/vi-VN/AtomUI.Controls.I18n.ViVN/AtomUI.Controls.I18n.ViVN.csproj" />
+    <Project Path="src/vi-VN/AtomUI.Desktop.Controls.I18n.ViVN/AtomUI.Desktop.Controls.I18n.ViVN.csproj" />
+    <Project Path="src/vi-VN/AtomUI.Desktop.Controls.DataGrid.I18n.ViVN/AtomUI.Desktop.Controls.DataGrid.I18n.ViVN.csproj" />
+    <Project Path="src/vi-VN/AtomUI.Desktop.Controls.ColorPicker.I18n.ViVN/AtomUI.Desktop.Controls.ColorPicker.I18n.ViVN.csproj" />
+    <Project Path="src/vi-VN/AtomUI.I18n.ViVN/AtomUI.I18n.ViVN.csproj" />
+  </Folder>
+</Solution>

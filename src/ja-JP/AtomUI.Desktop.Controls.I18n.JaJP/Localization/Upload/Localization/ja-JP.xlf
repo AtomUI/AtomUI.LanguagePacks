@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xliff version="2.1" srcLang="en-US" trgLang="ja-JP" xmlns="urn:oasis:names:tc:xliff:document:2.0">
+  <file id="AtomUI.Desktop.Controls.Localization.UploadLangResourceKind">
+    <unit id="Download">
+      <segment>
+        <source>Download file</source>
+        <target state="translated">ファイルをダウンロード</target>
+      </segment>
+    </unit>
+    <unit id="DragUploadHead">
+      <segment>
+        <source>Click or drag file to this area to upload</source>
+        <target state="translated">ここをクリックするか、ファイルをドラッグしてアップロード</target>
+      </segment>
+    </unit>
+    <unit id="Preview">
+      <segment>
+        <source>Preview file</source>
+        <target state="translated">ファイルをプレビュー</target>
+      </segment>
+    </unit>
+    <unit id="Queued">
+      <segment>
+        <source>Queued...</source>
+        <target state="translated">待機中...</target>
+      </segment>
+    </unit>
+    <unit id="Ready">
+      <segment>
+        <source>Waiting to upload</source>
+        <target state="translated">アップロード待ち</target>
+      </segment>
+    </unit>
+    <unit id="Rejected">
+      <segment>
+        <source>Not accepted</source>
+        <target state="translated">受け付けられません</target>
+      </segment>
+    </unit>
+    <unit id="Remove">
+      <segment>
+        <source>Remove file</source>
+        <target state="translated">ファイルを削除</target>
+      </segment>
+    </unit>
+    <unit id="Retry">
+      <segment>
+        <source>Retry upload</source>
+        <target state="translated">アップロードを再試行</target>
+      </segment>
+    </unit>
+    <unit id="SourceReleased">
+      <segment>
+        <source>Select the file again to upload it.</source>
+        <target state="translated">アップロードするには、ファイルをもう一度選択してください。</target>
+      </segment>
+    </unit>
+    <unit id="UploadFailed">
+      <segment>
+        <source>Upload failed</source>
+        <target state="translated">アップロードに失敗しました</target>
+      </segment>
+    </unit>
+    <unit id="Uploading">
+      <segment>
+        <source>Uploading...</source>
+        <target state="translated">アップロード中...</target>
+      </segment>
+    </unit>
+  </file>
+</xliff>

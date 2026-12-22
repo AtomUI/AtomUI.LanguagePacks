@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xliff version="2.1" srcLang="en-US" trgLang="ru-RU" xmlns="urn:oasis:names:tc:xliff:document:2.0">
+  <file id="AtomUI.Controls.Localization.FormLangResourceKind">
+    <unit id="FieldRequired">
+      <segment>
+        <source>{0} is required.</source>
+        <target state="translated">Поле «{0}» обязательно для заполнения.</target>
+      </segment>
+    </unit>
+    <unit id="InvalidEmail">
+      <segment>
+        <source>Enter a valid email address for {0}.</source>
+        <target state="translated">Введите корректный адрес электронной почты в поле «{0}».</target>
+      </segment>
+    </unit>
+    <unit id="InvalidLength">
+      <segment>
+        <source>{0} must be between {1} and {2} characters.</source>
+        <target state="translated">Длина поля «{0}» должна быть от {1} до {2} символов.</target>
+      </segment>
+    </unit>
+    <unit id="InvalidRange">
+      <segment>
+        <source>{0} must be between {1} and {2}.</source>
+        <target state="translated">Значение поля «{0}» должно быть от {1} до {2}.</target>
+      </segment>
+    </unit>
+    <unit id="InvalidUrl">
+      <segment>
+        <source>Enter a valid URL for {0}.</source>
+        <target state="translated">Введите корректный URL в поле «{0}».</target>
+      </segment>
+    </unit>
+    <unit id="InvalidValue">
+      <segment>
+        <source>Enter a valid value for {0}.</source>
+        <target state="translated">Введите корректное значение в поле «{0}».</target>
+      </segment>
+    </unit>
+  </file>
+</xliff>

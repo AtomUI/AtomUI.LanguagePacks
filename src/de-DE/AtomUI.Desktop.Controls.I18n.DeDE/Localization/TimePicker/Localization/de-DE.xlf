@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xliff version="2.1" srcLang="en-US" trgLang="de-DE" xmlns="urn:oasis:names:tc:xliff:document:2.0">
+  <file id="AtomUI.Desktop.Controls.Localization.TimePickerLangResourceKind">
+    <unit id="AMText">
+      <segment>
+        <source>AM</source>
+        <target state="translated">AM</target>
+      </segment>
+    </unit>
+    <unit id="InvalidTime">
+      <segment>
+        <source>Enter a time that matches the format, step and limits.</source>
+        <target state="translated">Geben Sie eine Uhrzeit ein, die dem Format, der Schrittweite und den Grenzen entspricht.</target>
+      </segment>
+    </unit>
+    <unit id="Now">
+      <segment>
+        <source>Now</source>
+        <target state="translated">Jetzt</target>
+      </segment>
+    </unit>
+    <unit id="PMText">
+      <segment>
+        <source>PM</source>
+        <target state="translated">PM</target>
+      </segment>
+    </unit>
+  </file>
+</xliff>

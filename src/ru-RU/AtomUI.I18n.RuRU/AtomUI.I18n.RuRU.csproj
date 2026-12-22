@@ -1,0 +1,14 @@
+<Project Sdk="Microsoft.NET.Sdk">
+    <PropertyGroup>
+        <Description>Aggregate Russian (ru-RU) translations for official AtomUI components.</Description>
+        <AtomUILanguagePackAggregateSuffix>RuRU</AtomUILanguagePackAggregateSuffix>
+    </PropertyGroup>
+
+    <!-- Build order only. The exact [version] dependencies are declared by build/LanguagePack.Aggregate.nuspec. -->
+    <ItemGroup>
+        <ProjectReference Include="../AtomUI.Controls.I18n.RuRU/AtomUI.Controls.I18n.RuRU.csproj" ReferenceOutputAssembly="false" />
+        <ProjectReference Include="../AtomUI.Desktop.Controls.I18n.RuRU/AtomUI.Desktop.Controls.I18n.RuRU.csproj" ReferenceOutputAssembly="false" />
+        <ProjectReference Include="../AtomUI.Desktop.Controls.DataGrid.I18n.RuRU/AtomUI.Desktop.Controls.DataGrid.I18n.RuRU.csproj" ReferenceOutputAssembly="false" />
+        <ProjectReference Include="../AtomUI.Desktop.Controls.ColorPicker.I18n.RuRU/AtomUI.Desktop.Controls.ColorPicker.I18n.RuRU.csproj" ReferenceOutputAssembly="false" />
+    </ItemGroup>
+</Project>
