@@ -8,13 +8,13 @@
 
 - `AtomUIVersion` 是 nuget.org 上的最新 AtomUI 版本，且本库该版本的包尚未发布。
 - 全部条目为 `final`，每种语言的 Review log 已登记审校。
-- `main` 上的 CI 通过。
+- `release/6.0` 上待发布提交的 CI 通过。手动运行工作流时，在 **Use workflow from** 中选择 `release/6.0`。
 
 ## Job 结构
 
 | Job | 作用 |
 |---|---|
-| `CheckAtomUIVersion` | 正式发布时限定仓库 `AtomUI/AtomUI.LanguagePacks`、分支 `main`，`TargetRef` 只能是 `main` 或本次运行的提交。运行 `check_atomui_version.py --require-unpublished`；重跑时允许已存在的版本，由推送 Job 比对内容。 |
+| `CheckAtomUIVersion` | 正式发布时限定仓库 `AtomUI/AtomUI.LanguagePacks`、分支 `release/6.0`，`TargetRef` 只能是 `release/6.0` 或本次运行的提交。运行 `check_atomui_version.py --require-unpublished`；重跑时允许已存在的版本，由推送 Job 比对内容。 |
 | `BuildLanguagePacks` | 运行工具测试和 `lint_xliff.py --require-final`，以独立包缓存打包，`validate_nupkg.py` 校验 50 个包并写出 `release-manifest.json`（提交、版本、`atomui.version`、各包 SHA-256），推本地 feed 验证后上传产物。 |
 | `VerifyConsumers` | 在 Ubuntu、Windows、macOS 上下载同一产物，核对清单摘要，运行 Full 和 Minimal 消费验收。 |
 | `VerifyReleaseGates` | 只读检查发起人在源码提交上登记的 G1、G4、G5、G6 回执。 |
@@ -58,7 +58,7 @@ gh api repos/AtomUI/AtomUI.LanguagePacks/statuses/<source_commit> -f state=succe
 | NuGet 包所有者和登录账号 | `chinware` |
 | Scopes | **Push new packages and package versions** |
 
-`production` 仅允许 `main` 分支部署。NuGet 的 **Glob Patterns and Packages** 字段上限为 1,000 个字符。
+`production` 仅允许 `release/6.0` 分支部署。NuGet 的 **Glob Patterns and Packages** 字段上限为 1,000 个字符。
 每个模块和聚合包各用一条规则，通配符仅放在语言后缀的位置。
 
 ```text

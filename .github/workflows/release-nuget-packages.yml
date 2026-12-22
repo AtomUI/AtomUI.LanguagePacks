@@ -8,7 +8,7 @@ on:
             description: 'Branch, tag, or commit SHA to build'
             type: string
             required: true
-            default: 'main'
+            default: 'release/6.0'
          PublishToNuget:
             description: 'Publish to nuget.org'
             type: boolean
@@ -33,11 +33,11 @@ jobs:
             env:
                TARGET_REF: ${{ inputs.TargetRef }}
             run: |
-               if ($env:GITHUB_REPOSITORY -ine "AtomUI/AtomUI.LanguagePacks" -or $env:GITHUB_REF -cne "refs/heads/main") {
-                  throw "NuGet publication must be dispatched on AtomUI/AtomUI.LanguagePacks from main."
+               if ($env:GITHUB_REPOSITORY -ine "AtomUI/AtomUI.LanguagePacks" -or $env:GITHUB_REF -cne "refs/heads/release/6.0") {
+                  throw "NuGet publication must be dispatched on AtomUI/AtomUI.LanguagePacks from release/6.0."
                }
-               if ($env:TARGET_REF -cne "main" -and $env:TARGET_REF -ine $env:GITHUB_SHA) {
-                  throw "TargetRef must be main or the workflow commit SHA for NuGet publication."
+               if ($env:TARGET_REF -cne "release/6.0" -and $env:TARGET_REF -ine $env:GITHUB_SHA) {
+                  throw "TargetRef must be release/6.0 or the workflow commit SHA for NuGet publication."
                }
          -  uses: actions/checkout@v6
             with:

@@ -124,6 +124,13 @@ if __name__ == "__main__":
 
 
 class ReleaseStatusTests(unittest.TestCase):
+    def test_only_full_git_commit_ids_are_accepted(self):
+        import release_status
+        for commit in ("ab" * 20, "cd" * 32):
+            self.assertTrue(release_status.is_full_commit_id(commit))
+        for commit in ("abc1234", "a" * 41, "a" * 63, "g" * 64):
+            self.assertFalse(release_status.is_full_commit_id(commit))
+
     def status(self, gate, state="success", actor=7, digest="ab"):
         return {"context": f"atomui/i18n/1/2/{gate}", "state": state, "creator": {"id": actor},
                 "description": f"sha256:{digest}"}

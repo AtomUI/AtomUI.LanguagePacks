@@ -12,6 +12,11 @@ import time
 GATES = frozenset({"G1", "G4", "G5", "G6"})
 
 
+def is_full_commit_id(commit: str) -> bool:
+    # Git repositories use either SHA-1 or SHA-256 object IDs.
+    return len(commit) in (40, 64) and re.fullmatch("[0-9a-f]+", commit) is not None
+
+
 def missing_gates(pages, prefix, actor_id, digest):
     # GitHub returns the most recent status for each context first, including on retries.
     latest = {}
@@ -36,7 +41,7 @@ def main():
         raise SystemExit("Incomplete gate evidence. Check the package build and consumer jobs.")
     commit, digest = env["SOURCE_COMMIT"], env["MANIFEST_SHA256"].lower()
     run, artifact, actor = env["GITHUB_RUN_ID"], env["ARTIFACT_ID"], env["GITHUB_ACTOR_ID"]
-    if (not re.fullmatch("[0-9a-f]{40}", commit) or not re.fullmatch("[0-9a-f]{64}", digest)
+    if (not is_full_commit_id(commit) or not re.fullmatch("[0-9a-f]{64}", digest)
             or not all(value.isdecimal() for value in (run, artifact, actor))):
         raise SystemExit("Missing or invalid release identity.")
     prefix = f"atomui/i18n/{run}/{artifact}/"
