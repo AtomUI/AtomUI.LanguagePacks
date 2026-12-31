@@ -4,43 +4,43 @@
     <unit id="AscendTooltip">
       <segment>
         <source>Click to sort ascending</source>
-        <target state="translated">Nhấp để sắp xếp tăng dần</target>
+        <target state="final">Nhấp để sắp xếp tăng dần</target>
       </segment>
     </unit>
     <unit id="CancelConfirmText">
       <segment>
         <source>Sure to cancel?</source>
-        <target state="translated">Bạn có chắc muốn hủy?</target>
+        <target state="final">Bạn có chắc chắn muốn hủy không?</target>
       </segment>
     </unit>
     <unit id="CancelTooltip">
       <segment>
         <source>Click to cancel sorting</source>
-        <target state="translated">Nhấp để hủy sắp xếp</target>
+        <target state="final">Nhấp để hủy sắp xếp</target>
       </segment>
     </unit>
     <unit id="DeleteConfirmText">
       <segment>
         <source>Sure to delete?</source>
-        <target state="translated">Bạn có chắc muốn xóa?</target>
+        <target state="final">Bạn có chắc chắn muốn xóa không?</target>
       </segment>
     </unit>
     <unit id="DescendTooltip">
       <segment>
         <source>Click to sort descending</source>
-        <target state="translated">Nhấp để sắp xếp giảm dần</target>
+        <target state="final">Nhấp để sắp xếp giảm dần</target>
       </segment>
     </unit>
     <unit id="Operating">
       <segment>
         <source>Operation in progress, please wait.</source>
-        <target state="translated">Đang xử lý, vui lòng đợi.</target>
+        <target state="final">Đang xử lý, vui lòng đợi.</target>
       </segment>
     </unit>
     <unit id="SelectAllFilterItems">
       <segment>
         <source>Select all items</source>
-        <target state="translated">Chọn tất cả mục</target>
+        <target state="final">Chọn tất cả các mục</target>
       </segment>
     </unit>
   </file>

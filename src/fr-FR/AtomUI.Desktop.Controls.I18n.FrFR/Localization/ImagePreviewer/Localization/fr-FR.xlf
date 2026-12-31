@@ -4,13 +4,13 @@
     <unit id="ImageLoadFailed">
       <segment>
         <source>Image load failed</source>
-        <target state="translated">Échec du chargement de l'image</target>
+        <target state="final">Échec du chargement de l’image</target>
       </segment>
     </unit>
     <unit id="Preview">
       <segment>
         <source>Preview</source>
-        <target state="translated">Aperçu</target>
+        <target state="final">Aperçu</target>
       </segment>
     </unit>
   </file>

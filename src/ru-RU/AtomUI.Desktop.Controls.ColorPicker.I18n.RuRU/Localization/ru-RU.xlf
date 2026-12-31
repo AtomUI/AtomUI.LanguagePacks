@@ -4,19 +4,19 @@
     <unit id="Cancel">
       <segment>
         <source>Cancel</source>
-        <target state="translated">Отмена</target>
+        <target state="final">Отмена</target>
       </segment>
     </unit>
     <unit id="Confirm">
       <segment>
         <source>Confirm</source>
-        <target state="translated">Подтвердить</target>
+        <target state="final">Подтвердить</target>
       </segment>
     </unit>
     <unit id="EmptyColorText">
       <segment>
         <source>Transparent</source>
-        <target state="translated">Прозрачный</target>
+        <target state="final">Прозрачный</target>
       </segment>
     </unit>
   </file>

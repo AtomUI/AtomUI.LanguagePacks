@@ -4,67 +4,67 @@
     <unit id="Download">
       <segment>
         <source>Download file</source>
-        <target state="translated">Dosyayı indir</target>
+        <target state="final">Dosyayı indir</target>
       </segment>
     </unit>
     <unit id="DragUploadHead">
       <segment>
         <source>Click or drag file to this area to upload</source>
-        <target state="translated">Yüklemek için tıklayın veya dosyayı bu alana sürükleyin</target>
+        <target state="final">Dosya yüklemek için buraya tıklayın veya dosyayı bu alana sürükleyin.</target>
       </segment>
     </unit>
     <unit id="Preview">
       <segment>
         <source>Preview file</source>
-        <target state="translated">Dosyayı önizle</target>
+        <target state="final">Dosyayı önizle</target>
       </segment>
     </unit>
     <unit id="Queued">
       <segment>
         <source>Queued...</source>
-        <target state="translated">Sırada...</target>
+        <target state="final">Sırada…</target>
       </segment>
     </unit>
     <unit id="Ready">
       <segment>
         <source>Waiting to upload</source>
-        <target state="translated">Yükleme bekleniyor</target>
+        <target state="final">Yükleme bekleniyor</target>
       </segment>
     </unit>
     <unit id="Rejected">
       <segment>
         <source>Not accepted</source>
-        <target state="translated">Kabul edilmedi</target>
+        <target state="final">Kabul edilmedi</target>
       </segment>
     </unit>
     <unit id="Remove">
       <segment>
         <source>Remove file</source>
-        <target state="translated">Dosyayı kaldır</target>
+        <target state="final">Dosyayı kaldır</target>
       </segment>
     </unit>
     <unit id="Retry">
       <segment>
         <source>Retry upload</source>
-        <target state="translated">Yüklemeyi yeniden dene</target>
+        <target state="final">Yüklemeyi yeniden dene</target>
       </segment>
     </unit>
     <unit id="SourceReleased">
       <segment>
         <source>Select the file again to upload it.</source>
-        <target state="translated">Yüklemek için dosyayı yeniden seçin.</target>
+        <target state="final">Yüklemek için dosyayı yeniden seçin.</target>
       </segment>
     </unit>
     <unit id="UploadFailed">
       <segment>
         <source>Upload failed</source>
-        <target state="translated">Yükleme başarısız</target>
+        <target state="final">Yükleme başarısız</target>
       </segment>
     </unit>
     <unit id="Uploading">
       <segment>
         <source>Uploading...</source>
-        <target state="translated">Yükleniyor...</target>
+        <target state="final">Dosya yükleniyor…</target>
       </segment>
     </unit>
   </file>

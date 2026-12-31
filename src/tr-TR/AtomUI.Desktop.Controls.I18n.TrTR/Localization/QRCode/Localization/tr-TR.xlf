@@ -4,19 +4,19 @@
     <unit id="Expired">
       <segment>
         <source>QR code expired</source>
-        <target state="translated">QR kodunun süresi doldu</target>
+        <target state="final">QR kodunun süresi doldu</target>
       </segment>
     </unit>
     <unit id="Refresh">
       <segment>
         <source>Refresh</source>
-        <target state="translated">Yenile</target>
+        <target state="final">Yenile</target>
       </segment>
     </unit>
     <unit id="Scanned">
       <segment>
         <source>Scanned</source>
-        <target state="translated">Tarandı</target>
+        <target state="final">Tarandı</target>
       </segment>
     </unit>
   </file>

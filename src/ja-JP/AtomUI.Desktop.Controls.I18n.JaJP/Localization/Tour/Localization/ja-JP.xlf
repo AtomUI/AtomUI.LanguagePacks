@@ -4,19 +4,19 @@
     <unit id="Finish">
       <segment>
         <source>Finish</source>
-        <target state="translated">完了</target>
+        <target state="final">完了</target>
       </segment>
     </unit>
     <unit id="Next">
       <segment>
         <source>Next</source>
-        <target state="translated">次へ</target>
+        <target state="final">次へ</target>
       </segment>
     </unit>
     <unit id="Previous">
       <segment>
         <source>Previous</source>
-        <target state="translated">前へ</target>
+        <target state="final">前へ</target>
       </segment>
     </unit>
   </file>

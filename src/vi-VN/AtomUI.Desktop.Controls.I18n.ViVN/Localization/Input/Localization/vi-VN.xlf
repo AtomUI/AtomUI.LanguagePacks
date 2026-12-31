@@ -4,7 +4,7 @@
     <unit id="Search">
       <segment>
         <source>Search</source>
-        <target state="translated">Tìm kiếm</target>
+        <target state="final">Tìm kiếm</target>
       </segment>
     </unit>
   </file>

@@ -4,49 +4,49 @@
     <unit id="DeSelectAll">
       <segment>
         <source>deselect all data</source>
-        <target state="translated">Снять выделение со всех</target>
+        <target state="final">Снять выделение</target>
       </segment>
     </unit>
     <unit id="InvertSelectCurrentPage">
       <segment>
         <source>invert current page</source>
-        <target state="translated">Инвертировать выбор на странице</target>
+        <target state="final">Инвертировать выделение на этой странице</target>
       </segment>
     </unit>
     <unit id="Item">
       <segment>
         <source>item</source>
-        <target state="translated">элем.</target>
+        <target state="final">элем.</target>
       </segment>
     </unit>
     <unit id="Items">
       <segment>
         <source>items</source>
-        <target state="translated">элем.</target>
+        <target state="final">элем.</target>
       </segment>
     </unit>
     <unit id="RemoveAll">
       <segment>
         <source>remove all data</source>
-        <target state="translated">Удалить все</target>
+        <target state="final">Убрать все элементы</target>
       </segment>
     </unit>
     <unit id="RemoveCurrentPage">
       <segment>
         <source>remove current page</source>
-        <target state="translated">Удалить текущую страницу</target>
+        <target state="final">Убрать элементы с этой страницы</target>
       </segment>
     </unit>
     <unit id="SelectAll">
       <segment>
         <source>select all data</source>
-        <target state="translated">Выбрать все</target>
+        <target state="final">Выбрать всё</target>
       </segment>
     </unit>
     <unit id="SelectCurrentPage">
       <segment>
         <source>select current page</source>
-        <target state="translated">Выбрать текущую страницу</target>
+        <target state="final">Выбрать всё на этой странице</target>
       </segment>
     </unit>
   </file>

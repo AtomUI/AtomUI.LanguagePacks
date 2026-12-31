@@ -4,19 +4,19 @@
     <unit id="InvalidDate">
       <segment>
         <source>Enter a date that matches the format and limits.</source>
-        <target state="translated">Biçime ve sınırlara uygun bir tarih girin.</target>
+        <target state="final">Biçime ve sınırlara uygun bir tarih girin.</target>
       </segment>
     </unit>
     <unit id="Now">
       <segment>
         <source>Now</source>
-        <target state="translated">Şimdi</target>
+        <target state="final">Şimdi</target>
       </segment>
     </unit>
     <unit id="Today">
       <segment>
         <source>Today</source>
-        <target state="translated">Bugün</target>
+        <target state="final">Bugün</target>
       </segment>
     </unit>
   </file>

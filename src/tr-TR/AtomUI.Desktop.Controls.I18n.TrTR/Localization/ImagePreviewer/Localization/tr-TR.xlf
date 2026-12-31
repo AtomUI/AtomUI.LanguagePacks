@@ -4,13 +4,13 @@
     <unit id="ImageLoadFailed">
       <segment>
         <source>Image load failed</source>
-        <target state="translated">Görsel yüklenemedi</target>
+        <target state="final">Görsel yüklenemedi</target>
       </segment>
     </unit>
     <unit id="Preview">
       <segment>
         <source>Preview</source>
-        <target state="translated">Önizleme</target>
+        <target state="final">Önizleme</target>
       </segment>
     </unit>
   </file>

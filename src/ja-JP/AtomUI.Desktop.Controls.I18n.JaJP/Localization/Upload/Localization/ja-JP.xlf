@@ -4,67 +4,67 @@
     <unit id="Download">
       <segment>
         <source>Download file</source>
-        <target state="translated">ファイルをダウンロード</target>
+        <target state="final">ファイルをダウンロード</target>
       </segment>
     </unit>
     <unit id="DragUploadHead">
       <segment>
         <source>Click or drag file to this area to upload</source>
-        <target state="translated">ここをクリックするか、ファイルをドラッグしてアップロード</target>
+        <target state="final">クリックするか、ここにファイルをドラッグしてアップロードしてください。</target>
       </segment>
     </unit>
     <unit id="Preview">
       <segment>
         <source>Preview file</source>
-        <target state="translated">ファイルをプレビュー</target>
+        <target state="final">ファイルをプレビュー</target>
       </segment>
     </unit>
     <unit id="Queued">
       <segment>
         <source>Queued...</source>
-        <target state="translated">待機中...</target>
+        <target state="final">順番待ち…</target>
       </segment>
     </unit>
     <unit id="Ready">
       <segment>
         <source>Waiting to upload</source>
-        <target state="translated">アップロード待ち</target>
+        <target state="final">アップロード待ち</target>
       </segment>
     </unit>
     <unit id="Rejected">
       <segment>
         <source>Not accepted</source>
-        <target state="translated">受け付けられません</target>
+        <target state="final">受け付けられません</target>
       </segment>
     </unit>
     <unit id="Remove">
       <segment>
         <source>Remove file</source>
-        <target state="translated">ファイルを削除</target>
+        <target state="final">ファイルを一覧から削除</target>
       </segment>
     </unit>
     <unit id="Retry">
       <segment>
         <source>Retry upload</source>
-        <target state="translated">アップロードを再試行</target>
+        <target state="final">アップロードを再試行</target>
       </segment>
     </unit>
     <unit id="SourceReleased">
       <segment>
         <source>Select the file again to upload it.</source>
-        <target state="translated">アップロードするには、ファイルをもう一度選択してください。</target>
+        <target state="final">アップロードするには、ファイルをもう一度選択してください。</target>
       </segment>
     </unit>
     <unit id="UploadFailed">
       <segment>
         <source>Upload failed</source>
-        <target state="translated">アップロードに失敗しました</target>
+        <target state="final">アップロードに失敗しました</target>
       </segment>
     </unit>
     <unit id="Uploading">
       <segment>
         <source>Uploading...</source>
-        <target state="translated">アップロード中...</target>
+        <target state="final">アップロード中…</target>
       </segment>
     </unit>
   </file>

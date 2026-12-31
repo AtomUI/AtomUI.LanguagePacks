@@ -4,67 +4,67 @@
     <unit id="Download">
       <segment>
         <source>Download file</source>
-        <target state="translated">Scarica file</target>
+        <target state="final">Scarica file</target>
       </segment>
     </unit>
     <unit id="DragUploadHead">
       <segment>
         <source>Click or drag file to this area to upload</source>
-        <target state="translated">Fai clic o trascina un file in quest'area per caricarlo</target>
+        <target state="final">Fai clic qui o trascina un file in quest’area per caricarlo.</target>
       </segment>
     </unit>
     <unit id="Preview">
       <segment>
         <source>Preview file</source>
-        <target state="translated">Anteprima file</target>
+        <target state="final">Anteprima file</target>
       </segment>
     </unit>
     <unit id="Queued">
       <segment>
         <source>Queued...</source>
-        <target state="translated">In coda...</target>
+        <target state="final">In coda…</target>
       </segment>
     </unit>
     <unit id="Ready">
       <segment>
         <source>Waiting to upload</source>
-        <target state="translated">In attesa di caricamento</target>
+        <target state="final">In attesa di caricamento</target>
       </segment>
     </unit>
     <unit id="Rejected">
       <segment>
         <source>Not accepted</source>
-        <target state="translated">Non accettato</target>
+        <target state="final">Non accettato</target>
       </segment>
     </unit>
     <unit id="Remove">
       <segment>
         <source>Remove file</source>
-        <target state="translated">Rimuovi file</target>
+        <target state="final">Rimuovi file</target>
       </segment>
     </unit>
     <unit id="Retry">
       <segment>
         <source>Retry upload</source>
-        <target state="translated">Riprova caricamento</target>
+        <target state="final">Riprova a caricare il file</target>
       </segment>
     </unit>
     <unit id="SourceReleased">
       <segment>
         <source>Select the file again to upload it.</source>
-        <target state="translated">Seleziona di nuovo il file per caricarlo.</target>
+        <target state="final">Seleziona di nuovo il file per caricarlo.</target>
       </segment>
     </unit>
     <unit id="UploadFailed">
       <segment>
         <source>Upload failed</source>
-        <target state="translated">Caricamento non riuscito</target>
+        <target state="final">Caricamento non riuscito</target>
       </segment>
     </unit>
     <unit id="Uploading">
       <segment>
         <source>Uploading...</source>
-        <target state="translated">Caricamento in corso...</target>
+        <target state="final">Caricamento in corso…</target>
       </segment>
     </unit>
   </file>

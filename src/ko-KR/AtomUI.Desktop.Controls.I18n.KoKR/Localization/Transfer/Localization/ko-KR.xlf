@@ -4,49 +4,49 @@
     <unit id="DeSelectAll">
       <segment>
         <source>deselect all data</source>
-        <target state="translated">전체 선택 해제</target>
+        <target state="final">전체 선택 해제</target>
       </segment>
     </unit>
     <unit id="InvertSelectCurrentPage">
       <segment>
         <source>invert current page</source>
-        <target state="translated">현재 페이지 선택 반전</target>
+        <target state="final">현재 페이지 선택 반전</target>
       </segment>
     </unit>
     <unit id="Item">
       <segment>
         <source>item</source>
-        <target state="translated">개</target>
+        <target state="final">개</target>
       </segment>
     </unit>
     <unit id="Items">
       <segment>
         <source>items</source>
-        <target state="translated">개</target>
+        <target state="final">개</target>
       </segment>
     </unit>
     <unit id="RemoveAll">
       <segment>
         <source>remove all data</source>
-        <target state="translated">전체 삭제</target>
+        <target state="final">모든 항목 제거</target>
       </segment>
     </unit>
     <unit id="RemoveCurrentPage">
       <segment>
         <source>remove current page</source>
-        <target state="translated">현재 페이지 삭제</target>
+        <target state="final">현재 페이지의 항목 제거</target>
       </segment>
     </unit>
     <unit id="SelectAll">
       <segment>
         <source>select all data</source>
-        <target state="translated">전체 선택</target>
+        <target state="final">전체 선택</target>
       </segment>
     </unit>
     <unit id="SelectCurrentPage">
       <segment>
         <source>select current page</source>
-        <target state="translated">현재 페이지 선택</target>
+        <target state="final">현재 페이지의 모든 항목 선택</target>
       </segment>
     </unit>
   </file>

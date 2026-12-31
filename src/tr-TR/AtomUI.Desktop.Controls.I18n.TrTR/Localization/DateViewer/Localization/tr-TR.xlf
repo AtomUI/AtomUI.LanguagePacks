@@ -4,43 +4,43 @@
     <unit id="ChoosePeriod">
       <segment>
         <source>Choose month or year</source>
-        <target state="translated">Ay veya yıl seçin</target>
+        <target state="final">Ay veya yıl seçin</target>
       </segment>
     </unit>
     <unit id="NextPage">
       <segment>
         <source>Next page</source>
-        <target state="translated">Sonraki sayfa</target>
+        <target state="final">Sonraki sayfa</target>
       </segment>
     </unit>
     <unit id="NextPeriod">
       <segment>
         <source>Next period</source>
-        <target state="translated">Sonraki dönem</target>
+        <target state="final">Sonraki dönem</target>
       </segment>
     </unit>
     <unit id="PreviousPage">
       <segment>
         <source>Previous page</source>
-        <target state="translated">Önceki sayfa</target>
+        <target state="final">Önceki sayfa</target>
       </segment>
     </unit>
     <unit id="PreviousPeriod">
       <segment>
         <source>Previous period</source>
-        <target state="translated">Önceki dönem</target>
+        <target state="final">Önceki dönem</target>
       </segment>
     </unit>
     <unit id="Today">
       <segment>
         <source>Today</source>
-        <target state="translated">Bugün</target>
+        <target state="final">Bugün</target>
       </segment>
     </unit>
     <unit id="Week">
       <segment>
         <source>Week</source>
-        <target state="translated">Hafta</target>
+        <target state="final">Hafta</target>
       </segment>
     </unit>
   </file>

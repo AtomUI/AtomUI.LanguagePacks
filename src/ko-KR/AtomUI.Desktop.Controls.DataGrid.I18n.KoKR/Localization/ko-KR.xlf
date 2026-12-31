@@ -4,43 +4,43 @@
     <unit id="AscendTooltip">
       <segment>
         <source>Click to sort ascending</source>
-        <target state="translated">클릭하여 오름차순 정렬</target>
+        <target state="final">클릭하여 오름차순 정렬</target>
       </segment>
     </unit>
     <unit id="CancelConfirmText">
       <segment>
         <source>Sure to cancel?</source>
-        <target state="translated">취소하시겠습니까?</target>
+        <target state="final">취소하시겠습니까?</target>
       </segment>
     </unit>
     <unit id="CancelTooltip">
       <segment>
         <source>Click to cancel sorting</source>
-        <target state="translated">클릭하여 정렬 취소</target>
+        <target state="final">클릭하여 정렬 해제</target>
       </segment>
     </unit>
     <unit id="DeleteConfirmText">
       <segment>
         <source>Sure to delete?</source>
-        <target state="translated">삭제하시겠습니까?</target>
+        <target state="final">삭제하시겠습니까?</target>
       </segment>
     </unit>
     <unit id="DescendTooltip">
       <segment>
         <source>Click to sort descending</source>
-        <target state="translated">클릭하여 내림차순 정렬</target>
+        <target state="final">클릭하여 내림차순 정렬</target>
       </segment>
     </unit>
     <unit id="Operating">
       <segment>
         <source>Operation in progress, please wait.</source>
-        <target state="translated">작업 중입니다. 잠시 기다려 주세요.</target>
+        <target state="final">작업 중입니다. 잠시 기다려 주세요.</target>
       </segment>
     </unit>
     <unit id="SelectAllFilterItems">
       <segment>
         <source>Select all items</source>
-        <target state="translated">모든 항목 선택</target>
+        <target state="final">모든 항목 선택</target>
       </segment>
     </unit>
   </file>

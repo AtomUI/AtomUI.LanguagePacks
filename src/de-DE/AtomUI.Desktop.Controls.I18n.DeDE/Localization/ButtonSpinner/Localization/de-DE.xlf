@@ -4,13 +4,13 @@
     <unit id="Decrease">
       <segment>
         <source>Decrease</source>
-        <target state="translated">Verringern</target>
+        <target state="final">Verringern</target>
       </segment>
     </unit>
     <unit id="Increase">
       <segment>
         <source>Increase</source>
-        <target state="translated">Erhöhen</target>
+        <target state="final">Erhöhen</target>
       </segment>
     </unit>
   </file>

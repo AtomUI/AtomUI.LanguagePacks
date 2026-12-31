@@ -4,37 +4,37 @@
     <unit id="FieldRequired">
       <segment>
         <source>{0} is required.</source>
-        <target state="translated">{0} es obligatorio.</target>
+        <target state="final">El campo «{0}» es obligatorio.</target>
       </segment>
     </unit>
     <unit id="InvalidEmail">
       <segment>
         <source>Enter a valid email address for {0}.</source>
-        <target state="translated">Introduce una dirección de correo electrónico válida para {0}.</target>
+        <target state="final">Introduce una dirección de correo electrónico válida para {0}.</target>
       </segment>
     </unit>
     <unit id="InvalidLength">
       <segment>
         <source>{0} must be between {1} and {2} characters.</source>
-        <target state="translated">{0} debe tener entre {1} y {2} caracteres.</target>
+        <target state="final">{0} debe tener entre {1} y {2} caracteres.</target>
       </segment>
     </unit>
     <unit id="InvalidRange">
       <segment>
         <source>{0} must be between {1} and {2}.</source>
-        <target state="translated">{0} debe estar entre {1} y {2}.</target>
+        <target state="final">{0} debe estar entre {1} y {2}.</target>
       </segment>
     </unit>
     <unit id="InvalidUrl">
       <segment>
         <source>Enter a valid URL for {0}.</source>
-        <target state="translated">Introduce una URL válida para {0}.</target>
+        <target state="final">Introduce una URL válida para {0}.</target>
       </segment>
     </unit>
     <unit id="InvalidValue">
       <segment>
         <source>Enter a valid value for {0}.</source>
-        <target state="translated">Introduce un valor válido para {0}.</target>
+        <target state="final">Introduce un valor válido para {0}.</target>
       </segment>
     </unit>
   </file>

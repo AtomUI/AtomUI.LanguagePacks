@@ -4,115 +4,115 @@
     <unit id="Abort">
       <segment>
         <source>Abort</source>
-        <target state="translated">Abbrechen</target>
+        <target state="final">Vorgang abbrechen</target>
       </segment>
     </unit>
     <unit id="Apply">
       <segment>
         <source>Apply</source>
-        <target state="translated">Übernehmen</target>
+        <target state="final">Übernehmen</target>
       </segment>
     </unit>
     <unit id="Cancel">
       <segment>
         <source>Cancel</source>
-        <target state="translated">Abbrechen</target>
+        <target state="final">Abbrechen</target>
       </segment>
     </unit>
     <unit id="Close">
       <segment>
         <source>Close</source>
-        <target state="translated">Schließen</target>
+        <target state="final">Schließen</target>
       </segment>
     </unit>
     <unit id="Discard">
       <segment>
         <source>Discard</source>
-        <target state="translated">Verwerfen</target>
+        <target state="final">Verwerfen</target>
       </segment>
     </unit>
     <unit id="Help">
       <segment>
         <source>Help</source>
-        <target state="translated">Hilfe</target>
+        <target state="final">Hilfe</target>
       </segment>
     </unit>
     <unit id="Ignore">
       <segment>
         <source>Ignore</source>
-        <target state="translated">Ignorieren</target>
+        <target state="final">Ignorieren</target>
       </segment>
     </unit>
     <unit id="No">
       <segment>
         <source>No</source>
-        <target state="translated">Nein</target>
+        <target state="final">Nein</target>
       </segment>
     </unit>
     <unit id="NoToAll">
       <segment>
         <source>No to All</source>
-        <target state="translated">Nein, alle</target>
+        <target state="final">Nein für alle</target>
       </segment>
     </unit>
     <unit id="Ok">
       <segment>
         <source>OK</source>
-        <target state="translated">OK</target>
+        <target state="final">OK</target>
       </segment>
     </unit>
     <unit id="Open">
       <segment>
         <source>Open</source>
-        <target state="translated">Öffnen</target>
+        <target state="final">Öffnen</target>
       </segment>
     </unit>
     <unit id="Reload">
       <segment>
         <source>Reload</source>
-        <target state="translated">Neu laden</target>
+        <target state="final">Neu laden</target>
       </segment>
     </unit>
     <unit id="Reset">
       <segment>
         <source>Reset</source>
-        <target state="translated">Zurücksetzen</target>
+        <target state="final">Zurücksetzen</target>
       </segment>
     </unit>
     <unit id="RestoreDefaults">
       <segment>
         <source>Restore Defaults</source>
-        <target state="translated">Standardwerte wiederherstellen</target>
+        <target state="final">Standardwerte wiederherstellen</target>
       </segment>
     </unit>
     <unit id="Retry">
       <segment>
         <source>Retry</source>
-        <target state="translated">Wiederholen</target>
+        <target state="final">Wiederholen</target>
       </segment>
     </unit>
     <unit id="Save">
       <segment>
         <source>Save</source>
-        <target state="translated">Speichern</target>
+        <target state="final">Speichern</target>
       </segment>
     </unit>
     <unit id="SaveAll">
       <segment>
         <source>Save All</source>
-        <target state="translated">Alle speichern</target>
+        <target state="final">Alle speichern</target>
       </segment>
     </unit>
     <unit id="Yes">
       <segment>
         <source>Yes</source>
-        <target state="translated">Ja</target>
+        <target state="final">Ja</target>
       </segment>
     </unit>
     <unit id="YesToAll">
       <segment>
         <source>Yes to All</source>
-        <target state="translated">Ja, alle</target>
+        <target state="final">Ja für alle</target>
       </segment>
     </unit>
   </file>

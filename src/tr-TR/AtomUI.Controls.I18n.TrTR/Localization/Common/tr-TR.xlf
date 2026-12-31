@@ -4,103 +4,103 @@
     <unit id="Cancel">
       <segment>
         <source>Cancel</source>
-        <target state="translated">İptal</target>
+        <target state="final">İptal</target>
       </segment>
     </unit>
     <unit id="Clear">
       <segment>
         <source>Clear</source>
-        <target state="translated">Temizle</target>
+        <target state="final">Temizle</target>
       </segment>
     </unit>
     <unit id="Close">
       <segment>
         <source>Close</source>
-        <target state="translated">Kapat</target>
+        <target state="final">Kapat</target>
       </segment>
     </unit>
     <unit id="Delete">
       <segment>
         <source>Delete</source>
-        <target state="translated">Sil</target>
+        <target state="final">Sil</target>
       </segment>
     </unit>
     <unit id="Edit">
       <segment>
         <source>Edit</source>
-        <target state="translated">Düzenle</target>
+        <target state="final">Düzenle</target>
       </segment>
     </unit>
     <unit id="HidePassword">
       <segment>
         <source>Hide password</source>
-        <target state="translated">Parolayı gizle</target>
+        <target state="final">Parolayı gizle</target>
       </segment>
     </unit>
     <unit id="Loading">
       <segment>
         <source>Loading</source>
-        <target state="translated">Yükleniyor</target>
+        <target state="final">Yükleniyor</target>
       </segment>
     </unit>
     <unit id="NoData">
       <segment>
         <source>No data</source>
-        <target state="translated">Veri yok</target>
+        <target state="final">Veri yok</target>
       </segment>
     </unit>
     <unit id="Ok">
       <segment>
         <source>Ok</source>
-        <target state="translated">Tamam</target>
+        <target state="final">Tamam</target>
       </segment>
     </unit>
     <unit id="Optional">
       <segment>
         <source>(optional)</source>
-        <target state="translated">(isteğe bağlı)</target>
+        <target state="final">(isteğe bağlı)</target>
       </segment>
     </unit>
     <unit id="OtpInvalid">
       <segment>
         <source>Invalid code</source>
-        <target state="translated">Geçersiz kod</target>
+        <target state="final">Geçersiz kod</target>
       </segment>
     </unit>
     <unit id="OtpPosition">
       <segment>
         <source>Position {0} of {1}</source>
-        <target state="translated">Konum {0} / {1}</target>
+        <target state="final">{0}. karakter (toplam {1})</target>
       </segment>
     </unit>
     <unit id="Required">
       <segment>
         <source>(required)</source>
-        <target state="translated">(zorunlu)</target>
+        <target state="final">(zorunlu)</target>
       </segment>
     </unit>
     <unit id="Reset">
       <segment>
         <source>Reset</source>
-        <target state="translated">Sıfırla</target>
+        <target state="final">Sıfırla</target>
       </segment>
     </unit>
     <unit id="Save">
       <segment>
         <source>Save</source>
-        <target state="translated">Kaydet</target>
+        <target state="final">Kaydet</target>
       </segment>
     </unit>
     <unit id="ShowPassword">
       <segment>
         <source>Show password</source>
-        <target state="translated">Parolayı göster</target>
+        <target state="final">Parolayı göster</target>
       </segment>
     </unit>
     <unit id="Submit">
       <segment>
         <source>Submit</source>
-        <target state="translated">Gönder</target>
+        <target state="final">Gönder</target>
       </segment>
     </unit>
   </file>

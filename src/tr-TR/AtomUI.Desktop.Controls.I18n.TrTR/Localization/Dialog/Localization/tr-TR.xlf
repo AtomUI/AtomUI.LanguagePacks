@@ -4,115 +4,115 @@
     <unit id="Abort">
       <segment>
         <source>Abort</source>
-        <target state="translated">Durdur</target>
+        <target state="final">Durdur</target>
       </segment>
     </unit>
     <unit id="Apply">
       <segment>
         <source>Apply</source>
-        <target state="translated">Uygula</target>
+        <target state="final">Uygula</target>
       </segment>
     </unit>
     <unit id="Cancel">
       <segment>
         <source>Cancel</source>
-        <target state="translated">İptal</target>
+        <target state="final">İptal</target>
       </segment>
     </unit>
     <unit id="Close">
       <segment>
         <source>Close</source>
-        <target state="translated">Kapat</target>
+        <target state="final">Kapat</target>
       </segment>
     </unit>
     <unit id="Discard">
       <segment>
         <source>Discard</source>
-        <target state="translated">Vazgeç</target>
+        <target state="final">Değişiklikleri at</target>
       </segment>
     </unit>
     <unit id="Help">
       <segment>
         <source>Help</source>
-        <target state="translated">Yardım</target>
+        <target state="final">Yardım</target>
       </segment>
     </unit>
     <unit id="Ignore">
       <segment>
         <source>Ignore</source>
-        <target state="translated">Yoksay</target>
+        <target state="final">Yok say</target>
       </segment>
     </unit>
     <unit id="No">
       <segment>
         <source>No</source>
-        <target state="translated">Hayır</target>
+        <target state="final">Hayır</target>
       </segment>
     </unit>
     <unit id="NoToAll">
       <segment>
         <source>No to All</source>
-        <target state="translated">Tümüne hayır</target>
+        <target state="final">Tümüne hayır</target>
       </segment>
     </unit>
     <unit id="Ok">
       <segment>
         <source>OK</source>
-        <target state="translated">Tamam</target>
+        <target state="final">Tamam</target>
       </segment>
     </unit>
     <unit id="Open">
       <segment>
         <source>Open</source>
-        <target state="translated">Aç</target>
+        <target state="final">Aç</target>
       </segment>
     </unit>
     <unit id="Reload">
       <segment>
         <source>Reload</source>
-        <target state="translated">Yeniden yükle</target>
+        <target state="final">Yeniden yükle</target>
       </segment>
     </unit>
     <unit id="Reset">
       <segment>
         <source>Reset</source>
-        <target state="translated">Sıfırla</target>
+        <target state="final">Sıfırla</target>
       </segment>
     </unit>
     <unit id="RestoreDefaults">
       <segment>
         <source>Restore Defaults</source>
-        <target state="translated">Varsayılanları geri yükle</target>
+        <target state="final">Varsayılanları geri yükle</target>
       </segment>
     </unit>
     <unit id="Retry">
       <segment>
         <source>Retry</source>
-        <target state="translated">Yeniden dene</target>
+        <target state="final">Yeniden dene</target>
       </segment>
     </unit>
     <unit id="Save">
       <segment>
         <source>Save</source>
-        <target state="translated">Kaydet</target>
+        <target state="final">Kaydet</target>
       </segment>
     </unit>
     <unit id="SaveAll">
       <segment>
         <source>Save All</source>
-        <target state="translated">Tümünü kaydet</target>
+        <target state="final">Tümünü kaydet</target>
       </segment>
     </unit>
     <unit id="Yes">
       <segment>
         <source>Yes</source>
-        <target state="translated">Evet</target>
+        <target state="final">Evet</target>
       </segment>
     </unit>
     <unit id="YesToAll">
       <segment>
         <source>Yes to All</source>
-        <target state="translated">Tümüne evet</target>
+        <target state="final">Tümüne evet</target>
       </segment>
     </unit>
   </file>

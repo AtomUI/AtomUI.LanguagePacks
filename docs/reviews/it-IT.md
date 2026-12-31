@@ -4,9 +4,9 @@ Language tag: `it-IT` · Package suffix: `ItIT` · Text direction: left-to-right
 
 ## Review status
 
-- 2026-12-21: AI-generated first translation of all units, state `translated`. Not reviewed by a native speaker.
+- 2026-12-21: Initial AI-generated translations recorded as `translated` before human review.
 - References: the English source, AtomUI zh-CN and pt-BR translations, Ant Design locale conventions and CLDR.
-- Promote a unit to `final` only after human review. The release workflow requires every unit to be `final`.
+- See the review log below for the approved version and scope.
 
 ## Glossary and decisions
 
@@ -14,16 +14,18 @@ Language tag: `it-IT` · Package suffix: `ItIT` · Text direction: left-to-right
 |---|---|---|
 | Address | tu | Informal imperative (`Inserisci`, `Fai clic`). |
 | item / items | elemento / elementi |  |
-| Form messages | {0} è obbligatorio. | Masculine default. |
+| Form messages | Il campo «{0}» è obbligatorio. | The adjective agrees with campo, regardless of the field label. |
+| Remove current page | Rimuovi gli elementi di questa pagina | Transfer removes items on the current page from the target list. |
 
 ## Review log
 
 | Date | Reviewer | Scope | Result |
 |---|---|---|---|
+| 2026-12-31 | qinware | 6.4.2 · All 114 units in 18 catalogs across four modules | Approved after human review |
 
 <!-- generated: scripts/review_report.py — edits below this line are overwritten -->
 
-Units: 114 (translated 114).
+Units: 114 (final 114).
 
 ## Checklist
 
@@ -33,34 +35,34 @@ Catalog: `AtomUI.Controls.Localization.CommonLangResourceKind`
 
 | Key | English source | Target | State |
 |---|---|---|---|
-| Cancel | Cancel | Annulla | translated |
-| Clear | Clear | Cancella | translated |
-| Close | Close | Chiudi | translated |
-| Delete | Delete | Elimina | translated |
-| Edit | Edit | Modifica | translated |
-| HidePassword | Hide password | Nascondi password | translated |
-| Loading | Loading | Caricamento | translated |
-| NoData | No data | Nessun dato | translated |
-| Ok | Ok | OK | translated |
-| Optional | (optional) | (facoltativo) | translated |
-| OtpInvalid | Invalid code | Codice non valido | translated |
-| OtpPosition | Position {0} of {1} | Posizione {0} di {1} | translated |
-| Required | (required) | (obbligatorio) | translated |
-| Reset | Reset | Reimposta | translated |
-| Save | Save | Salva | translated |
-| ShowPassword | Show password | Mostra password | translated |
-| Submit | Submit | Invia | translated |
+| Cancel | Cancel | Annulla | final |
+| Clear | Clear | Cancella | final |
+| Close | Close | Chiudi | final |
+| Delete | Delete | Elimina | final |
+| Edit | Edit | Modifica | final |
+| HidePassword | Hide password | Nascondi password | final |
+| Loading | Loading | Caricamento | final |
+| NoData | No data | Nessun dato | final |
+| Ok | Ok | OK | final |
+| Optional | (optional) | (facoltativo) | final |
+| OtpInvalid | Invalid code | Codice non valido | final |
+| OtpPosition | Position {0} of {1} | Posizione {0} di {1} | final |
+| Required | (required) | (obbligatorio) | final |
+| Reset | Reset | Reimposta | final |
+| Save | Save | Salva | final |
+| ShowPassword | Show password | Mostra password | final |
+| Submit | Submit | Invia | final |
 
 Catalog: `AtomUI.Controls.Localization.FormLangResourceKind`
 
 | Key | English source | Target | State |
 |---|---|---|---|
-| FieldRequired | {0} is required. | {0} è obbligatorio. | translated |
-| InvalidEmail | Enter a valid email address for {0}. | Inserisci un indirizzo email valido per {0}. | translated |
-| InvalidLength | {0} must be between {1} and {2} characters. | {0} deve contenere tra {1} e {2} caratteri. | translated |
-| InvalidRange | {0} must be between {1} and {2}. | {0} deve essere compreso tra {1} e {2}. | translated |
-| InvalidUrl | Enter a valid URL for {0}. | Inserisci un URL valido per {0}. | translated |
-| InvalidValue | Enter a valid value for {0}. | Inserisci un valore valido per {0}. | translated |
+| FieldRequired | {0} is required. | Il campo «{0}» è obbligatorio. | final |
+| InvalidEmail | Enter a valid email address for {0}. | Inserisci un indirizzo email valido per {0}. | final |
+| InvalidLength | {0} must be between {1} and {2} characters. | {0} deve contenere tra {1} e {2} caratteri. | final |
+| InvalidRange | {0} must be between {1} and {2}. | Il valore del campo «{0}» deve essere compreso tra {1} e {2}. | final |
+| InvalidUrl | Enter a valid URL for {0}. | Inserisci un URL valido per {0}. | final |
+| InvalidValue | Enter a valid value for {0}. | Inserisci un valore valido per {0}. | final |
 
 ### AtomUI.Desktop.Controls.I18n.ItIT
 
@@ -68,152 +70,152 @@ Catalog: `AtomUI.Desktop.Controls.Localization.ButtonSpinnerLangResourceKind`
 
 | Key | English source | Target | State |
 |---|---|---|---|
-| Decrease | Decrease | Diminuisci | translated |
-| Increase | Increase | Aumenta | translated |
+| Decrease | Decrease | Diminuisci | final |
+| Increase | Increase | Aumenta | final |
 
 Catalog: `AtomUI.Desktop.Controls.Localization.CalendarControlLangResourceKind`
 
 | Key | English source | Target | State |
 |---|---|---|---|
-| Month | Month | Mese | translated |
-| Week | Week | Settimana | translated |
-| Year | Year | Anno | translated |
-| YearSuffix | `(empty string)` | `(empty string)` | translated |
+| Month | Month | Mese | final |
+| Week | Week | Settimana | final |
+| Year | Year | Anno | final |
+| YearSuffix | `(empty string)` | `(empty string)` | final |
 
 Catalog: `AtomUI.Desktop.Controls.Localization.DatePickerLangResourceKind`
 
 | Key | English source | Target | State |
 |---|---|---|---|
-| InvalidDate | Enter a date that matches the format and limits. | Inserisci una data conforme al formato e ai limiti. | translated |
-| Now | Now | Adesso | translated |
-| Today | Today | Oggi | translated |
+| InvalidDate | Enter a date that matches the format and limits. | Inserisci una data nel formato richiesto e nell’intervallo consentito. | final |
+| Now | Now | Adesso | final |
+| Today | Today | Oggi | final |
 
 Catalog: `AtomUI.Desktop.Controls.Localization.DateViewerLangResourceKind`
 
 | Key | English source | Target | State |
 |---|---|---|---|
-| ChoosePeriod | Choose month or year | Scegli mese o anno | translated |
-| NextPage | Next page | Pagina successiva | translated |
-| NextPeriod | Next period | Periodo successivo | translated |
-| PreviousPage | Previous page | Pagina precedente | translated |
-| PreviousPeriod | Previous period | Periodo precedente | translated |
-| Today | Today | Oggi | translated |
-| Week | Week | Settimana | translated |
+| ChoosePeriod | Choose month or year | Scegli mese o anno | final |
+| NextPage | Next page | Pagina successiva | final |
+| NextPeriod | Next period | Periodo successivo | final |
+| PreviousPage | Previous page | Pagina precedente | final |
+| PreviousPeriod | Previous period | Periodo precedente | final |
+| Today | Today | Oggi | final |
+| Week | Week | Settimana | final |
 
 Catalog: `AtomUI.Desktop.Controls.Localization.DialogLangResourceKind`
 
 | Key | English source | Target | State |
 |---|---|---|---|
-| Abort | Abort | Interrompi | translated |
-| Apply | Apply | Applica | translated |
-| Cancel | Cancel | Annulla | translated |
-| Close | Close | Chiudi | translated |
-| Discard | Discard | Scarta | translated |
-| Help | Help | Guida | translated |
-| Ignore | Ignore | Ignora | translated |
-| No | No | No | translated |
-| NoToAll | No to All | No a tutti | translated |
-| Ok | OK | OK | translated |
-| Open | Open | Apri | translated |
-| Reload | Reload | Ricarica | translated |
-| Reset | Reset | Reimposta | translated |
-| RestoreDefaults | Restore Defaults | Ripristina predefiniti | translated |
-| Retry | Retry | Riprova | translated |
-| Save | Save | Salva | translated |
-| SaveAll | Save All | Salva tutto | translated |
-| Yes | Yes | Sì | translated |
-| YesToAll | Yes to All | Sì a tutti | translated |
+| Abort | Abort | Interrompi | final |
+| Apply | Apply | Applica | final |
+| Cancel | Cancel | Annulla | final |
+| Close | Close | Chiudi | final |
+| Discard | Discard | Scarta | final |
+| Help | Help | Guida | final |
+| Ignore | Ignore | Ignora | final |
+| No | No | No | final |
+| NoToAll | No to All | No a tutti | final |
+| Ok | OK | OK | final |
+| Open | Open | Apri | final |
+| Reload | Reload | Ricarica | final |
+| Reset | Reset | Reimposta | final |
+| RestoreDefaults | Restore Defaults | Ripristina valori predefiniti | final |
+| Retry | Retry | Riprova | final |
+| Save | Save | Salva | final |
+| SaveAll | Save All | Salva tutto | final |
+| Yes | Yes | Sì | final |
+| YesToAll | Yes to All | Sì a tutti | final |
 
 Catalog: `AtomUI.Desktop.Controls.Localization.ImagePreviewerLangResourceKind`
 
 | Key | English source | Target | State |
 |---|---|---|---|
-| ImageLoadFailed | Image load failed | Impossibile caricare l'immagine | translated |
-| Preview | Preview | Anteprima | translated |
+| ImageLoadFailed | Image load failed | Impossibile caricare l’immagine | final |
+| Preview | Preview | Anteprima | final |
 
 Catalog: `AtomUI.Desktop.Controls.Localization.SearchEditLangResourceKind`
 
 | Key | English source | Target | State |
 |---|---|---|---|
-| Search | Search | Cerca | translated |
+| Search | Search | Cerca | final |
 
 Catalog: `AtomUI.Desktop.Controls.Localization.PaginationLangResourceKind`
 
 | Key | English source | Target | State |
 |---|---|---|---|
-| JumpToText | Go to | Vai a | translated |
-| NextPageText | Next Page | Pagina successiva | translated |
-| NextPagesTextFormat | Next {0} Pages | {0} pagine successive | translated |
-| PageText | Page | pagina | translated |
-| PreviousPageText | Previous Page | Pagina precedente | translated |
-| PreviousPagesTextFormat | Previous {0} Pages | {0} pagine precedenti | translated |
-| TotalInfoFormat | Total ${Total} items | Totale: ${Total} elementi | translated |
+| JumpToText | Go to | Vai a | final |
+| NextPageText | Next Page | Pagina successiva | final |
+| NextPagesTextFormat | Next {0} Pages | {0} pagine successive | final |
+| PageText | Page | pagina | final |
+| PreviousPageText | Previous Page | Pagina precedente | final |
+| PreviousPagesTextFormat | Previous {0} Pages | {0} pagine precedenti | final |
+| TotalInfoFormat | Total ${Total} items | Totale elementi: ${Total} | final |
 
 Catalog: `AtomUI.Desktop.Controls.Localization.QRCodeLangResourceKind`
 
 | Key | English source | Target | State |
 |---|---|---|---|
-| Expired | QR code expired | Codice QR scaduto | translated |
-| Refresh | Refresh | Aggiorna | translated |
-| Scanned | Scanned | Scansionato | translated |
+| Expired | QR code expired | Codice QR scaduto | final |
+| Refresh | Refresh | Aggiorna | final |
+| Scanned | Scanned | Scansionato | final |
 
 Catalog: `AtomUI.Desktop.Controls.Localization.TabMenuLangResourceKind`
 
 | Key | English source | Target | State |
 |---|---|---|---|
-| Close | Close Tab | Chiudi scheda | translated |
-| CloseAbove | Close Tabs Above | Chiudi le schede sopra | translated |
-| CloseAll | Close All Tabs | Chiudi tutte le schede | translated |
-| CloseBelow | Close Tabs Below | Chiudi le schede sotto | translated |
-| CloseLeft | Close Tabs to the Left | Chiudi le schede a sinistra | translated |
-| CloseOthers | Close Other Tabs | Chiudi le altre schede | translated |
-| CloseRight | Close Tabs to the Right | Chiudi le schede a destra | translated |
+| Close | Close Tab | Chiudi scheda | final |
+| CloseAbove | Close Tabs Above | Chiudi le schede sopra | final |
+| CloseAll | Close All Tabs | Chiudi tutte le schede | final |
+| CloseBelow | Close Tabs Below | Chiudi le schede sotto | final |
+| CloseLeft | Close Tabs to the Left | Chiudi le schede a sinistra | final |
+| CloseOthers | Close Other Tabs | Chiudi le altre schede | final |
+| CloseRight | Close Tabs to the Right | Chiudi le schede a destra | final |
 
 Catalog: `AtomUI.Desktop.Controls.Localization.TimePickerLangResourceKind`
 
 | Key | English source | Target | State |
 |---|---|---|---|
-| AMText | AM | AM | translated |
-| InvalidTime | Enter a time that matches the format, step and limits. | Inserisci un orario conforme al formato, all'intervallo e ai limiti. | translated |
-| Now | Now | Adesso | translated |
-| PMText | PM | PM | translated |
+| AMText | AM | AM | final |
+| InvalidTime | Enter a time that matches the format, step and limits. | Inserisci un orario che rispetti il formato, il passo e i limiti indicati. | final |
+| Now | Now | Adesso | final |
+| PMText | PM | PM | final |
 
 Catalog: `AtomUI.Desktop.Controls.Localization.TourLangResourceKind`
 
 | Key | English source | Target | State |
 |---|---|---|---|
-| Finish | Finish | Fine | translated |
-| Next | Next | Avanti | translated |
-| Previous | Previous | Indietro | translated |
+| Finish | Finish | Fine | final |
+| Next | Next | Avanti | final |
+| Previous | Previous | Indietro | final |
 
 Catalog: `AtomUI.Desktop.Controls.Localization.TransferLangResourceKind`
 
 | Key | English source | Target | State |
 |---|---|---|---|
-| DeSelectAll | deselect all data | Deseleziona tutto | translated |
-| InvertSelectCurrentPage | invert current page | Inverti selezione della pagina corrente | translated |
-| Item | item | elemento | translated |
-| Items | items | elementi | translated |
-| RemoveAll | remove all data | Rimuovi tutto | translated |
-| RemoveCurrentPage | remove current page | Rimuovi pagina corrente | translated |
-| SelectAll | select all data | Seleziona tutto | translated |
-| SelectCurrentPage | select current page | Seleziona pagina corrente | translated |
+| DeSelectAll | deselect all data | Deseleziona tutto | final |
+| InvertSelectCurrentPage | invert current page | Inverti la selezione in questa pagina | final |
+| Item | item | elemento | final |
+| Items | items | elementi | final |
+| RemoveAll | remove all data | Rimuovi tutto | final |
+| RemoveCurrentPage | remove current page | Rimuovi gli elementi di questa pagina | final |
+| SelectAll | select all data | Seleziona tutto | final |
+| SelectCurrentPage | select current page | Seleziona tutto in questa pagina | final |
 
 Catalog: `AtomUI.Desktop.Controls.Localization.UploadLangResourceKind`
 
 | Key | English source | Target | State |
 |---|---|---|---|
-| Download | Download file | Scarica file | translated |
-| DragUploadHead | Click or drag file to this area to upload | Fai clic o trascina un file in quest'area per caricarlo | translated |
-| Preview | Preview file | Anteprima file | translated |
-| Queued | Queued... | In coda... | translated |
-| Ready | Waiting to upload | In attesa di caricamento | translated |
-| Rejected | Not accepted | Non accettato | translated |
-| Remove | Remove file | Rimuovi file | translated |
-| Retry | Retry upload | Riprova caricamento | translated |
-| SourceReleased | Select the file again to upload it. | Seleziona di nuovo il file per caricarlo. | translated |
-| UploadFailed | Upload failed | Caricamento non riuscito | translated |
-| Uploading | Uploading... | Caricamento in corso... | translated |
+| Download | Download file | Scarica file | final |
+| DragUploadHead | Click or drag file to this area to upload | Fai clic qui o trascina un file in quest’area per caricarlo. | final |
+| Preview | Preview file | Anteprima file | final |
+| Queued | Queued... | In coda… | final |
+| Ready | Waiting to upload | In attesa di caricamento | final |
+| Rejected | Not accepted | Non accettato | final |
+| Remove | Remove file | Rimuovi file | final |
+| Retry | Retry upload | Riprova a caricare il file | final |
+| SourceReleased | Select the file again to upload it. | Seleziona di nuovo il file per caricarlo. | final |
+| UploadFailed | Upload failed | Caricamento non riuscito | final |
+| Uploading | Uploading... | Caricamento in corso… | final |
 
 ### AtomUI.Desktop.Controls.DataGrid.I18n.ItIT
 
@@ -221,13 +223,13 @@ Catalog: `AtomUI.Desktop.Controls.Localization.DataGridLangResourceKind`
 
 | Key | English source | Target | State |
 |---|---|---|---|
-| AscendTooltip | Click to sort ascending | Fai clic per ordinare in modo crescente | translated |
-| CancelConfirmText | Sure to cancel? | Annullare davvero? | translated |
-| CancelTooltip | Click to cancel sorting | Fai clic per annullare l'ordinamento | translated |
-| DeleteConfirmText | Sure to delete? | Eliminare davvero? | translated |
-| DescendTooltip | Click to sort descending | Fai clic per ordinare in modo decrescente | translated |
-| Operating | Operation in progress, please wait. | Operazione in corso, attendere. | translated |
-| SelectAllFilterItems | Select all items | Seleziona tutti gli elementi | translated |
+| AscendTooltip | Click to sort ascending | Fai clic per ordinare in modo crescente | final |
+| CancelConfirmText | Sure to cancel? | Annullare davvero? | final |
+| CancelTooltip | Click to cancel sorting | Fai clic per annullare l’ordinamento | final |
+| DeleteConfirmText | Sure to delete? | Eliminare davvero? | final |
+| DescendTooltip | Click to sort descending | Fai clic per ordinare in modo decrescente | final |
+| Operating | Operation in progress, please wait. | Operazione in corso. Attendi. | final |
+| SelectAllFilterItems | Select all items | Seleziona tutti gli elementi | final |
 
 ### AtomUI.Desktop.Controls.ColorPicker.I18n.ItIT
 
@@ -235,6 +237,6 @@ Catalog: `AtomUI.Desktop.Controls.Localization.ColorPickerLangResourceKind`
 
 | Key | English source | Target | State |
 |---|---|---|---|
-| Cancel | Cancel | Annulla | translated |
-| Confirm | Confirm | Conferma | translated |
-| EmptyColorText | Transparent | Trasparente | translated |
+| Cancel | Cancel | Annulla | final |
+| Confirm | Confirm | Conferma | final |
+| EmptyColorText | Transparent | Trasparente | final |

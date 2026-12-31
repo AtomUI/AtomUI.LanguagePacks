@@ -4,49 +4,49 @@
     <unit id="DeSelectAll">
       <segment>
         <source>deselect all data</source>
-        <target state="translated">Bỏ chọn tất cả</target>
+        <target state="final">Bỏ chọn tất cả</target>
       </segment>
     </unit>
     <unit id="InvertSelectCurrentPage">
       <segment>
         <source>invert current page</source>
-        <target state="translated">Đảo ngược lựa chọn trang hiện tại</target>
+        <target state="final">Đảo ngược lựa chọn trên trang này</target>
       </segment>
     </unit>
     <unit id="Item">
       <segment>
         <source>item</source>
-        <target state="translated">mục</target>
+        <target state="final">mục</target>
       </segment>
     </unit>
     <unit id="Items">
       <segment>
         <source>items</source>
-        <target state="translated">mục</target>
+        <target state="final">mục</target>
       </segment>
     </unit>
     <unit id="RemoveAll">
       <segment>
         <source>remove all data</source>
-        <target state="translated">Xóa tất cả</target>
+        <target state="final">Loại bỏ tất cả các mục</target>
       </segment>
     </unit>
     <unit id="RemoveCurrentPage">
       <segment>
         <source>remove current page</source>
-        <target state="translated">Xóa trang hiện tại</target>
+        <target state="final">Loại bỏ các mục trên trang này</target>
       </segment>
     </unit>
     <unit id="SelectAll">
       <segment>
         <source>select all data</source>
-        <target state="translated">Chọn tất cả</target>
+        <target state="final">Chọn tất cả</target>
       </segment>
     </unit>
     <unit id="SelectCurrentPage">
       <segment>
         <source>select current page</source>
-        <target state="translated">Chọn trang hiện tại</target>
+        <target state="final">Chọn tất cả các mục trên trang này</target>
       </segment>
     </unit>
   </file>

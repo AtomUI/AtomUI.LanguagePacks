@@ -4,25 +4,25 @@
     <unit id="Month">
       <segment>
         <source>Month</source>
-        <target state="translated">Monat</target>
+        <target state="final">Monat</target>
       </segment>
     </unit>
     <unit id="Week">
       <segment>
         <source>Week</source>
-        <target state="translated">Woche</target>
+        <target state="final">Woche</target>
       </segment>
     </unit>
     <unit id="Year">
       <segment>
         <source>Year</source>
-        <target state="translated">Jahr</target>
+        <target state="final">Jahr</target>
       </segment>
     </unit>
     <unit id="YearSuffix">
       <segment>
         <source></source>
-        <target state="translated"></target>
+        <target state="final"></target>
       </segment>
     </unit>
   </file>

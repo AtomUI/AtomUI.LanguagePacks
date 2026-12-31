@@ -4,37 +4,37 @@
     <unit id="FieldRequired">
       <segment>
         <source>{0} is required.</source>
-        <target state="translated">{0} là bắt buộc.</target>
+        <target state="final">Bạn phải điền vào trường “{0}”.</target>
       </segment>
     </unit>
     <unit id="InvalidEmail">
       <segment>
         <source>Enter a valid email address for {0}.</source>
-        <target state="translated">Nhập địa chỉ email hợp lệ cho {0}.</target>
+        <target state="final">Nhập địa chỉ email hợp lệ cho {0}.</target>
       </segment>
     </unit>
     <unit id="InvalidLength">
       <segment>
         <source>{0} must be between {1} and {2} characters.</source>
-        <target state="translated">{0} phải có từ {1} đến {2} ký tự.</target>
+        <target state="final">{0} phải có từ {1} đến {2} ký tự.</target>
       </segment>
     </unit>
     <unit id="InvalidRange">
       <segment>
         <source>{0} must be between {1} and {2}.</source>
-        <target state="translated">{0} phải nằm trong khoảng từ {1} đến {2}.</target>
+        <target state="final">{0} phải nằm trong khoảng từ {1} đến {2}.</target>
       </segment>
     </unit>
     <unit id="InvalidUrl">
       <segment>
         <source>Enter a valid URL for {0}.</source>
-        <target state="translated">Nhập URL hợp lệ cho {0}.</target>
+        <target state="final">Nhập URL hợp lệ cho {0}.</target>
       </segment>
     </unit>
     <unit id="InvalidValue">
       <segment>
         <source>Enter a valid value for {0}.</source>
-        <target state="translated">Nhập giá trị hợp lệ cho {0}.</target>
+        <target state="final">Nhập giá trị hợp lệ cho {0}.</target>
       </segment>
     </unit>
   </file>

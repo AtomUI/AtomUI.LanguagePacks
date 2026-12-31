@@ -4,43 +4,43 @@
     <unit id="ChoosePeriod">
       <segment>
         <source>Choose month or year</source>
-        <target state="translated">月または年を選択</target>
+        <target state="final">月または年を選択</target>
       </segment>
     </unit>
     <unit id="NextPage">
       <segment>
         <source>Next page</source>
-        <target state="translated">次のページ</target>
+        <target state="final">次のページ</target>
       </segment>
     </unit>
     <unit id="NextPeriod">
       <segment>
         <source>Next period</source>
-        <target state="translated">次の期間</target>
+        <target state="final">次の期間</target>
       </segment>
     </unit>
     <unit id="PreviousPage">
       <segment>
         <source>Previous page</source>
-        <target state="translated">前のページ</target>
+        <target state="final">前のページ</target>
       </segment>
     </unit>
     <unit id="PreviousPeriod">
       <segment>
         <source>Previous period</source>
-        <target state="translated">前の期間</target>
+        <target state="final">前の期間</target>
       </segment>
     </unit>
     <unit id="Today">
       <segment>
         <source>Today</source>
-        <target state="translated">今日</target>
+        <target state="final">今日</target>
       </segment>
     </unit>
     <unit id="Week">
       <segment>
         <source>Week</source>
-        <target state="translated">週</target>
+        <target state="final">週</target>
       </segment>
     </unit>
   </file>

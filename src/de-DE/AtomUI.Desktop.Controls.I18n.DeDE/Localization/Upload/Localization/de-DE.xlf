@@ -4,67 +4,67 @@
     <unit id="Download">
       <segment>
         <source>Download file</source>
-        <target state="translated">Datei herunterladen</target>
+        <target state="final">Datei herunterladen</target>
       </segment>
     </unit>
     <unit id="DragUploadHead">
       <segment>
         <source>Click or drag file to this area to upload</source>
-        <target state="translated">Klicken oder Datei in diesen Bereich ziehen, um sie hochzuladen</target>
+        <target state="final">Klicken Sie hier oder ziehen Sie eine Datei in diesen Bereich, um sie hochzuladen.</target>
       </segment>
     </unit>
     <unit id="Preview">
       <segment>
         <source>Preview file</source>
-        <target state="translated">Dateivorschau</target>
+        <target state="final">Dateivorschau</target>
       </segment>
     </unit>
     <unit id="Queued">
       <segment>
         <source>Queued...</source>
-        <target state="translated">In Warteschlange...</target>
+        <target state="final">In der Warteschlange …</target>
       </segment>
     </unit>
     <unit id="Ready">
       <segment>
         <source>Waiting to upload</source>
-        <target state="translated">Wartet auf Upload</target>
+        <target state="final">Wartet auf Upload</target>
       </segment>
     </unit>
     <unit id="Rejected">
       <segment>
         <source>Not accepted</source>
-        <target state="translated">Nicht akzeptiert</target>
+        <target state="final">Nicht akzeptiert</target>
       </segment>
     </unit>
     <unit id="Remove">
       <segment>
         <source>Remove file</source>
-        <target state="translated">Datei entfernen</target>
+        <target state="final">Datei entfernen</target>
       </segment>
     </unit>
     <unit id="Retry">
       <segment>
         <source>Retry upload</source>
-        <target state="translated">Upload wiederholen</target>
+        <target state="final">Upload wiederholen</target>
       </segment>
     </unit>
     <unit id="SourceReleased">
       <segment>
         <source>Select the file again to upload it.</source>
-        <target state="translated">Wählen Sie die Datei erneut aus, um sie hochzuladen.</target>
+        <target state="final">Wählen Sie die Datei erneut aus, um sie hochzuladen.</target>
       </segment>
     </unit>
     <unit id="UploadFailed">
       <segment>
         <source>Upload failed</source>
-        <target state="translated">Upload fehlgeschlagen</target>
+        <target state="final">Upload fehlgeschlagen</target>
       </segment>
     </unit>
     <unit id="Uploading">
       <segment>
         <source>Uploading...</source>
-        <target state="translated">Wird hochgeladen...</target>
+        <target state="final">Wird hochgeladen …</target>
       </segment>
     </unit>
   </file>

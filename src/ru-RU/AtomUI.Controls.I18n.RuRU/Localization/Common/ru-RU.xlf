@@ -4,103 +4,103 @@
     <unit id="Cancel">
       <segment>
         <source>Cancel</source>
-        <target state="translated">Отмена</target>
+        <target state="final">Отмена</target>
       </segment>
     </unit>
     <unit id="Clear">
       <segment>
         <source>Clear</source>
-        <target state="translated">Очистить</target>
+        <target state="final">Очистить</target>
       </segment>
     </unit>
     <unit id="Close">
       <segment>
         <source>Close</source>
-        <target state="translated">Закрыть</target>
+        <target state="final">Закрыть</target>
       </segment>
     </unit>
     <unit id="Delete">
       <segment>
         <source>Delete</source>
-        <target state="translated">Удалить</target>
+        <target state="final">Удалить</target>
       </segment>
     </unit>
     <unit id="Edit">
       <segment>
         <source>Edit</source>
-        <target state="translated">Изменить</target>
+        <target state="final">Изменить</target>
       </segment>
     </unit>
     <unit id="HidePassword">
       <segment>
         <source>Hide password</source>
-        <target state="translated">Скрыть пароль</target>
+        <target state="final">Скрыть пароль</target>
       </segment>
     </unit>
     <unit id="Loading">
       <segment>
         <source>Loading</source>
-        <target state="translated">Загрузка</target>
+        <target state="final">Загрузка</target>
       </segment>
     </unit>
     <unit id="NoData">
       <segment>
         <source>No data</source>
-        <target state="translated">Нет данных</target>
+        <target state="final">Нет данных</target>
       </segment>
     </unit>
     <unit id="Ok">
       <segment>
         <source>Ok</source>
-        <target state="translated">ОК</target>
+        <target state="final">ОК</target>
       </segment>
     </unit>
     <unit id="Optional">
       <segment>
         <source>(optional)</source>
-        <target state="translated">(необязательно)</target>
+        <target state="final">(необязательно)</target>
       </segment>
     </unit>
     <unit id="OtpInvalid">
       <segment>
         <source>Invalid code</source>
-        <target state="translated">Неверный код</target>
+        <target state="final">Неверный код</target>
       </segment>
     </unit>
     <unit id="OtpPosition">
       <segment>
         <source>Position {0} of {1}</source>
-        <target state="translated">Позиция {0} из {1}</target>
+        <target state="final">Позиция {0} из {1}</target>
       </segment>
     </unit>
     <unit id="Required">
       <segment>
         <source>(required)</source>
-        <target state="translated">(обязательно)</target>
+        <target state="final">(обязательно)</target>
       </segment>
     </unit>
     <unit id="Reset">
       <segment>
         <source>Reset</source>
-        <target state="translated">Сбросить</target>
+        <target state="final">Сбросить</target>
       </segment>
     </unit>
     <unit id="Save">
       <segment>
         <source>Save</source>
-        <target state="translated">Сохранить</target>
+        <target state="final">Сохранить</target>
       </segment>
     </unit>
     <unit id="ShowPassword">
       <segment>
         <source>Show password</source>
-        <target state="translated">Показать пароль</target>
+        <target state="final">Показать пароль</target>
       </segment>
     </unit>
     <unit id="Submit">
       <segment>
         <source>Submit</source>
-        <target state="translated">Отправить</target>
+        <target state="final">Отправить</target>
       </segment>
     </unit>
   </file>

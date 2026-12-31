@@ -4,13 +4,13 @@
     <unit id="Decrease">
       <segment>
         <source>Decrease</source>
-        <target state="translated">減らす</target>
+        <target state="final">減らす</target>
       </segment>
     </unit>
     <unit id="Increase">
       <segment>
         <source>Increase</source>
-        <target state="translated">増やす</target>
+        <target state="final">増やす</target>
       </segment>
     </unit>
   </file>

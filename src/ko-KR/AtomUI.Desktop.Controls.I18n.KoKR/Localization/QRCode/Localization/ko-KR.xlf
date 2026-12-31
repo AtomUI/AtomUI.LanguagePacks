@@ -4,19 +4,19 @@
     <unit id="Expired">
       <segment>
         <source>QR code expired</source>
-        <target state="translated">QR 코드가 만료되었습니다</target>
+        <target state="final">QR 코드가 만료되었습니다</target>
       </segment>
     </unit>
     <unit id="Refresh">
       <segment>
         <source>Refresh</source>
-        <target state="translated">새로 고침</target>
+        <target state="final">새로 고침</target>
       </segment>
     </unit>
     <unit id="Scanned">
       <segment>
         <source>Scanned</source>
-        <target state="translated">스캔됨</target>
+        <target state="final">스캔됨</target>
       </segment>
     </unit>
   </file>

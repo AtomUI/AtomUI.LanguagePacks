@@ -4,67 +4,67 @@
     <unit id="Download">
       <segment>
         <source>Download file</source>
-        <target state="translated">Tải xuống tệp</target>
+        <target state="final">Tải xuống tệp</target>
       </segment>
     </unit>
     <unit id="DragUploadHead">
       <segment>
         <source>Click or drag file to this area to upload</source>
-        <target state="translated">Nhấp hoặc kéo tệp vào khu vực này để tải lên</target>
+        <target state="final">Nhấp vào đây hoặc kéo tệp vào vùng này để tải lên.</target>
       </segment>
     </unit>
     <unit id="Preview">
       <segment>
         <source>Preview file</source>
-        <target state="translated">Xem trước tệp</target>
+        <target state="final">Xem trước tệp</target>
       </segment>
     </unit>
     <unit id="Queued">
       <segment>
         <source>Queued...</source>
-        <target state="translated">Đang chờ...</target>
+        <target state="final">Trong hàng đợi…</target>
       </segment>
     </unit>
     <unit id="Ready">
       <segment>
         <source>Waiting to upload</source>
-        <target state="translated">Chờ tải lên</target>
+        <target state="final">Chờ tải lên</target>
       </segment>
     </unit>
     <unit id="Rejected">
       <segment>
         <source>Not accepted</source>
-        <target state="translated">Không được chấp nhận</target>
+        <target state="final">Không được chấp nhận</target>
       </segment>
     </unit>
     <unit id="Remove">
       <segment>
         <source>Remove file</source>
-        <target state="translated">Xóa tệp</target>
+        <target state="final">Gỡ tệp khỏi danh sách</target>
       </segment>
     </unit>
     <unit id="Retry">
       <segment>
         <source>Retry upload</source>
-        <target state="translated">Thử tải lên lại</target>
+        <target state="final">Thử tải lại tệp lên</target>
       </segment>
     </unit>
     <unit id="SourceReleased">
       <segment>
         <source>Select the file again to upload it.</source>
-        <target state="translated">Hãy chọn lại tệp để tải lên.</target>
+        <target state="final">Hãy chọn lại tệp để tải lên.</target>
       </segment>
     </unit>
     <unit id="UploadFailed">
       <segment>
         <source>Upload failed</source>
-        <target state="translated">Tải lên thất bại</target>
+        <target state="final">Tải lên thất bại</target>
       </segment>
     </unit>
     <unit id="Uploading">
       <segment>
         <source>Uploading...</source>
-        <target state="translated">Đang tải lên...</target>
+        <target state="final">Đang tải lên…</target>
       </segment>
     </unit>
   </file>

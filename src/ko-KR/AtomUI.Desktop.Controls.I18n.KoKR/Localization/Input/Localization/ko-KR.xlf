@@ -4,7 +4,7 @@
     <unit id="Search">
       <segment>
         <source>Search</source>
-        <target state="translated">검색</target>
+        <target state="final">검색</target>
       </segment>
     </unit>
   </file>

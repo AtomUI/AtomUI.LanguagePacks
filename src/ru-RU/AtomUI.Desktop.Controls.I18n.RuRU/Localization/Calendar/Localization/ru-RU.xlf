@@ -4,25 +4,25 @@
     <unit id="Month">
       <segment>
         <source>Month</source>
-        <target state="translated">Месяц</target>
+        <target state="final">Месяц</target>
       </segment>
     </unit>
     <unit id="Week">
       <segment>
         <source>Week</source>
-        <target state="translated">Неделя</target>
+        <target state="final">Неделя</target>
       </segment>
     </unit>
     <unit id="Year">
       <segment>
         <source>Year</source>
-        <target state="translated">Год</target>
+        <target state="final">Год</target>
       </segment>
     </unit>
     <unit id="YearSuffix">
       <segment>
         <source></source>
-        <target state="translated"></target>
+        <target state="final"></target>
       </segment>
     </unit>
   </file>

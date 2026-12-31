@@ -4,103 +4,103 @@
     <unit id="Cancel">
       <segment>
         <source>Cancel</source>
-        <target state="translated">إلغاء</target>
+        <target state="final">إلغاء</target>
       </segment>
     </unit>
     <unit id="Clear">
       <segment>
         <source>Clear</source>
-        <target state="translated">مسح</target>
+        <target state="final">مسح</target>
       </segment>
     </unit>
     <unit id="Close">
       <segment>
         <source>Close</source>
-        <target state="translated">إغلاق</target>
+        <target state="final">إغلاق</target>
       </segment>
     </unit>
     <unit id="Delete">
       <segment>
         <source>Delete</source>
-        <target state="translated">حذف</target>
+        <target state="final">حذف</target>
       </segment>
     </unit>
     <unit id="Edit">
       <segment>
         <source>Edit</source>
-        <target state="translated">تعديل</target>
+        <target state="final">تعديل</target>
       </segment>
     </unit>
     <unit id="HidePassword">
       <segment>
         <source>Hide password</source>
-        <target state="translated">إخفاء كلمة المرور</target>
+        <target state="final">إخفاء كلمة المرور</target>
       </segment>
     </unit>
     <unit id="Loading">
       <segment>
         <source>Loading</source>
-        <target state="translated">جارٍ التحميل</target>
+        <target state="final">جارٍ التحميل</target>
       </segment>
     </unit>
     <unit id="NoData">
       <segment>
         <source>No data</source>
-        <target state="translated">لا توجد بيانات</target>
+        <target state="final">لا توجد بيانات</target>
       </segment>
     </unit>
     <unit id="Ok">
       <segment>
         <source>Ok</source>
-        <target state="translated">موافق</target>
+        <target state="final">موافق</target>
       </segment>
     </unit>
     <unit id="Optional">
       <segment>
         <source>(optional)</source>
-        <target state="translated">(اختياري)</target>
+        <target state="final">(اختياري)</target>
       </segment>
     </unit>
     <unit id="OtpInvalid">
       <segment>
         <source>Invalid code</source>
-        <target state="translated">الرمز غير صالح</target>
+        <target state="final">الرمز غير صالح</target>
       </segment>
     </unit>
     <unit id="OtpPosition">
       <segment>
         <source>Position {0} of {1}</source>
-        <target state="translated">الموضع {0} من {1}</target>
+        <target state="final">الموضع {0} من {1}</target>
       </segment>
     </unit>
     <unit id="Required">
       <segment>
         <source>(required)</source>
-        <target state="translated">(مطلوب)</target>
+        <target state="final">(مطلوب)</target>
       </segment>
     </unit>
     <unit id="Reset">
       <segment>
         <source>Reset</source>
-        <target state="translated">إعادة تعيين</target>
+        <target state="final">إعادة تعيين</target>
       </segment>
     </unit>
     <unit id="Save">
       <segment>
         <source>Save</source>
-        <target state="translated">حفظ</target>
+        <target state="final">حفظ</target>
       </segment>
     </unit>
     <unit id="ShowPassword">
       <segment>
         <source>Show password</source>
-        <target state="translated">إظهار كلمة المرور</target>
+        <target state="final">إظهار كلمة المرور</target>
       </segment>
     </unit>
     <unit id="Submit">
       <segment>
         <source>Submit</source>
-        <target state="translated">إرسال</target>
+        <target state="final">إرسال</target>
       </segment>
     </unit>
   </file>

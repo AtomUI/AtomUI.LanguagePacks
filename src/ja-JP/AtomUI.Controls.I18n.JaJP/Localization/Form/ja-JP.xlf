@@ -4,37 +4,37 @@
     <unit id="FieldRequired">
       <segment>
         <source>{0} is required.</source>
-        <target state="translated">{0}は必須です。</target>
+        <target state="final">{0}は必須です。</target>
       </segment>
     </unit>
     <unit id="InvalidEmail">
       <segment>
         <source>Enter a valid email address for {0}.</source>
-        <target state="translated">{0}に有効なメールアドレスを入力してください。</target>
+        <target state="final">{0}に有効なメールアドレスを入力してください。</target>
       </segment>
     </unit>
     <unit id="InvalidLength">
       <segment>
         <source>{0} must be between {1} and {2} characters.</source>
-        <target state="translated">{0}は{1}～{2}文字で入力してください。</target>
+        <target state="final">{0}は{1}～{2}文字で入力してください。</target>
       </segment>
     </unit>
     <unit id="InvalidRange">
       <segment>
         <source>{0} must be between {1} and {2}.</source>
-        <target state="translated">{0}は{1}～{2}の範囲で入力してください。</target>
+        <target state="final">{0}は{1}～{2}の範囲で入力してください。</target>
       </segment>
     </unit>
     <unit id="InvalidUrl">
       <segment>
         <source>Enter a valid URL for {0}.</source>
-        <target state="translated">{0}に有効な URL を入力してください。</target>
+        <target state="final">{0}に有効な URL を入力してください。</target>
       </segment>
     </unit>
     <unit id="InvalidValue">
       <segment>
         <source>Enter a valid value for {0}.</source>
-        <target state="translated">{0}に有効な値を入力してください。</target>
+        <target state="final">{0}に有効な値を入力してください。</target>
       </segment>
     </unit>
   </file>

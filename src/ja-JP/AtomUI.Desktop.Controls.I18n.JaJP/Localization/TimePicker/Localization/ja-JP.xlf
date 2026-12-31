@@ -4,25 +4,25 @@
     <unit id="AMText">
       <segment>
         <source>AM</source>
-        <target state="translated">午前</target>
+        <target state="final">午前</target>
       </segment>
     </unit>
     <unit id="InvalidTime">
       <segment>
         <source>Enter a time that matches the format, step and limits.</source>
-        <target state="translated">形式、間隔、範囲に合った時刻を入力してください。</target>
+        <target state="final">形式、間隔、範囲に合った時刻を入力してください。</target>
       </segment>
     </unit>
     <unit id="Now">
       <segment>
         <source>Now</source>
-        <target state="translated">現在</target>
+        <target state="final">現在</target>
       </segment>
     </unit>
     <unit id="PMText">
       <segment>
         <source>PM</source>
-        <target state="translated">午後</target>
+        <target state="final">午後</target>
       </segment>
     </unit>
   </file>

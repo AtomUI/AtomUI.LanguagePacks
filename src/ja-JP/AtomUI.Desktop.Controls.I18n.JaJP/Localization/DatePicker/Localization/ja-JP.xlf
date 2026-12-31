@@ -4,19 +4,19 @@
     <unit id="InvalidDate">
       <segment>
         <source>Enter a date that matches the format and limits.</source>
-        <target state="translated">形式と範囲に合った日付を入力してください。</target>
+        <target state="final">形式と範囲に合った日付を入力してください。</target>
       </segment>
     </unit>
     <unit id="Now">
       <segment>
         <source>Now</source>
-        <target state="translated">現在</target>
+        <target state="final">現在</target>
       </segment>
     </unit>
     <unit id="Today">
       <segment>
         <source>Today</source>
-        <target state="translated">今日</target>
+        <target state="final">今日</target>
       </segment>
     </unit>
   </file>

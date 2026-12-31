@@ -4,37 +4,37 @@
     <unit id="FieldRequired">
       <segment>
         <source>{0} is required.</source>
-        <target state="translated">الحقل {0} مطلوب.</target>
+        <target state="final">الحقل {0} مطلوب.</target>
       </segment>
     </unit>
     <unit id="InvalidEmail">
       <segment>
         <source>Enter a valid email address for {0}.</source>
-        <target state="translated">أدخل عنوان بريد إلكتروني صالحًا في الحقل {0}.</target>
+        <target state="final">أدخل عنوان بريد إلكتروني صالحًا في الحقل {0}.</target>
       </segment>
     </unit>
     <unit id="InvalidLength">
       <segment>
         <source>{0} must be between {1} and {2} characters.</source>
-        <target state="translated">يجب أن يتراوح طول الحقل {0} بين {1} و{2} حرفًا.</target>
+        <target state="final">يجب أن يكون عدد الأحرف في الحقل «{0}» بين {1} و{2}.</target>
       </segment>
     </unit>
     <unit id="InvalidRange">
       <segment>
         <source>{0} must be between {1} and {2}.</source>
-        <target state="translated">يجب أن تتراوح قيمة الحقل {0} بين {1} و{2}.</target>
+        <target state="final">يجب أن تتراوح قيمة الحقل {0} بين {1} و{2}.</target>
       </segment>
     </unit>
     <unit id="InvalidUrl">
       <segment>
         <source>Enter a valid URL for {0}.</source>
-        <target state="translated">أدخل عنوان URL صالحًا في الحقل {0}.</target>
+        <target state="final">أدخل عنوان URL صالحًا في الحقل {0}.</target>
       </segment>
     </unit>
     <unit id="InvalidValue">
       <segment>
         <source>Enter a valid value for {0}.</source>
-        <target state="translated">أدخل قيمة صالحة في الحقل {0}.</target>
+        <target state="final">أدخل قيمة صالحة في الحقل {0}.</target>
       </segment>
     </unit>
   </file>

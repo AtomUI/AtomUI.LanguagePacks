@@ -4,49 +4,49 @@
     <unit id="DeSelectAll">
       <segment>
         <source>deselect all data</source>
-        <target state="translated">إلغاء تحديد الكل</target>
+        <target state="final">إلغاء تحديد الكل</target>
       </segment>
     </unit>
     <unit id="InvertSelectCurrentPage">
       <segment>
         <source>invert current page</source>
-        <target state="translated">عكس تحديد الصفحة الحالية</target>
+        <target state="final">عكس التحديد في هذه الصفحة</target>
       </segment>
     </unit>
     <unit id="Item">
       <segment>
         <source>item</source>
-        <target state="translated">عنصر</target>
+        <target state="final">عنصر</target>
       </segment>
     </unit>
     <unit id="Items">
       <segment>
         <source>items</source>
-        <target state="translated">عناصر</target>
+        <target state="final">عناصر</target>
       </segment>
     </unit>
     <unit id="RemoveAll">
       <segment>
         <source>remove all data</source>
-        <target state="translated">إزالة الكل</target>
+        <target state="final">إزالة الكل</target>
       </segment>
     </unit>
     <unit id="RemoveCurrentPage">
       <segment>
         <source>remove current page</source>
-        <target state="translated">إزالة الصفحة الحالية</target>
+        <target state="final">إزالة عناصر هذه الصفحة</target>
       </segment>
     </unit>
     <unit id="SelectAll">
       <segment>
         <source>select all data</source>
-        <target state="translated">تحديد الكل</target>
+        <target state="final">تحديد الكل</target>
       </segment>
     </unit>
     <unit id="SelectCurrentPage">
       <segment>
         <source>select current page</source>
-        <target state="translated">تحديد الصفحة الحالية</target>
+        <target state="final">تحديد كل عناصر هذه الصفحة</target>
       </segment>
     </unit>
   </file>

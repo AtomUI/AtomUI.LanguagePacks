@@ -4,25 +4,25 @@
     <unit id="AMText">
       <segment>
         <source>AM</source>
-        <target state="translated">오전</target>
+        <target state="final">오전</target>
       </segment>
     </unit>
     <unit id="InvalidTime">
       <segment>
         <source>Enter a time that matches the format, step and limits.</source>
-        <target state="translated">형식, 간격, 범위에 맞는 시간을 입력하세요.</target>
+        <target state="final">형식, 간격, 범위에 맞는 시간을 입력하세요.</target>
       </segment>
     </unit>
     <unit id="Now">
       <segment>
         <source>Now</source>
-        <target state="translated">지금</target>
+        <target state="final">지금</target>
       </segment>
     </unit>
     <unit id="PMText">
       <segment>
         <source>PM</source>
-        <target state="translated">오후</target>
+        <target state="final">오후</target>
       </segment>
     </unit>
   </file>

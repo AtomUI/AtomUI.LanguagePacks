@@ -4,43 +4,43 @@
     <unit id="JumpToText">
       <segment>
         <source>Go to</source>
-        <target state="translated">Перейти</target>
+        <target state="final">Перейти</target>
       </segment>
     </unit>
     <unit id="NextPageText">
       <segment>
         <source>Next Page</source>
-        <target state="translated">Следующая страница</target>
+        <target state="final">Следующая страница</target>
       </segment>
     </unit>
     <unit id="NextPagesTextFormat">
       <segment>
         <source>Next {0} Pages</source>
-        <target state="translated">Вперёд на {0} стр.</target>
+        <target state="final">Вперёд на {0} стр.</target>
       </segment>
     </unit>
     <unit id="PageText">
       <segment>
         <source>Page</source>
-        <target state="translated">стр.</target>
+        <target state="final">стр.</target>
       </segment>
     </unit>
     <unit id="PreviousPageText">
       <segment>
         <source>Previous Page</source>
-        <target state="translated">Предыдущая страница</target>
+        <target state="final">Предыдущая страница</target>
       </segment>
     </unit>
     <unit id="PreviousPagesTextFormat">
       <segment>
         <source>Previous {0} Pages</source>
-        <target state="translated">Назад на {0} стр.</target>
+        <target state="final">Назад на {0} стр.</target>
       </segment>
     </unit>
     <unit id="TotalInfoFormat">
       <segment>
         <source>Total ${Total} items</source>
-        <target state="translated">Всего: ${Total}</target>
+        <target state="final">Всего: ${Total}</target>
       </segment>
     </unit>
   </file>

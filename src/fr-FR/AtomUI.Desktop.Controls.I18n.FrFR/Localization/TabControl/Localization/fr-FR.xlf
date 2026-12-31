@@ -4,43 +4,43 @@
     <unit id="Close">
       <segment>
         <source>Close Tab</source>
-        <target state="translated">Fermer l’onglet</target>
+        <target state="final">Fermer l’onglet</target>
       </segment>
     </unit>
     <unit id="CloseAbove">
       <segment>
         <source>Close Tabs Above</source>
-        <target state="translated">Fermer les onglets au-dessus</target>
+        <target state="final">Fermer les onglets au-dessus</target>
       </segment>
     </unit>
     <unit id="CloseAll">
       <segment>
         <source>Close All Tabs</source>
-        <target state="translated">Fermer tous les onglets</target>
+        <target state="final">Fermer tous les onglets</target>
       </segment>
     </unit>
     <unit id="CloseBelow">
       <segment>
         <source>Close Tabs Below</source>
-        <target state="translated">Fermer les onglets en dessous</target>
+        <target state="final">Fermer les onglets en dessous</target>
       </segment>
     </unit>
     <unit id="CloseLeft">
       <segment>
         <source>Close Tabs to the Left</source>
-        <target state="translated">Fermer les onglets à gauche</target>
+        <target state="final">Fermer les onglets à gauche</target>
       </segment>
     </unit>
     <unit id="CloseOthers">
       <segment>
         <source>Close Other Tabs</source>
-        <target state="translated">Fermer les autres onglets</target>
+        <target state="final">Fermer les autres onglets</target>
       </segment>
     </unit>
     <unit id="CloseRight">
       <segment>
         <source>Close Tabs to the Right</source>
-        <target state="translated">Fermer les onglets à droite</target>
+        <target state="final">Fermer les onglets à droite</target>
       </segment>
     </unit>
   </file>

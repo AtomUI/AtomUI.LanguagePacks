@@ -4,9 +4,9 @@ Language tag: `tr-TR` · Package suffix: `TrTR` · Text direction: left-to-right
 
 ## Review status
 
-- 2026-12-21: AI-generated first translation of all units, state `translated`. Not reviewed by a native speaker.
+- 2026-12-21: Initial AI-generated translations recorded as `translated` before human review.
 - References: the English source, AtomUI zh-CN and pt-BR translations, Ant Design locale conventions and CLDR.
-- Promote a unit to `final` only after human review. The release workflow requires every unit to be `final`.
+- See the review log below for the approved version and scope.
 
 ## Glossary and decisions
 
@@ -15,15 +15,17 @@ Language tag: `tr-TR` · Package suffix: `TrTR` · Text direction: left-to-right
 | item / items | öğe / öğe | Turkish uses the singular after a number. |
 | AM / PM | ÖÖ / ÖS | CLDR tr markers. |
 | Casing | İ / ı | Dotted and dotless i are distinct letters; check any upper-casing in templates. |
+| Remove current page | Bu sayfadaki öğeleri kaldır | Transfer removes items on the current page from the target list. |
 
 ## Review log
 
 | Date | Reviewer | Scope | Result |
 |---|---|---|---|
+| 2026-12-31 | qinware | 6.4.2 · All 114 units in 18 catalogs across four modules | Approved after human review |
 
 <!-- generated: scripts/review_report.py — edits below this line are overwritten -->
 
-Units: 114 (translated 114).
+Units: 114 (final 114).
 
 ## Checklist
 
@@ -33,34 +35,34 @@ Catalog: `AtomUI.Controls.Localization.CommonLangResourceKind`
 
 | Key | English source | Target | State |
 |---|---|---|---|
-| Cancel | Cancel | İptal | translated |
-| Clear | Clear | Temizle | translated |
-| Close | Close | Kapat | translated |
-| Delete | Delete | Sil | translated |
-| Edit | Edit | Düzenle | translated |
-| HidePassword | Hide password | Parolayı gizle | translated |
-| Loading | Loading | Yükleniyor | translated |
-| NoData | No data | Veri yok | translated |
-| Ok | Ok | Tamam | translated |
-| Optional | (optional) | (isteğe bağlı) | translated |
-| OtpInvalid | Invalid code | Geçersiz kod | translated |
-| OtpPosition | Position {0} of {1} | Konum {0} / {1} | translated |
-| Required | (required) | (zorunlu) | translated |
-| Reset | Reset | Sıfırla | translated |
-| Save | Save | Kaydet | translated |
-| ShowPassword | Show password | Parolayı göster | translated |
-| Submit | Submit | Gönder | translated |
+| Cancel | Cancel | İptal | final |
+| Clear | Clear | Temizle | final |
+| Close | Close | Kapat | final |
+| Delete | Delete | Sil | final |
+| Edit | Edit | Düzenle | final |
+| HidePassword | Hide password | Parolayı gizle | final |
+| Loading | Loading | Yükleniyor | final |
+| NoData | No data | Veri yok | final |
+| Ok | Ok | Tamam | final |
+| Optional | (optional) | (isteğe bağlı) | final |
+| OtpInvalid | Invalid code | Geçersiz kod | final |
+| OtpPosition | Position {0} of {1} | {0}. karakter (toplam {1}) | final |
+| Required | (required) | (zorunlu) | final |
+| Reset | Reset | Sıfırla | final |
+| Save | Save | Kaydet | final |
+| ShowPassword | Show password | Parolayı göster | final |
+| Submit | Submit | Gönder | final |
 
 Catalog: `AtomUI.Controls.Localization.FormLangResourceKind`
 
 | Key | English source | Target | State |
 |---|---|---|---|
-| FieldRequired | {0} is required. | {0} alanı zorunludur. | translated |
-| InvalidEmail | Enter a valid email address for {0}. | {0} için geçerli bir e-posta adresi girin. | translated |
-| InvalidLength | {0} must be between {1} and {2} characters. | {0} alanı {1} ile {2} karakter arasında olmalıdır. | translated |
-| InvalidRange | {0} must be between {1} and {2}. | {0} alanı {1} ile {2} arasında olmalıdır. | translated |
-| InvalidUrl | Enter a valid URL for {0}. | {0} için geçerli bir URL girin. | translated |
-| InvalidValue | Enter a valid value for {0}. | {0} için geçerli bir değer girin. | translated |
+| FieldRequired | {0} is required. | {0} alanı zorunludur. | final |
+| InvalidEmail | Enter a valid email address for {0}. | {0} için geçerli bir e-posta adresi girin. | final |
+| InvalidLength | {0} must be between {1} and {2} characters. | {0} alanındaki karakter sayısı {1} ile {2} arasında olmalıdır. | final |
+| InvalidRange | {0} must be between {1} and {2}. | {0} alanının değeri {1} ile {2} arasında olmalıdır. | final |
+| InvalidUrl | Enter a valid URL for {0}. | {0} için geçerli bir URL girin. | final |
+| InvalidValue | Enter a valid value for {0}. | {0} için geçerli bir değer girin. | final |
 
 ### AtomUI.Desktop.Controls.I18n.TrTR
 
@@ -68,152 +70,152 @@ Catalog: `AtomUI.Desktop.Controls.Localization.ButtonSpinnerLangResourceKind`
 
 | Key | English source | Target | State |
 |---|---|---|---|
-| Decrease | Decrease | Azalt | translated |
-| Increase | Increase | Artır | translated |
+| Decrease | Decrease | Azalt | final |
+| Increase | Increase | Artır | final |
 
 Catalog: `AtomUI.Desktop.Controls.Localization.CalendarControlLangResourceKind`
 
 | Key | English source | Target | State |
 |---|---|---|---|
-| Month | Month | Ay | translated |
-| Week | Week | Hafta | translated |
-| Year | Year | Yıl | translated |
-| YearSuffix | `(empty string)` | `(empty string)` | translated |
+| Month | Month | Ay | final |
+| Week | Week | Hafta | final |
+| Year | Year | Yıl | final |
+| YearSuffix | `(empty string)` | `(empty string)` | final |
 
 Catalog: `AtomUI.Desktop.Controls.Localization.DatePickerLangResourceKind`
 
 | Key | English source | Target | State |
 |---|---|---|---|
-| InvalidDate | Enter a date that matches the format and limits. | Biçime ve sınırlara uygun bir tarih girin. | translated |
-| Now | Now | Şimdi | translated |
-| Today | Today | Bugün | translated |
+| InvalidDate | Enter a date that matches the format and limits. | Biçime ve sınırlara uygun bir tarih girin. | final |
+| Now | Now | Şimdi | final |
+| Today | Today | Bugün | final |
 
 Catalog: `AtomUI.Desktop.Controls.Localization.DateViewerLangResourceKind`
 
 | Key | English source | Target | State |
 |---|---|---|---|
-| ChoosePeriod | Choose month or year | Ay veya yıl seçin | translated |
-| NextPage | Next page | Sonraki sayfa | translated |
-| NextPeriod | Next period | Sonraki dönem | translated |
-| PreviousPage | Previous page | Önceki sayfa | translated |
-| PreviousPeriod | Previous period | Önceki dönem | translated |
-| Today | Today | Bugün | translated |
-| Week | Week | Hafta | translated |
+| ChoosePeriod | Choose month or year | Ay veya yıl seçin | final |
+| NextPage | Next page | Sonraki sayfa | final |
+| NextPeriod | Next period | Sonraki dönem | final |
+| PreviousPage | Previous page | Önceki sayfa | final |
+| PreviousPeriod | Previous period | Önceki dönem | final |
+| Today | Today | Bugün | final |
+| Week | Week | Hafta | final |
 
 Catalog: `AtomUI.Desktop.Controls.Localization.DialogLangResourceKind`
 
 | Key | English source | Target | State |
 |---|---|---|---|
-| Abort | Abort | Durdur | translated |
-| Apply | Apply | Uygula | translated |
-| Cancel | Cancel | İptal | translated |
-| Close | Close | Kapat | translated |
-| Discard | Discard | Vazgeç | translated |
-| Help | Help | Yardım | translated |
-| Ignore | Ignore | Yoksay | translated |
-| No | No | Hayır | translated |
-| NoToAll | No to All | Tümüne hayır | translated |
-| Ok | OK | Tamam | translated |
-| Open | Open | Aç | translated |
-| Reload | Reload | Yeniden yükle | translated |
-| Reset | Reset | Sıfırla | translated |
-| RestoreDefaults | Restore Defaults | Varsayılanları geri yükle | translated |
-| Retry | Retry | Yeniden dene | translated |
-| Save | Save | Kaydet | translated |
-| SaveAll | Save All | Tümünü kaydet | translated |
-| Yes | Yes | Evet | translated |
-| YesToAll | Yes to All | Tümüne evet | translated |
+| Abort | Abort | Durdur | final |
+| Apply | Apply | Uygula | final |
+| Cancel | Cancel | İptal | final |
+| Close | Close | Kapat | final |
+| Discard | Discard | Değişiklikleri at | final |
+| Help | Help | Yardım | final |
+| Ignore | Ignore | Yok say | final |
+| No | No | Hayır | final |
+| NoToAll | No to All | Tümüne hayır | final |
+| Ok | OK | Tamam | final |
+| Open | Open | Aç | final |
+| Reload | Reload | Yeniden yükle | final |
+| Reset | Reset | Sıfırla | final |
+| RestoreDefaults | Restore Defaults | Varsayılanları geri yükle | final |
+| Retry | Retry | Yeniden dene | final |
+| Save | Save | Kaydet | final |
+| SaveAll | Save All | Tümünü kaydet | final |
+| Yes | Yes | Evet | final |
+| YesToAll | Yes to All | Tümüne evet | final |
 
 Catalog: `AtomUI.Desktop.Controls.Localization.ImagePreviewerLangResourceKind`
 
 | Key | English source | Target | State |
 |---|---|---|---|
-| ImageLoadFailed | Image load failed | Görsel yüklenemedi | translated |
-| Preview | Preview | Önizleme | translated |
+| ImageLoadFailed | Image load failed | Görsel yüklenemedi | final |
+| Preview | Preview | Önizleme | final |
 
 Catalog: `AtomUI.Desktop.Controls.Localization.SearchEditLangResourceKind`
 
 | Key | English source | Target | State |
 |---|---|---|---|
-| Search | Search | Ara | translated |
+| Search | Search | Ara | final |
 
 Catalog: `AtomUI.Desktop.Controls.Localization.PaginationLangResourceKind`
 
 | Key | English source | Target | State |
 |---|---|---|---|
-| JumpToText | Go to | Git | translated |
-| NextPageText | Next Page | Sonraki sayfa | translated |
-| NextPagesTextFormat | Next {0} Pages | Sonraki {0} sayfa | translated |
-| PageText | Page | Sayfa | translated |
-| PreviousPageText | Previous Page | Önceki sayfa | translated |
-| PreviousPagesTextFormat | Previous {0} Pages | Önceki {0} sayfa | translated |
-| TotalInfoFormat | Total ${Total} items | Toplam ${Total} öğe | translated |
+| JumpToText | Go to | Git | final |
+| NextPageText | Next Page | Sonraki sayfa | final |
+| NextPagesTextFormat | Next {0} Pages | Sonraki {0} sayfa | final |
+| PageText | Page | Sayfa | final |
+| PreviousPageText | Previous Page | Önceki sayfa | final |
+| PreviousPagesTextFormat | Previous {0} Pages | Önceki {0} sayfa | final |
+| TotalInfoFormat | Total ${Total} items | Toplam ${Total} öğe | final |
 
 Catalog: `AtomUI.Desktop.Controls.Localization.QRCodeLangResourceKind`
 
 | Key | English source | Target | State |
 |---|---|---|---|
-| Expired | QR code expired | QR kodunun süresi doldu | translated |
-| Refresh | Refresh | Yenile | translated |
-| Scanned | Scanned | Tarandı | translated |
+| Expired | QR code expired | QR kodunun süresi doldu | final |
+| Refresh | Refresh | Yenile | final |
+| Scanned | Scanned | Tarandı | final |
 
 Catalog: `AtomUI.Desktop.Controls.Localization.TabMenuLangResourceKind`
 
 | Key | English source | Target | State |
 |---|---|---|---|
-| Close | Close Tab | Sekmeyi kapat | translated |
-| CloseAbove | Close Tabs Above | Yukarıdaki sekmeleri kapat | translated |
-| CloseAll | Close All Tabs | Tüm sekmeleri kapat | translated |
-| CloseBelow | Close Tabs Below | Aşağıdaki sekmeleri kapat | translated |
-| CloseLeft | Close Tabs to the Left | Soldaki sekmeleri kapat | translated |
-| CloseOthers | Close Other Tabs | Diğer sekmeleri kapat | translated |
-| CloseRight | Close Tabs to the Right | Sağdaki sekmeleri kapat | translated |
+| Close | Close Tab | Sekmeyi kapat | final |
+| CloseAbove | Close Tabs Above | Yukarıdaki sekmeleri kapat | final |
+| CloseAll | Close All Tabs | Tüm sekmeleri kapat | final |
+| CloseBelow | Close Tabs Below | Aşağıdaki sekmeleri kapat | final |
+| CloseLeft | Close Tabs to the Left | Soldaki sekmeleri kapat | final |
+| CloseOthers | Close Other Tabs | Diğer sekmeleri kapat | final |
+| CloseRight | Close Tabs to the Right | Sağdaki sekmeleri kapat | final |
 
 Catalog: `AtomUI.Desktop.Controls.Localization.TimePickerLangResourceKind`
 
 | Key | English source | Target | State |
 |---|---|---|---|
-| AMText | AM | ÖÖ | translated |
-| InvalidTime | Enter a time that matches the format, step and limits. | Biçime, adım aralığına ve sınırlara uygun bir saat girin. | translated |
-| Now | Now | Şimdi | translated |
-| PMText | PM | ÖS | translated |
+| AMText | AM | ÖÖ | final |
+| InvalidTime | Enter a time that matches the format, step and limits. | Biçime, adım aralığına ve sınırlara uygun bir saat girin. | final |
+| Now | Now | Şimdi | final |
+| PMText | PM | ÖS | final |
 
 Catalog: `AtomUI.Desktop.Controls.Localization.TourLangResourceKind`
 
 | Key | English source | Target | State |
 |---|---|---|---|
-| Finish | Finish | Bitir | translated |
-| Next | Next | İleri | translated |
-| Previous | Previous | Geri | translated |
+| Finish | Finish | Bitir | final |
+| Next | Next | İleri | final |
+| Previous | Previous | Geri | final |
 
 Catalog: `AtomUI.Desktop.Controls.Localization.TransferLangResourceKind`
 
 | Key | English source | Target | State |
 |---|---|---|---|
-| DeSelectAll | deselect all data | Tüm seçimi kaldır | translated |
-| InvertSelectCurrentPage | invert current page | Geçerli sayfadaki seçimi tersine çevir | translated |
-| Item | item | öğe | translated |
-| Items | items | öğe | translated |
-| RemoveAll | remove all data | Tümünü kaldır | translated |
-| RemoveCurrentPage | remove current page | Geçerli sayfayı kaldır | translated |
-| SelectAll | select all data | Tümünü seç | translated |
-| SelectCurrentPage | select current page | Geçerli sayfayı seç | translated |
+| DeSelectAll | deselect all data | Tüm seçimleri kaldır | final |
+| InvertSelectCurrentPage | invert current page | Geçerli sayfadaki seçimi tersine çevir | final |
+| Item | item | öğe | final |
+| Items | items | öğe | final |
+| RemoveAll | remove all data | Tümünü kaldır | final |
+| RemoveCurrentPage | remove current page | Bu sayfadaki öğeleri kaldır | final |
+| SelectAll | select all data | Tümünü seç | final |
+| SelectCurrentPage | select current page | Bu sayfadaki tüm öğeleri seç | final |
 
 Catalog: `AtomUI.Desktop.Controls.Localization.UploadLangResourceKind`
 
 | Key | English source | Target | State |
 |---|---|---|---|
-| Download | Download file | Dosyayı indir | translated |
-| DragUploadHead | Click or drag file to this area to upload | Yüklemek için tıklayın veya dosyayı bu alana sürükleyin | translated |
-| Preview | Preview file | Dosyayı önizle | translated |
-| Queued | Queued... | Sırada... | translated |
-| Ready | Waiting to upload | Yükleme bekleniyor | translated |
-| Rejected | Not accepted | Kabul edilmedi | translated |
-| Remove | Remove file | Dosyayı kaldır | translated |
-| Retry | Retry upload | Yüklemeyi yeniden dene | translated |
-| SourceReleased | Select the file again to upload it. | Yüklemek için dosyayı yeniden seçin. | translated |
-| UploadFailed | Upload failed | Yükleme başarısız | translated |
-| Uploading | Uploading... | Yükleniyor... | translated |
+| Download | Download file | Dosyayı indir | final |
+| DragUploadHead | Click or drag file to this area to upload | Dosya yüklemek için buraya tıklayın veya dosyayı bu alana sürükleyin. | final |
+| Preview | Preview file | Dosyayı önizle | final |
+| Queued | Queued... | Sırada… | final |
+| Ready | Waiting to upload | Yükleme bekleniyor | final |
+| Rejected | Not accepted | Kabul edilmedi | final |
+| Remove | Remove file | Dosyayı kaldır | final |
+| Retry | Retry upload | Yüklemeyi yeniden dene | final |
+| SourceReleased | Select the file again to upload it. | Yüklemek için dosyayı yeniden seçin. | final |
+| UploadFailed | Upload failed | Yükleme başarısız | final |
+| Uploading | Uploading... | Dosya yükleniyor… | final |
 
 ### AtomUI.Desktop.Controls.DataGrid.I18n.TrTR
 
@@ -221,13 +223,13 @@ Catalog: `AtomUI.Desktop.Controls.Localization.DataGridLangResourceKind`
 
 | Key | English source | Target | State |
 |---|---|---|---|
-| AscendTooltip | Click to sort ascending | Artan sıralama için tıklayın | translated |
-| CancelConfirmText | Sure to cancel? | İptal etmek istediğinizden emin misiniz? | translated |
-| CancelTooltip | Click to cancel sorting | Sıralamayı iptal etmek için tıklayın | translated |
-| DeleteConfirmText | Sure to delete? | Silmek istediğinizden emin misiniz? | translated |
-| DescendTooltip | Click to sort descending | Azalan sıralama için tıklayın | translated |
-| Operating | Operation in progress, please wait. | İşlem sürüyor, lütfen bekleyin. | translated |
-| SelectAllFilterItems | Select all items | Tüm öğeleri seç | translated |
+| AscendTooltip | Click to sort ascending | Artan düzende sıralamak için tıklayın | final |
+| CancelConfirmText | Sure to cancel? | İptal etmek istediğinizden emin misiniz? | final |
+| CancelTooltip | Click to cancel sorting | Sıralamayı kaldırmak için tıklayın | final |
+| DeleteConfirmText | Sure to delete? | Silmek istediğinizden emin misiniz? | final |
+| DescendTooltip | Click to sort descending | Azalan düzende sıralamak için tıklayın | final |
+| Operating | Operation in progress, please wait. | İşlem sürüyor, lütfen bekleyin. | final |
+| SelectAllFilterItems | Select all items | Tüm öğeleri seç | final |
 
 ### AtomUI.Desktop.Controls.ColorPicker.I18n.TrTR
 
@@ -235,6 +237,6 @@ Catalog: `AtomUI.Desktop.Controls.Localization.ColorPickerLangResourceKind`
 
 | Key | English source | Target | State |
 |---|---|---|---|
-| Cancel | Cancel | İptal | translated |
-| Confirm | Confirm | Onayla | translated |
-| EmptyColorText | Transparent | Saydam | translated |
+| Cancel | Cancel | İptal | final |
+| Confirm | Confirm | Onayla | final |
+| EmptyColorText | Transparent | Saydam | final |

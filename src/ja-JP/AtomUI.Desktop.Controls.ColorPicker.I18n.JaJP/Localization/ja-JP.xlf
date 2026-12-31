@@ -4,19 +4,19 @@
     <unit id="Cancel">
       <segment>
         <source>Cancel</source>
-        <target state="translated">キャンセル</target>
+        <target state="final">キャンセル</target>
       </segment>
     </unit>
     <unit id="Confirm">
       <segment>
         <source>Confirm</source>
-        <target state="translated">確定</target>
+        <target state="final">確定</target>
       </segment>
     </unit>
     <unit id="EmptyColorText">
       <segment>
         <source>Transparent</source>
-        <target state="translated">透明</target>
+        <target state="final">透明</target>
       </segment>
     </unit>
   </file>

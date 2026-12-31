@@ -4,37 +4,37 @@
     <unit id="FieldRequired">
       <segment>
         <source>{0} is required.</source>
-        <target state="translated">{0} alanı zorunludur.</target>
+        <target state="final">{0} alanı zorunludur.</target>
       </segment>
     </unit>
     <unit id="InvalidEmail">
       <segment>
         <source>Enter a valid email address for {0}.</source>
-        <target state="translated">{0} için geçerli bir e-posta adresi girin.</target>
+        <target state="final">{0} için geçerli bir e-posta adresi girin.</target>
       </segment>
     </unit>
     <unit id="InvalidLength">
       <segment>
         <source>{0} must be between {1} and {2} characters.</source>
-        <target state="translated">{0} alanı {1} ile {2} karakter arasında olmalıdır.</target>
+        <target state="final">{0} alanındaki karakter sayısı {1} ile {2} arasında olmalıdır.</target>
       </segment>
     </unit>
     <unit id="InvalidRange">
       <segment>
         <source>{0} must be between {1} and {2}.</source>
-        <target state="translated">{0} alanı {1} ile {2} arasında olmalıdır.</target>
+        <target state="final">{0} alanının değeri {1} ile {2} arasında olmalıdır.</target>
       </segment>
     </unit>
     <unit id="InvalidUrl">
       <segment>
         <source>Enter a valid URL for {0}.</source>
-        <target state="translated">{0} için geçerli bir URL girin.</target>
+        <target state="final">{0} için geçerli bir URL girin.</target>
       </segment>
     </unit>
     <unit id="InvalidValue">
       <segment>
         <source>Enter a valid value for {0}.</source>
-        <target state="translated">{0} için geçerli bir değer girin.</target>
+        <target state="final">{0} için geçerli bir değer girin.</target>
       </segment>
     </unit>
   </file>

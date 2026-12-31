@@ -4,19 +4,19 @@
     <unit id="InvalidDate">
       <segment>
         <source>Enter a date that matches the format and limits.</source>
-        <target state="translated">Saisissez une date conforme au format et aux limites.</target>
+        <target state="final">Saisissez une date au format demandé dans la plage autorisée.</target>
       </segment>
     </unit>
     <unit id="Now">
       <segment>
         <source>Now</source>
-        <target state="translated">Maintenant</target>
+        <target state="final">Maintenant</target>
       </segment>
     </unit>
     <unit id="Today">
       <segment>
         <source>Today</source>
-        <target state="translated">Aujourd'hui</target>
+        <target state="final">Aujourd’hui</target>
       </segment>
     </unit>
   </file>

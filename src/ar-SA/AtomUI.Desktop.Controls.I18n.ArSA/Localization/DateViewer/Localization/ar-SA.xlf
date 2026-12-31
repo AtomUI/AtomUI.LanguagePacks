@@ -4,43 +4,43 @@
     <unit id="ChoosePeriod">
       <segment>
         <source>Choose month or year</source>
-        <target state="translated">اختر الشهر أو السنة</target>
+        <target state="final">اختر الشهر أو السنة</target>
       </segment>
     </unit>
     <unit id="NextPage">
       <segment>
         <source>Next page</source>
-        <target state="translated">الصفحة التالية</target>
+        <target state="final">الصفحة التالية</target>
       </segment>
     </unit>
     <unit id="NextPeriod">
       <segment>
         <source>Next period</source>
-        <target state="translated">الفترة التالية</target>
+        <target state="final">الفترة التالية</target>
       </segment>
     </unit>
     <unit id="PreviousPage">
       <segment>
         <source>Previous page</source>
-        <target state="translated">الصفحة السابقة</target>
+        <target state="final">الصفحة السابقة</target>
       </segment>
     </unit>
     <unit id="PreviousPeriod">
       <segment>
         <source>Previous period</source>
-        <target state="translated">الفترة السابقة</target>
+        <target state="final">الفترة السابقة</target>
       </segment>
     </unit>
     <unit id="Today">
       <segment>
         <source>Today</source>
-        <target state="translated">اليوم</target>
+        <target state="final">اليوم</target>
       </segment>
     </unit>
     <unit id="Week">
       <segment>
         <source>Week</source>
-        <target state="translated">أسبوع</target>
+        <target state="final">أسبوع</target>
       </segment>
     </unit>
   </file>

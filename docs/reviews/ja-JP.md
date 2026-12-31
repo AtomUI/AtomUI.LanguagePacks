@@ -4,9 +4,9 @@ Language tag: `ja-JP` · Package suffix: `JaJP` · Text direction: left-to-right
 
 ## Review status
 
-- 2026-12-21: AI-generated first translation of all units, state `translated`. Not reviewed by a native speaker.
+- 2026-12-21: Initial AI-generated translations recorded as `translated` before human review.
 - References: the English source, AtomUI zh-CN and pt-BR translations, Ant Design locale conventions and CLDR.
-- Promote a unit to `final` only after human review. The release workflow requires every unit to be `final`.
+- See the review log below for the approved version and scope.
 
 ## Glossary and decisions
 
@@ -18,15 +18,17 @@ Language tag: `ja-JP` · Package suffix: `JaJP` · Text direction: left-to-right
 | Total ${Total} items | 合計 ${Total} 件 | `件` is the counter for records. |
 | item / items (Transfer) | 項目 / 項目 | Japanese has no plural; both units share one form. |
 | Form messages | {0}は必須です。 | `{0}` is the field label; check particle use with real labels. |
+| Remove current page | このページの項目を取り除く | Transfer removes items on the current page from the target list. |
 
 ## Review log
 
 | Date | Reviewer | Scope | Result |
 |---|---|---|---|
+| 2026-12-31 | qinware | 6.4.2 · All 114 units in 18 catalogs across four modules | Approved after human review |
 
 <!-- generated: scripts/review_report.py — edits below this line are overwritten -->
 
-Units: 114 (translated 114).
+Units: 114 (final 114).
 
 ## Checklist
 
@@ -36,34 +38,34 @@ Catalog: `AtomUI.Controls.Localization.CommonLangResourceKind`
 
 | Key | English source | Target | State |
 |---|---|---|---|
-| Cancel | Cancel | キャンセル | translated |
-| Clear | Clear | クリア | translated |
-| Close | Close | 閉じる | translated |
-| Delete | Delete | 削除 | translated |
-| Edit | Edit | 編集 | translated |
-| HidePassword | Hide password | パスワードを非表示 | translated |
-| Loading | Loading | 読み込み中 | translated |
-| NoData | No data | データがありません | translated |
-| Ok | Ok | OK | translated |
-| Optional | (optional) | （任意） | translated |
-| OtpInvalid | Invalid code | コードが正しくありません | translated |
-| OtpPosition | Position {0} of {1} | 全{1}文字のうち{0}文字目 | translated |
-| Required | (required) | （必須） | translated |
-| Reset | Reset | リセット | translated |
-| Save | Save | 保存 | translated |
-| ShowPassword | Show password | パスワードを表示 | translated |
-| Submit | Submit | 送信 | translated |
+| Cancel | Cancel | キャンセル | final |
+| Clear | Clear | クリア | final |
+| Close | Close | 閉じる | final |
+| Delete | Delete | 削除 | final |
+| Edit | Edit | 編集 | final |
+| HidePassword | Hide password | パスワードを非表示 | final |
+| Loading | Loading | 読み込み中 | final |
+| NoData | No data | データがありません | final |
+| Ok | Ok | OK | final |
+| Optional | (optional) | （任意） | final |
+| OtpInvalid | Invalid code | コードが正しくありません | final |
+| OtpPosition | Position {0} of {1} | 全{1}文字のうち{0}文字目 | final |
+| Required | (required) | （必須） | final |
+| Reset | Reset | リセット | final |
+| Save | Save | 保存 | final |
+| ShowPassword | Show password | パスワードを表示 | final |
+| Submit | Submit | 送信 | final |
 
 Catalog: `AtomUI.Controls.Localization.FormLangResourceKind`
 
 | Key | English source | Target | State |
 |---|---|---|---|
-| FieldRequired | {0} is required. | {0}は必須です。 | translated |
-| InvalidEmail | Enter a valid email address for {0}. | {0}に有効なメールアドレスを入力してください。 | translated |
-| InvalidLength | {0} must be between {1} and {2} characters. | {0}は{1}～{2}文字で入力してください。 | translated |
-| InvalidRange | {0} must be between {1} and {2}. | {0}は{1}～{2}の範囲で入力してください。 | translated |
-| InvalidUrl | Enter a valid URL for {0}. | {0}に有効な URL を入力してください。 | translated |
-| InvalidValue | Enter a valid value for {0}. | {0}に有効な値を入力してください。 | translated |
+| FieldRequired | {0} is required. | {0}は必須です。 | final |
+| InvalidEmail | Enter a valid email address for {0}. | {0}に有効なメールアドレスを入力してください。 | final |
+| InvalidLength | {0} must be between {1} and {2} characters. | {0}は{1}～{2}文字で入力してください。 | final |
+| InvalidRange | {0} must be between {1} and {2}. | {0}は{1}～{2}の範囲で入力してください。 | final |
+| InvalidUrl | Enter a valid URL for {0}. | {0}に有効な URL を入力してください。 | final |
+| InvalidValue | Enter a valid value for {0}. | {0}に有効な値を入力してください。 | final |
 
 ### AtomUI.Desktop.Controls.I18n.JaJP
 
@@ -71,152 +73,152 @@ Catalog: `AtomUI.Desktop.Controls.Localization.ButtonSpinnerLangResourceKind`
 
 | Key | English source | Target | State |
 |---|---|---|---|
-| Decrease | Decrease | 減らす | translated |
-| Increase | Increase | 増やす | translated |
+| Decrease | Decrease | 減らす | final |
+| Increase | Increase | 増やす | final |
 
 Catalog: `AtomUI.Desktop.Controls.Localization.CalendarControlLangResourceKind`
 
 | Key | English source | Target | State |
 |---|---|---|---|
-| Month | Month | 月 | translated |
-| Week | Week | 週 | translated |
-| Year | Year | 年 | translated |
-| YearSuffix | `(empty string)` | 年 | translated |
+| Month | Month | 月 | final |
+| Week | Week | 週 | final |
+| Year | Year | 年 | final |
+| YearSuffix | `(empty string)` | 年 | final |
 
 Catalog: `AtomUI.Desktop.Controls.Localization.DatePickerLangResourceKind`
 
 | Key | English source | Target | State |
 |---|---|---|---|
-| InvalidDate | Enter a date that matches the format and limits. | 形式と範囲に合った日付を入力してください。 | translated |
-| Now | Now | 現在 | translated |
-| Today | Today | 今日 | translated |
+| InvalidDate | Enter a date that matches the format and limits. | 形式と範囲に合った日付を入力してください。 | final |
+| Now | Now | 現在 | final |
+| Today | Today | 今日 | final |
 
 Catalog: `AtomUI.Desktop.Controls.Localization.DateViewerLangResourceKind`
 
 | Key | English source | Target | State |
 |---|---|---|---|
-| ChoosePeriod | Choose month or year | 月または年を選択 | translated |
-| NextPage | Next page | 次のページ | translated |
-| NextPeriod | Next period | 次の期間 | translated |
-| PreviousPage | Previous page | 前のページ | translated |
-| PreviousPeriod | Previous period | 前の期間 | translated |
-| Today | Today | 今日 | translated |
-| Week | Week | 週 | translated |
+| ChoosePeriod | Choose month or year | 月または年を選択 | final |
+| NextPage | Next page | 次のページ | final |
+| NextPeriod | Next period | 次の期間 | final |
+| PreviousPage | Previous page | 前のページ | final |
+| PreviousPeriod | Previous period | 前の期間 | final |
+| Today | Today | 今日 | final |
+| Week | Week | 週 | final |
 
 Catalog: `AtomUI.Desktop.Controls.Localization.DialogLangResourceKind`
 
 | Key | English source | Target | State |
 |---|---|---|---|
-| Abort | Abort | 中止 | translated |
-| Apply | Apply | 適用 | translated |
-| Cancel | Cancel | キャンセル | translated |
-| Close | Close | 閉じる | translated |
-| Discard | Discard | 破棄 | translated |
-| Help | Help | ヘルプ | translated |
-| Ignore | Ignore | 無視 | translated |
-| No | No | いいえ | translated |
-| NoToAll | No to All | すべていいえ | translated |
-| Ok | OK | OK | translated |
-| Open | Open | 開く | translated |
-| Reload | Reload | 再読み込み | translated |
-| Reset | Reset | リセット | translated |
-| RestoreDefaults | Restore Defaults | 既定値に戻す | translated |
-| Retry | Retry | 再試行 | translated |
-| Save | Save | 保存 | translated |
-| SaveAll | Save All | すべて保存 | translated |
-| Yes | Yes | はい | translated |
-| YesToAll | Yes to All | すべてはい | translated |
+| Abort | Abort | 中止 | final |
+| Apply | Apply | 適用 | final |
+| Cancel | Cancel | キャンセル | final |
+| Close | Close | 閉じる | final |
+| Discard | Discard | 破棄 | final |
+| Help | Help | ヘルプ | final |
+| Ignore | Ignore | 無視 | final |
+| No | No | いいえ | final |
+| NoToAll | No to All | すべてに「いいえ」 | final |
+| Ok | OK | OK | final |
+| Open | Open | 開く | final |
+| Reload | Reload | 再読み込み | final |
+| Reset | Reset | リセット | final |
+| RestoreDefaults | Restore Defaults | 既定値に戻す | final |
+| Retry | Retry | 再試行 | final |
+| Save | Save | 保存 | final |
+| SaveAll | Save All | すべて保存 | final |
+| Yes | Yes | はい | final |
+| YesToAll | Yes to All | すべてに「はい」 | final |
 
 Catalog: `AtomUI.Desktop.Controls.Localization.ImagePreviewerLangResourceKind`
 
 | Key | English source | Target | State |
 |---|---|---|---|
-| ImageLoadFailed | Image load failed | 画像を読み込めませんでした | translated |
-| Preview | Preview | プレビュー | translated |
+| ImageLoadFailed | Image load failed | 画像を読み込めませんでした | final |
+| Preview | Preview | プレビュー | final |
 
 Catalog: `AtomUI.Desktop.Controls.Localization.SearchEditLangResourceKind`
 
 | Key | English source | Target | State |
 |---|---|---|---|
-| Search | Search | 検索 | translated |
+| Search | Search | 検索 | final |
 
 Catalog: `AtomUI.Desktop.Controls.Localization.PaginationLangResourceKind`
 
 | Key | English source | Target | State |
 |---|---|---|---|
-| JumpToText | Go to | 移動 | translated |
-| NextPageText | Next Page | 次のページ | translated |
-| NextPagesTextFormat | Next {0} Pages | 次の {0} ページ | translated |
-| PageText | Page | ページ | translated |
-| PreviousPageText | Previous Page | 前のページ | translated |
-| PreviousPagesTextFormat | Previous {0} Pages | 前の {0} ページ | translated |
-| TotalInfoFormat | Total ${Total} items | 合計 ${Total} 件 | translated |
+| JumpToText | Go to | 移動 | final |
+| NextPageText | Next Page | 次のページ | final |
+| NextPagesTextFormat | Next {0} Pages | {0} ページ進む | final |
+| PageText | Page | ページ | final |
+| PreviousPageText | Previous Page | 前のページ | final |
+| PreviousPagesTextFormat | Previous {0} Pages | {0} ページ戻る | final |
+| TotalInfoFormat | Total ${Total} items | 合計 ${Total} 件 | final |
 
 Catalog: `AtomUI.Desktop.Controls.Localization.QRCodeLangResourceKind`
 
 | Key | English source | Target | State |
 |---|---|---|---|
-| Expired | QR code expired | QR コードの有効期限が切れました | translated |
-| Refresh | Refresh | 更新 | translated |
-| Scanned | Scanned | スキャン済み | translated |
+| Expired | QR code expired | QR コードの有効期限が切れました | final |
+| Refresh | Refresh | 更新 | final |
+| Scanned | Scanned | スキャン済み | final |
 
 Catalog: `AtomUI.Desktop.Controls.Localization.TabMenuLangResourceKind`
 
 | Key | English source | Target | State |
 |---|---|---|---|
-| Close | Close Tab | タブを閉じる | translated |
-| CloseAbove | Close Tabs Above | 上のタブを閉じる | translated |
-| CloseAll | Close All Tabs | すべてのタブを閉じる | translated |
-| CloseBelow | Close Tabs Below | 下のタブを閉じる | translated |
-| CloseLeft | Close Tabs to the Left | 左側のタブを閉じる | translated |
-| CloseOthers | Close Other Tabs | 他のタブを閉じる | translated |
-| CloseRight | Close Tabs to the Right | 右側のタブを閉じる | translated |
+| Close | Close Tab | タブを閉じる | final |
+| CloseAbove | Close Tabs Above | 上のタブを閉じる | final |
+| CloseAll | Close All Tabs | すべてのタブを閉じる | final |
+| CloseBelow | Close Tabs Below | 下のタブを閉じる | final |
+| CloseLeft | Close Tabs to the Left | 左側のタブを閉じる | final |
+| CloseOthers | Close Other Tabs | 他のタブを閉じる | final |
+| CloseRight | Close Tabs to the Right | 右側のタブを閉じる | final |
 
 Catalog: `AtomUI.Desktop.Controls.Localization.TimePickerLangResourceKind`
 
 | Key | English source | Target | State |
 |---|---|---|---|
-| AMText | AM | 午前 | translated |
-| InvalidTime | Enter a time that matches the format, step and limits. | 形式、間隔、範囲に合った時刻を入力してください。 | translated |
-| Now | Now | 現在 | translated |
-| PMText | PM | 午後 | translated |
+| AMText | AM | 午前 | final |
+| InvalidTime | Enter a time that matches the format, step and limits. | 形式、間隔、範囲に合った時刻を入力してください。 | final |
+| Now | Now | 現在 | final |
+| PMText | PM | 午後 | final |
 
 Catalog: `AtomUI.Desktop.Controls.Localization.TourLangResourceKind`
 
 | Key | English source | Target | State |
 |---|---|---|---|
-| Finish | Finish | 完了 | translated |
-| Next | Next | 次へ | translated |
-| Previous | Previous | 前へ | translated |
+| Finish | Finish | 完了 | final |
+| Next | Next | 次へ | final |
+| Previous | Previous | 前へ | final |
 
 Catalog: `AtomUI.Desktop.Controls.Localization.TransferLangResourceKind`
 
 | Key | English source | Target | State |
 |---|---|---|---|
-| DeSelectAll | deselect all data | すべての選択を解除 | translated |
-| InvertSelectCurrentPage | invert current page | 現在のページの選択を反転 | translated |
-| Item | item | 項目 | translated |
-| Items | items | 項目 | translated |
-| RemoveAll | remove all data | すべて削除 | translated |
-| RemoveCurrentPage | remove current page | 現在のページを削除 | translated |
-| SelectAll | select all data | すべて選択 | translated |
-| SelectCurrentPage | select current page | 現在のページを選択 | translated |
+| DeSelectAll | deselect all data | すべての選択を解除 | final |
+| InvertSelectCurrentPage | invert current page | このページの選択を反転 | final |
+| Item | item | 項目 | final |
+| Items | items | 項目 | final |
+| RemoveAll | remove all data | すべての項目を取り除く | final |
+| RemoveCurrentPage | remove current page | このページの項目を取り除く | final |
+| SelectAll | select all data | すべて選択 | final |
+| SelectCurrentPage | select current page | このページの項目をすべて選択 | final |
 
 Catalog: `AtomUI.Desktop.Controls.Localization.UploadLangResourceKind`
 
 | Key | English source | Target | State |
 |---|---|---|---|
-| Download | Download file | ファイルをダウンロード | translated |
-| DragUploadHead | Click or drag file to this area to upload | ここをクリックするか、ファイルをドラッグしてアップロード | translated |
-| Preview | Preview file | ファイルをプレビュー | translated |
-| Queued | Queued... | 待機中... | translated |
-| Ready | Waiting to upload | アップロード待ち | translated |
-| Rejected | Not accepted | 受け付けられません | translated |
-| Remove | Remove file | ファイルを削除 | translated |
-| Retry | Retry upload | アップロードを再試行 | translated |
-| SourceReleased | Select the file again to upload it. | アップロードするには、ファイルをもう一度選択してください。 | translated |
-| UploadFailed | Upload failed | アップロードに失敗しました | translated |
-| Uploading | Uploading... | アップロード中... | translated |
+| Download | Download file | ファイルをダウンロード | final |
+| DragUploadHead | Click or drag file to this area to upload | クリックするか、ここにファイルをドラッグしてアップロードしてください。 | final |
+| Preview | Preview file | ファイルをプレビュー | final |
+| Queued | Queued... | 順番待ち… | final |
+| Ready | Waiting to upload | アップロード待ち | final |
+| Rejected | Not accepted | 受け付けられません | final |
+| Remove | Remove file | ファイルを一覧から削除 | final |
+| Retry | Retry upload | アップロードを再試行 | final |
+| SourceReleased | Select the file again to upload it. | アップロードするには、ファイルをもう一度選択してください。 | final |
+| UploadFailed | Upload failed | アップロードに失敗しました | final |
+| Uploading | Uploading... | アップロード中… | final |
 
 ### AtomUI.Desktop.Controls.DataGrid.I18n.JaJP
 
@@ -224,13 +226,13 @@ Catalog: `AtomUI.Desktop.Controls.Localization.DataGridLangResourceKind`
 
 | Key | English source | Target | State |
 |---|---|---|---|
-| AscendTooltip | Click to sort ascending | クリックで昇順に並べ替え | translated |
-| CancelConfirmText | Sure to cancel? | キャンセルしてもよろしいですか？ | translated |
-| CancelTooltip | Click to cancel sorting | クリックで並べ替えを解除 | translated |
-| DeleteConfirmText | Sure to delete? | 削除してもよろしいですか？ | translated |
-| DescendTooltip | Click to sort descending | クリックで降順に並べ替え | translated |
-| Operating | Operation in progress, please wait. | 処理中です。しばらくお待ちください。 | translated |
-| SelectAllFilterItems | Select all items | すべての項目を選択 | translated |
+| AscendTooltip | Click to sort ascending | クリックで昇順に並べ替え | final |
+| CancelConfirmText | Sure to cancel? | キャンセルしてもよろしいですか？ | final |
+| CancelTooltip | Click to cancel sorting | クリックで並べ替えを解除 | final |
+| DeleteConfirmText | Sure to delete? | 削除してもよろしいですか？ | final |
+| DescendTooltip | Click to sort descending | クリックで降順に並べ替え | final |
+| Operating | Operation in progress, please wait. | 処理中です。しばらくお待ちください。 | final |
+| SelectAllFilterItems | Select all items | すべての項目を選択 | final |
 
 ### AtomUI.Desktop.Controls.ColorPicker.I18n.JaJP
 
@@ -238,6 +240,6 @@ Catalog: `AtomUI.Desktop.Controls.Localization.ColorPickerLangResourceKind`
 
 | Key | English source | Target | State |
 |---|---|---|---|
-| Cancel | Cancel | キャンセル | translated |
-| Confirm | Confirm | 確定 | translated |
-| EmptyColorText | Transparent | 透明 | translated |
+| Cancel | Cancel | キャンセル | final |
+| Confirm | Confirm | 確定 | final |
+| EmptyColorText | Transparent | 透明 | final |

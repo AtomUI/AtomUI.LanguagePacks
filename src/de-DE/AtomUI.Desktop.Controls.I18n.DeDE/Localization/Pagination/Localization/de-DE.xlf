@@ -4,43 +4,43 @@
     <unit id="JumpToText">
       <segment>
         <source>Go to</source>
-        <target state="translated">Gehe zu</target>
+        <target state="final">Gehe zu</target>
       </segment>
     </unit>
     <unit id="NextPageText">
       <segment>
         <source>Next Page</source>
-        <target state="translated">Nächste Seite</target>
+        <target state="final">Nächste Seite</target>
       </segment>
     </unit>
     <unit id="NextPagesTextFormat">
       <segment>
         <source>Next {0} Pages</source>
-        <target state="translated">{0} Seiten vor</target>
+        <target state="final">{0} Seiten vor</target>
       </segment>
     </unit>
     <unit id="PageText">
       <segment>
         <source>Page</source>
-        <target state="translated">Seite</target>
+        <target state="final">Seite</target>
       </segment>
     </unit>
     <unit id="PreviousPageText">
       <segment>
         <source>Previous Page</source>
-        <target state="translated">Vorherige Seite</target>
+        <target state="final">Vorherige Seite</target>
       </segment>
     </unit>
     <unit id="PreviousPagesTextFormat">
       <segment>
         <source>Previous {0} Pages</source>
-        <target state="translated">{0} Seiten zurück</target>
+        <target state="final">{0} Seiten zurück</target>
       </segment>
     </unit>
     <unit id="TotalInfoFormat">
       <segment>
         <source>Total ${Total} items</source>
-        <target state="translated">Insgesamt ${Total} Einträge</target>
+        <target state="final">Einträge insgesamt: ${Total}</target>
       </segment>
     </unit>
   </file>

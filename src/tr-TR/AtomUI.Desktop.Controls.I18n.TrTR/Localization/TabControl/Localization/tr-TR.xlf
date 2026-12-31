@@ -4,43 +4,43 @@
     <unit id="Close">
       <segment>
         <source>Close Tab</source>
-        <target state="translated">Sekmeyi kapat</target>
+        <target state="final">Sekmeyi kapat</target>
       </segment>
     </unit>
     <unit id="CloseAbove">
       <segment>
         <source>Close Tabs Above</source>
-        <target state="translated">Yukarıdaki sekmeleri kapat</target>
+        <target state="final">Yukarıdaki sekmeleri kapat</target>
       </segment>
     </unit>
     <unit id="CloseAll">
       <segment>
         <source>Close All Tabs</source>
-        <target state="translated">Tüm sekmeleri kapat</target>
+        <target state="final">Tüm sekmeleri kapat</target>
       </segment>
     </unit>
     <unit id="CloseBelow">
       <segment>
         <source>Close Tabs Below</source>
-        <target state="translated">Aşağıdaki sekmeleri kapat</target>
+        <target state="final">Aşağıdaki sekmeleri kapat</target>
       </segment>
     </unit>
     <unit id="CloseLeft">
       <segment>
         <source>Close Tabs to the Left</source>
-        <target state="translated">Soldaki sekmeleri kapat</target>
+        <target state="final">Soldaki sekmeleri kapat</target>
       </segment>
     </unit>
     <unit id="CloseOthers">
       <segment>
         <source>Close Other Tabs</source>
-        <target state="translated">Diğer sekmeleri kapat</target>
+        <target state="final">Diğer sekmeleri kapat</target>
       </segment>
     </unit>
     <unit id="CloseRight">
       <segment>
         <source>Close Tabs to the Right</source>
-        <target state="translated">Sağdaki sekmeleri kapat</target>
+        <target state="final">Sağdaki sekmeleri kapat</target>
       </segment>
     </unit>
   </file>

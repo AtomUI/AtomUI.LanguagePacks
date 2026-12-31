@@ -4,19 +4,19 @@
     <unit id="Finish">
       <segment>
         <source>Finish</source>
-        <target state="translated">Hoàn tất</target>
+        <target state="final">Hoàn tất</target>
       </segment>
     </unit>
     <unit id="Next">
       <segment>
         <source>Next</source>
-        <target state="translated">Tiếp</target>
+        <target state="final">Tiếp</target>
       </segment>
     </unit>
     <unit id="Previous">
       <segment>
         <source>Previous</source>
-        <target state="translated">Trước</target>
+        <target state="final">Trước</target>
       </segment>
     </unit>
   </file>

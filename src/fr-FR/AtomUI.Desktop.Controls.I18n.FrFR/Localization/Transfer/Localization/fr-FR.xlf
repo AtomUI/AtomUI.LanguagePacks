@@ -4,49 +4,49 @@
     <unit id="DeSelectAll">
       <segment>
         <source>deselect all data</source>
-        <target state="translated">Tout désélectionner</target>
+        <target state="final">Tout désélectionner</target>
       </segment>
     </unit>
     <unit id="InvertSelectCurrentPage">
       <segment>
         <source>invert current page</source>
-        <target state="translated">Inverser la sélection de la page</target>
+        <target state="final">Inverser la sélection sur cette page</target>
       </segment>
     </unit>
     <unit id="Item">
       <segment>
         <source>item</source>
-        <target state="translated">élément</target>
+        <target state="final">élément</target>
       </segment>
     </unit>
     <unit id="Items">
       <segment>
         <source>items</source>
-        <target state="translated">éléments</target>
+        <target state="final">éléments</target>
       </segment>
     </unit>
     <unit id="RemoveAll">
       <segment>
         <source>remove all data</source>
-        <target state="translated">Tout supprimer</target>
+        <target state="final">Tout retirer</target>
       </segment>
     </unit>
     <unit id="RemoveCurrentPage">
       <segment>
         <source>remove current page</source>
-        <target state="translated">Supprimer la page actuelle</target>
+        <target state="final">Retirer les éléments de cette page</target>
       </segment>
     </unit>
     <unit id="SelectAll">
       <segment>
         <source>select all data</source>
-        <target state="translated">Tout sélectionner</target>
+        <target state="final">Tout sélectionner</target>
       </segment>
     </unit>
     <unit id="SelectCurrentPage">
       <segment>
         <source>select current page</source>
-        <target state="translated">Sélectionner la page actuelle</target>
+        <target state="final">Tout sélectionner sur cette page</target>
       </segment>
     </unit>
   </file>

@@ -4,19 +4,19 @@
     <unit id="Expired">
       <segment>
         <source>QR code expired</source>
-        <target state="translated">انتهت صلاحية رمز QR</target>
+        <target state="final">انتهت صلاحية رمز QR</target>
       </segment>
     </unit>
     <unit id="Refresh">
       <segment>
         <source>Refresh</source>
-        <target state="translated">تحديث</target>
+        <target state="final">تحديث</target>
       </segment>
     </unit>
     <unit id="Scanned">
       <segment>
         <source>Scanned</source>
-        <target state="translated">تم المسح</target>
+        <target state="final">تم مسح رمز QR ضوئيًا</target>
       </segment>
     </unit>
   </file>

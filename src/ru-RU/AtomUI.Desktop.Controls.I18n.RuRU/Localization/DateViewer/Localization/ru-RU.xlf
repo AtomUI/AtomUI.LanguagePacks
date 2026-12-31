@@ -4,43 +4,43 @@
     <unit id="ChoosePeriod">
       <segment>
         <source>Choose month or year</source>
-        <target state="translated">Выберите месяц или год</target>
+        <target state="final">Выберите месяц или год</target>
       </segment>
     </unit>
     <unit id="NextPage">
       <segment>
         <source>Next page</source>
-        <target state="translated">Следующая страница</target>
+        <target state="final">Следующая страница</target>
       </segment>
     </unit>
     <unit id="NextPeriod">
       <segment>
         <source>Next period</source>
-        <target state="translated">Следующий период</target>
+        <target state="final">Следующий период</target>
       </segment>
     </unit>
     <unit id="PreviousPage">
       <segment>
         <source>Previous page</source>
-        <target state="translated">Предыдущая страница</target>
+        <target state="final">Предыдущая страница</target>
       </segment>
     </unit>
     <unit id="PreviousPeriod">
       <segment>
         <source>Previous period</source>
-        <target state="translated">Предыдущий период</target>
+        <target state="final">Предыдущий период</target>
       </segment>
     </unit>
     <unit id="Today">
       <segment>
         <source>Today</source>
-        <target state="translated">Сегодня</target>
+        <target state="final">Сегодня</target>
       </segment>
     </unit>
     <unit id="Week">
       <segment>
         <source>Week</source>
-        <target state="translated">Неделя</target>
+        <target state="final">Неделя</target>
       </segment>
     </unit>
   </file>

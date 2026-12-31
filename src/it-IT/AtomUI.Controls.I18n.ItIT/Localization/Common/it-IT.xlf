@@ -4,103 +4,103 @@
     <unit id="Cancel">
       <segment>
         <source>Cancel</source>
-        <target state="translated">Annulla</target>
+        <target state="final">Annulla</target>
       </segment>
     </unit>
     <unit id="Clear">
       <segment>
         <source>Clear</source>
-        <target state="translated">Cancella</target>
+        <target state="final">Cancella</target>
       </segment>
     </unit>
     <unit id="Close">
       <segment>
         <source>Close</source>
-        <target state="translated">Chiudi</target>
+        <target state="final">Chiudi</target>
       </segment>
     </unit>
     <unit id="Delete">
       <segment>
         <source>Delete</source>
-        <target state="translated">Elimina</target>
+        <target state="final">Elimina</target>
       </segment>
     </unit>
     <unit id="Edit">
       <segment>
         <source>Edit</source>
-        <target state="translated">Modifica</target>
+        <target state="final">Modifica</target>
       </segment>
     </unit>
     <unit id="HidePassword">
       <segment>
         <source>Hide password</source>
-        <target state="translated">Nascondi password</target>
+        <target state="final">Nascondi password</target>
       </segment>
     </unit>
     <unit id="Loading">
       <segment>
         <source>Loading</source>
-        <target state="translated">Caricamento</target>
+        <target state="final">Caricamento</target>
       </segment>
     </unit>
     <unit id="NoData">
       <segment>
         <source>No data</source>
-        <target state="translated">Nessun dato</target>
+        <target state="final">Nessun dato</target>
       </segment>
     </unit>
     <unit id="Ok">
       <segment>
         <source>Ok</source>
-        <target state="translated">OK</target>
+        <target state="final">OK</target>
       </segment>
     </unit>
     <unit id="Optional">
       <segment>
         <source>(optional)</source>
-        <target state="translated">(facoltativo)</target>
+        <target state="final">(facoltativo)</target>
       </segment>
     </unit>
     <unit id="OtpInvalid">
       <segment>
         <source>Invalid code</source>
-        <target state="translated">Codice non valido</target>
+        <target state="final">Codice non valido</target>
       </segment>
     </unit>
     <unit id="OtpPosition">
       <segment>
         <source>Position {0} of {1}</source>
-        <target state="translated">Posizione {0} di {1}</target>
+        <target state="final">Posizione {0} di {1}</target>
       </segment>
     </unit>
     <unit id="Required">
       <segment>
         <source>(required)</source>
-        <target state="translated">(obbligatorio)</target>
+        <target state="final">(obbligatorio)</target>
       </segment>
     </unit>
     <unit id="Reset">
       <segment>
         <source>Reset</source>
-        <target state="translated">Reimposta</target>
+        <target state="final">Reimposta</target>
       </segment>
     </unit>
     <unit id="Save">
       <segment>
         <source>Save</source>
-        <target state="translated">Salva</target>
+        <target state="final">Salva</target>
       </segment>
     </unit>
     <unit id="ShowPassword">
       <segment>
         <source>Show password</source>
-        <target state="translated">Mostra password</target>
+        <target state="final">Mostra password</target>
       </segment>
     </unit>
     <unit id="Submit">
       <segment>
         <source>Submit</source>
-        <target state="translated">Invia</target>
+        <target state="final">Invia</target>
       </segment>
     </unit>
   </file>

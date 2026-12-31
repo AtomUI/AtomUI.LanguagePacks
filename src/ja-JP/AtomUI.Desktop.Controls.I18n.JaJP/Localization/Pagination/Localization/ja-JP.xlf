@@ -4,43 +4,43 @@
     <unit id="JumpToText">
       <segment>
         <source>Go to</source>
-        <target state="translated">移動</target>
+        <target state="final">移動</target>
       </segment>
     </unit>
     <unit id="NextPageText">
       <segment>
         <source>Next Page</source>
-        <target state="translated">次のページ</target>
+        <target state="final">次のページ</target>
       </segment>
     </unit>
     <unit id="NextPagesTextFormat">
       <segment>
         <source>Next {0} Pages</source>
-        <target state="translated">次の {0} ページ</target>
+        <target state="final">{0} ページ進む</target>
       </segment>
     </unit>
     <unit id="PageText">
       <segment>
         <source>Page</source>
-        <target state="translated">ページ</target>
+        <target state="final">ページ</target>
       </segment>
     </unit>
     <unit id="PreviousPageText">
       <segment>
         <source>Previous Page</source>
-        <target state="translated">前のページ</target>
+        <target state="final">前のページ</target>
       </segment>
     </unit>
     <unit id="PreviousPagesTextFormat">
       <segment>
         <source>Previous {0} Pages</source>
-        <target state="translated">前の {0} ページ</target>
+        <target state="final">{0} ページ戻る</target>
       </segment>
     </unit>
     <unit id="TotalInfoFormat">
       <segment>
         <source>Total ${Total} items</source>
-        <target state="translated">合計 ${Total} 件</target>
+        <target state="final">合計 ${Total} 件</target>
       </segment>
     </unit>
   </file>

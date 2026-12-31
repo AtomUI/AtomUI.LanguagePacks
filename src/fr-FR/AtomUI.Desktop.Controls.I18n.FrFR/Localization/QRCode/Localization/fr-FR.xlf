@@ -4,19 +4,19 @@
     <unit id="Expired">
       <segment>
         <source>QR code expired</source>
-        <target state="translated">Code QR expiré</target>
+        <target state="final">Code QR expiré</target>
       </segment>
     </unit>
     <unit id="Refresh">
       <segment>
         <source>Refresh</source>
-        <target state="translated">Actualiser</target>
+        <target state="final">Actualiser</target>
       </segment>
     </unit>
     <unit id="Scanned">
       <segment>
         <source>Scanned</source>
-        <target state="translated">Scanné</target>
+        <target state="final">Scanné</target>
       </segment>
     </unit>
   </file>

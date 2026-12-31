@@ -4,43 +4,43 @@
     <unit id="AscendTooltip">
       <segment>
         <source>Click to sort ascending</source>
-        <target state="translated">Cliquer pour trier par ordre croissant</target>
+        <target state="final">Cliquez pour trier par ordre croissant</target>
       </segment>
     </unit>
     <unit id="CancelConfirmText">
       <segment>
         <source>Sure to cancel?</source>
-        <target state="translated">Voulez-vous vraiment annuler ?</target>
+        <target state="final">Voulez-vous vraiment annuler ?</target>
       </segment>
     </unit>
     <unit id="CancelTooltip">
       <segment>
         <source>Click to cancel sorting</source>
-        <target state="translated">Cliquer pour annuler le tri</target>
+        <target state="final">Cliquez pour annuler le tri</target>
       </segment>
     </unit>
     <unit id="DeleteConfirmText">
       <segment>
         <source>Sure to delete?</source>
-        <target state="translated">Voulez-vous vraiment supprimer ?</target>
+        <target state="final">Voulez-vous vraiment supprimer cet élément ?</target>
       </segment>
     </unit>
     <unit id="DescendTooltip">
       <segment>
         <source>Click to sort descending</source>
-        <target state="translated">Cliquer pour trier par ordre décroissant</target>
+        <target state="final">Cliquez pour trier par ordre décroissant</target>
       </segment>
     </unit>
     <unit id="Operating">
       <segment>
         <source>Operation in progress, please wait.</source>
-        <target state="translated">Opération en cours, veuillez patienter.</target>
+        <target state="final">Opération en cours, veuillez patienter.</target>
       </segment>
     </unit>
     <unit id="SelectAllFilterItems">
       <segment>
         <source>Select all items</source>
-        <target state="translated">Sélectionner tous les éléments</target>
+        <target state="final">Sélectionner tous les éléments</target>
       </segment>
     </unit>
   </file>

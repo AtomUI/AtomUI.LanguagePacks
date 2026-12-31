@@ -4,67 +4,67 @@
     <unit id="Download">
       <segment>
         <source>Download file</source>
-        <target state="translated">Télécharger le fichier</target>
+        <target state="final">Télécharger le fichier</target>
       </segment>
     </unit>
     <unit id="DragUploadHead">
       <segment>
         <source>Click or drag file to this area to upload</source>
-        <target state="translated">Cliquez ou faites glisser un fichier dans cette zone pour l'importer</target>
+        <target state="final">Cliquez ici ou faites glisser un fichier dans cette zone pour l’importer.</target>
       </segment>
     </unit>
     <unit id="Preview">
       <segment>
         <source>Preview file</source>
-        <target state="translated">Aperçu du fichier</target>
+        <target state="final">Aperçu du fichier</target>
       </segment>
     </unit>
     <unit id="Queued">
       <segment>
         <source>Queued...</source>
-        <target state="translated">En attente...</target>
+        <target state="final">Dans la file d’attente…</target>
       </segment>
     </unit>
     <unit id="Ready">
       <segment>
         <source>Waiting to upload</source>
-        <target state="translated">Prêt à importer</target>
+        <target state="final">En attente d’importation</target>
       </segment>
     </unit>
     <unit id="Rejected">
       <segment>
         <source>Not accepted</source>
-        <target state="translated">Non accepté</target>
+        <target state="final">Non accepté</target>
       </segment>
     </unit>
     <unit id="Remove">
       <segment>
         <source>Remove file</source>
-        <target state="translated">Supprimer le fichier</target>
+        <target state="final">Retirer le fichier de la liste</target>
       </segment>
     </unit>
     <unit id="Retry">
       <segment>
         <source>Retry upload</source>
-        <target state="translated">Réessayer l'importation</target>
+        <target state="final">Réessayer l’importation</target>
       </segment>
     </unit>
     <unit id="SourceReleased">
       <segment>
         <source>Select the file again to upload it.</source>
-        <target state="translated">Sélectionnez à nouveau le fichier pour l'importer.</target>
+        <target state="final">Sélectionnez à nouveau le fichier pour l’importer.</target>
       </segment>
     </unit>
     <unit id="UploadFailed">
       <segment>
         <source>Upload failed</source>
-        <target state="translated">Échec de l'importation</target>
+        <target state="final">Échec de l’importation</target>
       </segment>
     </unit>
     <unit id="Uploading">
       <segment>
         <source>Uploading...</source>
-        <target state="translated">Importation en cours...</target>
+        <target state="final">Importation en cours…</target>
       </segment>
     </unit>
   </file>

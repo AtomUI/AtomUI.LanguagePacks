@@ -4,43 +4,43 @@
     <unit id="ChoosePeriod">
       <segment>
         <source>Choose month or year</source>
-        <target state="translated">Chọn tháng hoặc năm</target>
+        <target state="final">Chọn tháng hoặc năm</target>
       </segment>
     </unit>
     <unit id="NextPage">
       <segment>
         <source>Next page</source>
-        <target state="translated">Trang sau</target>
+        <target state="final">Trang sau</target>
       </segment>
     </unit>
     <unit id="NextPeriod">
       <segment>
         <source>Next period</source>
-        <target state="translated">Kỳ sau</target>
+        <target state="final">Kỳ sau</target>
       </segment>
     </unit>
     <unit id="PreviousPage">
       <segment>
         <source>Previous page</source>
-        <target state="translated">Trang trước</target>
+        <target state="final">Trang trước</target>
       </segment>
     </unit>
     <unit id="PreviousPeriod">
       <segment>
         <source>Previous period</source>
-        <target state="translated">Kỳ trước</target>
+        <target state="final">Kỳ trước</target>
       </segment>
     </unit>
     <unit id="Today">
       <segment>
         <source>Today</source>
-        <target state="translated">Hôm nay</target>
+        <target state="final">Hôm nay</target>
       </segment>
     </unit>
     <unit id="Week">
       <segment>
         <source>Week</source>
-        <target state="translated">Tuần</target>
+        <target state="final">Tuần</target>
       </segment>
     </unit>
   </file>
