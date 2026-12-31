@@ -24,7 +24,7 @@ Language tag: `ko-KR` · Package suffix: `KoKR` · Text direction: left-to-right
 
 <!-- generated: scripts/review_report.py — edits below this line are overwritten -->
 
-Units: 105 (translated 105).
+Units: 114 (translated 114).
 
 ## Checklist
 
@@ -44,6 +44,8 @@ Catalog: `AtomUI.Controls.Localization.CommonLangResourceKind`
 | NoData | No data | 데이터 없음 | translated |
 | Ok | Ok | 확인 | translated |
 | Optional | (optional) | (선택) | translated |
+| OtpInvalid | Invalid code | 유효하지 않은 코드입니다 | translated |
+| OtpPosition | Position {0} of {1} | 총 {1}자리 중 {0}번째 자리 | translated |
 | Required | (required) | (필수) | translated |
 | Reset | Reset | 초기화 | translated |
 | Save | Save | 저장 | translated |
@@ -155,6 +157,18 @@ Catalog: `AtomUI.Desktop.Controls.Localization.QRCodeLangResourceKind`
 | Expired | QR code expired | QR 코드가 만료되었습니다 | translated |
 | Refresh | Refresh | 새로 고침 | translated |
 | Scanned | Scanned | 스캔됨 | translated |
+
+Catalog: `AtomUI.Desktop.Controls.Localization.TabMenuLangResourceKind`
+
+| Key | English source | Target | State |
+|---|---|---|---|
+| Close | Close Tab | 탭 닫기 | translated |
+| CloseAbove | Close Tabs Above | 위쪽 탭 닫기 | translated |
+| CloseAll | Close All Tabs | 모든 탭 닫기 | translated |
+| CloseBelow | Close Tabs Below | 아래쪽 탭 닫기 | translated |
+| CloseLeft | Close Tabs to the Left | 왼쪽 탭 닫기 | translated |
+| CloseOthers | Close Other Tabs | 다른 탭 닫기 | translated |
+| CloseRight | Close Tabs to the Right | 오른쪽 탭 닫기 | translated |
 
 Catalog: `AtomUI.Desktop.Controls.Localization.TimePickerLangResourceKind`
 

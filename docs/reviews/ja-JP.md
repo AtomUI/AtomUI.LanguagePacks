@@ -26,7 +26,7 @@ Language tag: `ja-JP` · Package suffix: `JaJP` · Text direction: left-to-right
 
 <!-- generated: scripts/review_report.py — edits below this line are overwritten -->
 
-Units: 105 (translated 105).
+Units: 114 (translated 114).
 
 ## Checklist
 
@@ -46,6 +46,8 @@ Catalog: `AtomUI.Controls.Localization.CommonLangResourceKind`
 | NoData | No data | データがありません | translated |
 | Ok | Ok | OK | translated |
 | Optional | (optional) | （任意） | translated |
+| OtpInvalid | Invalid code | コードが正しくありません | translated |
+| OtpPosition | Position {0} of {1} | 全{1}文字のうち{0}文字目 | translated |
 | Required | (required) | （必須） | translated |
 | Reset | Reset | リセット | translated |
 | Save | Save | 保存 | translated |
@@ -157,6 +159,18 @@ Catalog: `AtomUI.Desktop.Controls.Localization.QRCodeLangResourceKind`
 | Expired | QR code expired | QR コードの有効期限が切れました | translated |
 | Refresh | Refresh | 更新 | translated |
 | Scanned | Scanned | スキャン済み | translated |
+
+Catalog: `AtomUI.Desktop.Controls.Localization.TabMenuLangResourceKind`
+
+| Key | English source | Target | State |
+|---|---|---|---|
+| Close | Close Tab | タブを閉じる | translated |
+| CloseAbove | Close Tabs Above | 上のタブを閉じる | translated |
+| CloseAll | Close All Tabs | すべてのタブを閉じる | translated |
+| CloseBelow | Close Tabs Below | 下のタブを閉じる | translated |
+| CloseLeft | Close Tabs to the Left | 左側のタブを閉じる | translated |
+| CloseOthers | Close Other Tabs | 他のタブを閉じる | translated |
+| CloseRight | Close Tabs to the Right | 右側のタブを閉じる | translated |
 
 Catalog: `AtomUI.Desktop.Controls.Localization.TimePickerLangResourceKind`
 

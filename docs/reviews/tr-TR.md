@@ -23,7 +23,7 @@ Language tag: `tr-TR` · Package suffix: `TrTR` · Text direction: left-to-right
 
 <!-- generated: scripts/review_report.py — edits below this line are overwritten -->
 
-Units: 105 (translated 105).
+Units: 114 (translated 114).
 
 ## Checklist
 
@@ -43,6 +43,8 @@ Catalog: `AtomUI.Controls.Localization.CommonLangResourceKind`
 | NoData | No data | Veri yok | translated |
 | Ok | Ok | Tamam | translated |
 | Optional | (optional) | (isteğe bağlı) | translated |
+| OtpInvalid | Invalid code | Geçersiz kod | translated |
+| OtpPosition | Position {0} of {1} | Konum {0} / {1} | translated |
 | Required | (required) | (zorunlu) | translated |
 | Reset | Reset | Sıfırla | translated |
 | Save | Save | Kaydet | translated |
@@ -154,6 +156,18 @@ Catalog: `AtomUI.Desktop.Controls.Localization.QRCodeLangResourceKind`
 | Expired | QR code expired | QR kodunun süresi doldu | translated |
 | Refresh | Refresh | Yenile | translated |
 | Scanned | Scanned | Tarandı | translated |
+
+Catalog: `AtomUI.Desktop.Controls.Localization.TabMenuLangResourceKind`
+
+| Key | English source | Target | State |
+|---|---|---|---|
+| Close | Close Tab | Sekmeyi kapat | translated |
+| CloseAbove | Close Tabs Above | Yukarıdaki sekmeleri kapat | translated |
+| CloseAll | Close All Tabs | Tüm sekmeleri kapat | translated |
+| CloseBelow | Close Tabs Below | Aşağıdaki sekmeleri kapat | translated |
+| CloseLeft | Close Tabs to the Left | Soldaki sekmeleri kapat | translated |
+| CloseOthers | Close Other Tabs | Diğer sekmeleri kapat | translated |
+| CloseRight | Close Tabs to the Right | Sağdaki sekmeleri kapat | translated |
 
 Catalog: `AtomUI.Desktop.Controls.Localization.TimePickerLangResourceKind`
 

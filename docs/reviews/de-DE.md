@@ -25,7 +25,7 @@ Language tag: `de-DE` · Package suffix: `DeDE` · Text direction: left-to-right
 
 <!-- generated: scripts/review_report.py — edits below this line are overwritten -->
 
-Units: 105 (translated 105).
+Units: 114 (translated 114).
 
 ## Checklist
 
@@ -45,6 +45,8 @@ Catalog: `AtomUI.Controls.Localization.CommonLangResourceKind`
 | NoData | No data | Keine Daten | translated |
 | Ok | Ok | OK | translated |
 | Optional | (optional) | (optional) | translated |
+| OtpInvalid | Invalid code | Ungültiger Code | translated |
+| OtpPosition | Position {0} of {1} | Position {0} von {1} | translated |
 | Required | (required) | (erforderlich) | translated |
 | Reset | Reset | Zurücksetzen | translated |
 | Save | Save | Speichern | translated |
@@ -156,6 +158,18 @@ Catalog: `AtomUI.Desktop.Controls.Localization.QRCodeLangResourceKind`
 | Expired | QR code expired | QR-Code abgelaufen | translated |
 | Refresh | Refresh | Aktualisieren | translated |
 | Scanned | Scanned | Gescannt | translated |
+
+Catalog: `AtomUI.Desktop.Controls.Localization.TabMenuLangResourceKind`
+
+| Key | English source | Target | State |
+|---|---|---|---|
+| Close | Close Tab | Tab schließen | translated |
+| CloseAbove | Close Tabs Above | Tabs oberhalb schließen | translated |
+| CloseAll | Close All Tabs | Alle Tabs schließen | translated |
+| CloseBelow | Close Tabs Below | Tabs unterhalb schließen | translated |
+| CloseLeft | Close Tabs to the Left | Tabs links schließen | translated |
+| CloseOthers | Close Other Tabs | Andere Tabs schließen | translated |
+| CloseRight | Close Tabs to the Right | Tabs rechts schließen | translated |
 
 Catalog: `AtomUI.Desktop.Controls.Localization.TimePickerLangResourceKind`
 

@@ -61,6 +61,18 @@
         <target state="translated">(необязательно)</target>
       </segment>
     </unit>
+    <unit id="OtpInvalid">
+      <segment>
+        <source>Invalid code</source>
+        <target state="translated">Неверный код</target>
+      </segment>
+    </unit>
+    <unit id="OtpPosition">
+      <segment>
+        <source>Position {0} of {1}</source>
+        <target state="translated">Позиция {0} из {1}</target>
+      </segment>
+    </unit>
     <unit id="Required">
       <segment>
         <source>(required)</source>

@@ -24,7 +24,7 @@ Language tag: `es-ES` · Package suffix: `EsES` · Text direction: left-to-right
 
 <!-- generated: scripts/review_report.py — edits below this line are overwritten -->
 
-Units: 105 (translated 105).
+Units: 114 (translated 114).
 
 ## Checklist
 
@@ -44,6 +44,8 @@ Catalog: `AtomUI.Controls.Localization.CommonLangResourceKind`
 | NoData | No data | No hay datos | translated |
 | Ok | Ok | Aceptar | translated |
 | Optional | (optional) | (opcional) | translated |
+| OtpInvalid | Invalid code | Código no válido | translated |
+| OtpPosition | Position {0} of {1} | Posición {0} de {1} | translated |
 | Required | (required) | (obligatorio) | translated |
 | Reset | Reset | Restablecer | translated |
 | Save | Save | Guardar | translated |
@@ -155,6 +157,18 @@ Catalog: `AtomUI.Desktop.Controls.Localization.QRCodeLangResourceKind`
 | Expired | QR code expired | Código QR caducado | translated |
 | Refresh | Refresh | Actualizar | translated |
 | Scanned | Scanned | Escaneado | translated |
+
+Catalog: `AtomUI.Desktop.Controls.Localization.TabMenuLangResourceKind`
+
+| Key | English source | Target | State |
+|---|---|---|---|
+| Close | Close Tab | Cerrar pestaña | translated |
+| CloseAbove | Close Tabs Above | Cerrar las pestañas de arriba | translated |
+| CloseAll | Close All Tabs | Cerrar todas las pestañas | translated |
+| CloseBelow | Close Tabs Below | Cerrar las pestañas de abajo | translated |
+| CloseLeft | Close Tabs to the Left | Cerrar las pestañas de la izquierda | translated |
+| CloseOthers | Close Other Tabs | Cerrar las demás pestañas | translated |
+| CloseRight | Close Tabs to the Right | Cerrar las pestañas de la derecha | translated |
 
 Catalog: `AtomUI.Desktop.Controls.Localization.TimePickerLangResourceKind`
 

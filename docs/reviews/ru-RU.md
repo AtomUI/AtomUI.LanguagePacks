@@ -24,7 +24,7 @@ Language tag: `ru-RU` · Package suffix: `RuRU` · Text direction: left-to-right
 
 <!-- generated: scripts/review_report.py — edits below this line are overwritten -->
 
-Units: 105 (translated 105).
+Units: 114 (translated 114).
 
 ## Checklist
 
@@ -44,6 +44,8 @@ Catalog: `AtomUI.Controls.Localization.CommonLangResourceKind`
 | NoData | No data | Нет данных | translated |
 | Ok | Ok | ОК | translated |
 | Optional | (optional) | (необязательно) | translated |
+| OtpInvalid | Invalid code | Неверный код | translated |
+| OtpPosition | Position {0} of {1} | Позиция {0} из {1} | translated |
 | Required | (required) | (обязательно) | translated |
 | Reset | Reset | Сбросить | translated |
 | Save | Save | Сохранить | translated |
@@ -155,6 +157,18 @@ Catalog: `AtomUI.Desktop.Controls.Localization.QRCodeLangResourceKind`
 | Expired | QR code expired | Срок действия QR-кода истёк | translated |
 | Refresh | Refresh | Обновить | translated |
 | Scanned | Scanned | Отсканировано | translated |
+
+Catalog: `AtomUI.Desktop.Controls.Localization.TabMenuLangResourceKind`
+
+| Key | English source | Target | State |
+|---|---|---|---|
+| Close | Close Tab | Закрыть вкладку | translated |
+| CloseAbove | Close Tabs Above | Закрыть вкладки выше | translated |
+| CloseAll | Close All Tabs | Закрыть все вкладки | translated |
+| CloseBelow | Close Tabs Below | Закрыть вкладки ниже | translated |
+| CloseLeft | Close Tabs to the Left | Закрыть вкладки слева | translated |
+| CloseOthers | Close Other Tabs | Закрыть другие вкладки | translated |
+| CloseRight | Close Tabs to the Right | Закрыть вкладки справа | translated |
 
 Catalog: `AtomUI.Desktop.Controls.Localization.TimePickerLangResourceKind`
 

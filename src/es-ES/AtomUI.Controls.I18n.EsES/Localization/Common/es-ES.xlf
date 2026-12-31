@@ -61,6 +61,18 @@
         <target state="translated">(opcional)</target>
       </segment>
     </unit>
+    <unit id="OtpInvalid">
+      <segment>
+        <source>Invalid code</source>
+        <target state="translated">Código no válido</target>
+      </segment>
+    </unit>
+    <unit id="OtpPosition">
+      <segment>
+        <source>Position {0} of {1}</source>
+        <target state="translated">Posición {0} de {1}</target>
+      </segment>
+    </unit>
     <unit id="Required">
       <segment>
         <source>(required)</source>

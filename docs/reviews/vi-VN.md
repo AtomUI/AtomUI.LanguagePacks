@@ -23,7 +23,7 @@ Language tag: `vi-VN` · Package suffix: `ViVN` · Text direction: left-to-right
 
 <!-- generated: scripts/review_report.py — edits below this line are overwritten -->
 
-Units: 105 (translated 105).
+Units: 114 (translated 114).
 
 ## Checklist
 
@@ -43,6 +43,8 @@ Catalog: `AtomUI.Controls.Localization.CommonLangResourceKind`
 | NoData | No data | Không có dữ liệu | translated |
 | Ok | Ok | OK | translated |
 | Optional | (optional) | (không bắt buộc) | translated |
+| OtpInvalid | Invalid code | Mã không hợp lệ | translated |
+| OtpPosition | Position {0} of {1} | Vị trí {0} trên {1} | translated |
 | Required | (required) | (bắt buộc) | translated |
 | Reset | Reset | Đặt lại | translated |
 | Save | Save | Lưu | translated |
@@ -154,6 +156,18 @@ Catalog: `AtomUI.Desktop.Controls.Localization.QRCodeLangResourceKind`
 | Expired | QR code expired | Mã QR đã hết hạn | translated |
 | Refresh | Refresh | Làm mới | translated |
 | Scanned | Scanned | Đã quét | translated |
+
+Catalog: `AtomUI.Desktop.Controls.Localization.TabMenuLangResourceKind`
+
+| Key | English source | Target | State |
+|---|---|---|---|
+| Close | Close Tab | Đóng thẻ | translated |
+| CloseAbove | Close Tabs Above | Đóng các thẻ phía trên | translated |
+| CloseAll | Close All Tabs | Đóng tất cả thẻ | translated |
+| CloseBelow | Close Tabs Below | Đóng các thẻ phía dưới | translated |
+| CloseLeft | Close Tabs to the Left | Đóng các thẻ bên trái | translated |
+| CloseOthers | Close Other Tabs | Đóng các thẻ khác | translated |
+| CloseRight | Close Tabs to the Right | Đóng các thẻ bên phải | translated |
 
 Catalog: `AtomUI.Desktop.Controls.Localization.TimePickerLangResourceKind`
 

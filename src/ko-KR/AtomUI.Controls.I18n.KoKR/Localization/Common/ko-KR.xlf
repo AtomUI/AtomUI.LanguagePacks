@@ -61,6 +61,18 @@
         <target state="translated">(선택)</target>
       </segment>
     </unit>
+    <unit id="OtpInvalid">
+      <segment>
+        <source>Invalid code</source>
+        <target state="translated">유효하지 않은 코드입니다</target>
+      </segment>
+    </unit>
+    <unit id="OtpPosition">
+      <segment>
+        <source>Position {0} of {1}</source>
+        <target state="translated">총 {1}자리 중 {0}번째 자리</target>
+      </segment>
+    </unit>
     <unit id="Required">
       <segment>
         <source>(required)</source>

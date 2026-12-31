@@ -61,6 +61,18 @@
         <target state="translated">(không bắt buộc)</target>
       </segment>
     </unit>
+    <unit id="OtpInvalid">
+      <segment>
+        <source>Invalid code</source>
+        <target state="translated">Mã không hợp lệ</target>
+      </segment>
+    </unit>
+    <unit id="OtpPosition">
+      <segment>
+        <source>Position {0} of {1}</source>
+        <target state="translated">Vị trí {0} trên {1}</target>
+      </segment>
+    </unit>
     <unit id="Required">
       <segment>
         <source>(required)</source>

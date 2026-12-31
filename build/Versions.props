@@ -5,7 +5,7 @@
             ship with exactly the same version. scripts/check_atomui_version.py fails the release when this value is
             not the latest published AtomUI version.
         -->
-        <AtomUIVersion>6.4.0-preview.1</AtomUIVersion>
+        <AtomUIVersion>6.4.2</AtomUIVersion>
         <!-- The Avalonia version that AtomUIVersion depends on. Used only by the consumer acceptance tests. -->
         <AvaloniaVersion>12.2.2</AvaloniaVersion>
         <Version>$(AtomUIVersion)</Version>

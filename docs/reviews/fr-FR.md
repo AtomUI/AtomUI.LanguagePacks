@@ -24,7 +24,7 @@ Language tag: `fr-FR` · Package suffix: `FrFR` · Text direction: left-to-right
 
 <!-- generated: scripts/review_report.py — edits below this line are overwritten -->
 
-Units: 105 (translated 105).
+Units: 114 (translated 114).
 
 ## Checklist
 
@@ -44,6 +44,8 @@ Catalog: `AtomUI.Controls.Localization.CommonLangResourceKind`
 | NoData | No data | Aucune donnée | translated |
 | Ok | Ok | OK | translated |
 | Optional | (optional) | (facultatif) | translated |
+| OtpInvalid | Invalid code | Code non valide | translated |
+| OtpPosition | Position {0} of {1} | Position {0} sur {1} | translated |
 | Required | (required) | (obligatoire) | translated |
 | Reset | Reset | Réinitialiser | translated |
 | Save | Save | Enregistrer | translated |
@@ -155,6 +157,18 @@ Catalog: `AtomUI.Desktop.Controls.Localization.QRCodeLangResourceKind`
 | Expired | QR code expired | Code QR expiré | translated |
 | Refresh | Refresh | Actualiser | translated |
 | Scanned | Scanned | Scanné | translated |
+
+Catalog: `AtomUI.Desktop.Controls.Localization.TabMenuLangResourceKind`
+
+| Key | English source | Target | State |
+|---|---|---|---|
+| Close | Close Tab | Fermer l’onglet | translated |
+| CloseAbove | Close Tabs Above | Fermer les onglets au-dessus | translated |
+| CloseAll | Close All Tabs | Fermer tous les onglets | translated |
+| CloseBelow | Close Tabs Below | Fermer les onglets en dessous | translated |
+| CloseLeft | Close Tabs to the Left | Fermer les onglets à gauche | translated |
+| CloseOthers | Close Other Tabs | Fermer les autres onglets | translated |
+| CloseRight | Close Tabs to the Right | Fermer les onglets à droite | translated |
 
 Catalog: `AtomUI.Desktop.Controls.Localization.TimePickerLangResourceKind`
 

@@ -61,6 +61,18 @@
         <target state="translated">（任意）</target>
       </segment>
     </unit>
+    <unit id="OtpInvalid">
+      <segment>
+        <source>Invalid code</source>
+        <target state="translated">コードが正しくありません</target>
+      </segment>
+    </unit>
+    <unit id="OtpPosition">
+      <segment>
+        <source>Position {0} of {1}</source>
+        <target state="translated">全{1}文字のうち{0}文字目</target>
+      </segment>
+    </unit>
     <unit id="Required">
       <segment>
         <source>(required)</source>

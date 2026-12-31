@@ -23,7 +23,7 @@ Language tag: `it-IT` · Package suffix: `ItIT` · Text direction: left-to-right
 
 <!-- generated: scripts/review_report.py — edits below this line are overwritten -->
 
-Units: 105 (translated 105).
+Units: 114 (translated 114).
 
 ## Checklist
 
@@ -43,6 +43,8 @@ Catalog: `AtomUI.Controls.Localization.CommonLangResourceKind`
 | NoData | No data | Nessun dato | translated |
 | Ok | Ok | OK | translated |
 | Optional | (optional) | (facoltativo) | translated |
+| OtpInvalid | Invalid code | Codice non valido | translated |
+| OtpPosition | Position {0} of {1} | Posizione {0} di {1} | translated |
 | Required | (required) | (obbligatorio) | translated |
 | Reset | Reset | Reimposta | translated |
 | Save | Save | Salva | translated |
@@ -154,6 +156,18 @@ Catalog: `AtomUI.Desktop.Controls.Localization.QRCodeLangResourceKind`
 | Expired | QR code expired | Codice QR scaduto | translated |
 | Refresh | Refresh | Aggiorna | translated |
 | Scanned | Scanned | Scansionato | translated |
+
+Catalog: `AtomUI.Desktop.Controls.Localization.TabMenuLangResourceKind`
+
+| Key | English source | Target | State |
+|---|---|---|---|
+| Close | Close Tab | Chiudi scheda | translated |
+| CloseAbove | Close Tabs Above | Chiudi le schede sopra | translated |
+| CloseAll | Close All Tabs | Chiudi tutte le schede | translated |
+| CloseBelow | Close Tabs Below | Chiudi le schede sotto | translated |
+| CloseLeft | Close Tabs to the Left | Chiudi le schede a sinistra | translated |
+| CloseOthers | Close Other Tabs | Chiudi le altre schede | translated |
+| CloseRight | Close Tabs to the Right | Chiudi le schede a destra | translated |
 
 Catalog: `AtomUI.Desktop.Controls.Localization.TimePickerLangResourceKind`
 

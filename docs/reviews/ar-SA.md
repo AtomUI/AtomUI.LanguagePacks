@@ -25,7 +25,7 @@ Language tag: `ar-SA` · Package suffix: `ArSA` · Text direction: right-to-left
 
 <!-- generated: scripts/review_report.py — edits below this line are overwritten -->
 
-Units: 105 (translated 105).
+Units: 114 (translated 114).
 
 ## Checklist
 
@@ -45,6 +45,8 @@ Catalog: `AtomUI.Controls.Localization.CommonLangResourceKind`
 | NoData | No data | لا توجد بيانات | translated |
 | Ok | Ok | موافق | translated |
 | Optional | (optional) | (اختياري) | translated |
+| OtpInvalid | Invalid code | الرمز غير صالح | translated |
+| OtpPosition | Position {0} of {1} | الموضع {0} من {1} | translated |
 | Required | (required) | (مطلوب) | translated |
 | Reset | Reset | إعادة تعيين | translated |
 | Save | Save | حفظ | translated |
@@ -156,6 +158,18 @@ Catalog: `AtomUI.Desktop.Controls.Localization.QRCodeLangResourceKind`
 | Expired | QR code expired | انتهت صلاحية رمز QR | translated |
 | Refresh | Refresh | تحديث | translated |
 | Scanned | Scanned | تم المسح | translated |
+
+Catalog: `AtomUI.Desktop.Controls.Localization.TabMenuLangResourceKind`
+
+| Key | English source | Target | State |
+|---|---|---|---|
+| Close | Close Tab | إغلاق علامة التبويب | translated |
+| CloseAbove | Close Tabs Above | إغلاق علامات التبويب أعلاه | translated |
+| CloseAll | Close All Tabs | إغلاق جميع علامات التبويب | translated |
+| CloseBelow | Close Tabs Below | إغلاق علامات التبويب أدناه | translated |
+| CloseLeft | Close Tabs to the Left | إغلاق علامات التبويب على اليسار | translated |
+| CloseOthers | Close Other Tabs | إغلاق علامات التبويب الأخرى | translated |
+| CloseRight | Close Tabs to the Right | إغلاق علامات التبويب على اليمين | translated |
 
 Catalog: `AtomUI.Desktop.Controls.Localization.TimePickerLangResourceKind`
 
